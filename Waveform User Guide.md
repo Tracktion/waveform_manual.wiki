@@ -1715,7 +1715,9 @@ Tempo Track
     track using F9.
 
 
-![](images/08----07.png) *Tempo Track*
+![](images/08----07.png)
+
+*Tempo Track*
 
 Marker Track
 :   There are actually two marker tracks that can be opened below the
@@ -1724,7 +1726,9 @@ Marker Track
     milliseconds. Cycle through the options with F10.
 
 
-![](images/08----08.png) *Marker Track*
+![](images/08----08.png)
+
+*Marker Track*
 
 The Clip Object
 :   Above the right side of the Timeline you find the Clip object. Some
@@ -1794,7 +1798,9 @@ Inputs
     another track to continue recording.
 
 
-![](images/08----12.png) *Inputs*
+![](images/08----12.png)
+
+*Inputs*
 
 **Tip:** Resize tracks using the zoom tools in the lower right corner of
 the arrangement.
@@ -1820,7 +1826,9 @@ Audio Clips
     about this new type of audio processing.
 
 
-![](images/08----13.png) *Audio Clip*
+![](images/08----13.png)
+
+*Audio Clip*
 
 MIDI Clips
 :   MIDI clips are the Waveform container for MIDI performance data. The
@@ -1830,7 +1838,9 @@ MIDI Clips
     entering, and modifying MIDI notes.
 
 
-![](images/08----14.png) *MIDI Clip*
+![](images/08----14.png)
+
+*MIDI Clip*
 
 Step Clips
 :   Step clips are a unique type of inline step sequencer that gives you
@@ -1841,7 +1851,9 @@ Step Clips
     clips.
 
 
-![](images/08----15.png) *Step Clip*
+![](images/08----15.png)
+
+*Step Clip*
 
 Edit Clips
 :   Edit clips are another unique Waveform concept. You can embed and
@@ -1854,7 +1866,9 @@ Edit Clips
     very unique feature and uses for it are still being discovered!
 
 
-![](images/08----16.png) *Edit Clip*
+![](images/08----16.png)
+
+*Edit Clip*
 
 Edit clips behave in the arrangement just like Audio Clips. How can you
 tell the difference? They have an additional tab in the Properties panel
@@ -2674,7 +2688,9 @@ when *Loop* is off.
 ### The Marker Track
 
 
-![](images/10----09.png) *Marker Track*
+![](images/10----09.png)
+
+*Marker Track*
 
 Let's take a closer look at the Marker track. You can open and close the
 Marker track with the Marker track show/hide button.
@@ -3098,7 +3114,9 @@ position will snap to the grid. Remember that the snap resolution is
 determined by the zoom level.
 
 
-![](images/11----07.png) *caption*
+![](images/11----07.png)
+
+*caption*
 
 To test this, zoom out so that the snap resolution is "Beat." Now move
 the cursor around and it will obviously snap to the nearest beat.
@@ -4052,7 +4070,9 @@ to *No input* or select any input from your audio interface. In this
 case it's set to *Input 1.*
 
 
-![](images/15----03.png) *Input Menu*
+![](images/15----03.png)
+
+*Input Menu*
 
 When you select an input, the input object shows the input name, a
 real-time input meter, and the record arm "R" button. Also, a full set
@@ -5115,7 +5135,9 @@ click on the timeline, hold and start dragging. The waveform will
 stretch until you stop dragging.
 
 
-![](images/18----03.png) *Warp Point*
+![](images/18----03.png)
+
+*Warp Point*
 
 Removing Warp Points
 :   Shift-click any existing Warp Point to remove it. Right-click any
@@ -5418,7 +5440,9 @@ Once you have finished, click the plus (+) icon and select *Hide takes*.
 At that point, you're finished comping!
 
 
-![](images/missing.png) *Hide Takes*
+![](images/missing.png)
+
+*Hide Takes*
 
 **Tip:** After comping, it is a great time to create another copy of the
 Edit and add a note that this was saved after comping. This gives you
@@ -5701,11 +5725,9 @@ set that:
 1.  Navigate to the Settings tab, Audio Devices page.
 2.  Locate the *Audio buffer size* setting. The value shows a number of
     samples followed by a calculated latency delay.
+3. Enter an *Audio Buffer Size* value. Values around 256 or lower tend to work pretty well depending on what else is going on in the Edit.
 
-![Settings Tab, Audio Devices Page - Audio Buffer Size
-](images/21----10.png){style="width: 401px"} 3. Enter an *Audio Buffer
-Size* value. Values around 256 or lower tend to work pretty well
-depending on what else is going on in the Edit.
+![Settings Tab, Audio Devices Page - Audio Buffer Size](images/21----10.png)
 
 ### Speed of Sound Through Air
 
@@ -6643,7 +6665,9 @@ example, when programming drums you could make snares, hi-hats, and kick
 drum all different colors.
 
 
-![](images/25----22.png) *Note Colors*
+![](images/25----22.png)
+
+*Note Colors*
 
 ### Selecting Multiple Notes
 
@@ -9156,7 +9180,9 @@ the clip. If, for some reason, you'd like more control over the fade
 shape you can convert a clip level fade to and an automation curve.
 
 
-![](images/35----10.png) *Clip Fade*
+![](images/35----10.png)
+
+*Clip Fade*
 
 To convert a clip fade to automation, first select the clip and then
 click *Copy Fade To Automation \> Transfer Fade-in to Automation,
@@ -10466,7 +10492,9 @@ left which indicates the number of clips it contains. It also has a
 simplified header.
 
 
-![](images/38----32.png) *A Group Clip*
+![](images/38----32.png)
+
+*A Group Clip*
 
 To ungroup the clip back to the original state, select it and click
 *Ungroup* in Properties.
@@ -10633,16 +10661,24 @@ Here is the resulting automation.
 Here are examples of the other automation pattern shapes:
 
 
-![](images/38----46.png) *Sine Wave*
+![](images/38----46.png)
+
+*Sine Wave*
 
 
-![](images/38----47.png) *Square Wave*
+![](images/38----47.png)
+
+*Square Wave*
 
 
-![](images/38----48.png) *Ramp Up*
+![](images/38----48.png)
+
+*Ramp Up*
 
 
-![](images/38----49.png) *Ramp Down*
+![](images/38----49.png)
+
+*Ramp Down*
 
 ### Automation Ramps
 
@@ -10888,10 +10924,14 @@ thumbnails that otherwise look the same.
 *Audio Units Icon*
 
 
-![](images/39----11.png) *VST Icon*
+![](images/39----11.png)
+
+*VST Icon*
 
 
-![](images/39----12.png) *VST3 Icon*
+![](images/39----12.png)
+
+*VST3 Icon*
 
 These are the same icons are used in the Browser Search tab to
 differentiate the plugin technology.
@@ -11185,7 +11225,9 @@ fade layer, drag the left or right fade handles to create the fade in or
 fade out.
 
 
-![](images/41----06.png) *Fade In/Out*
+![](images/41----06.png)
+
+*Fade In/Out*
 
 **Tip:** Right click a fade handle to set the fade shape.
 
@@ -11286,7 +11328,9 @@ A plugin Clip Layer allows you to add any plugin including 3rd-party
 effects to a layer.
 
 
-![](images/41----11.png) *Plugin Layer*
+![](images/41----11.png)
+
+*Plugin Layer*
 
 You will be prompted to select a plugin as you add the layer. The name
 of the plugin appears on the Clip Layer at the lower right when the
@@ -11349,7 +11393,9 @@ more convenient to use this than other approaches in Waveform.
 First add a mono Clip Layer:
 
 
-![](images/41----14.png) *Mono Layer*
+![](images/41----14.png)
+
+*Mono Layer*
 
 The choose one of options for determine how to render to mono from
 stereo:
