@@ -5279,7 +5279,7 @@ after take, until you hit *Stop*.
 running start for each take, set *Click Track \> Pre-record count-in
 length* to one or two bars.
 
-1.  Configure the input and check your levels just like we did for
+2.  Configure the input and check your levels just like we did for
     standard recording.
 
 
@@ -5287,7 +5287,7 @@ length* to one or two bars.
 
 *Configure the Input for Recording*
 
-1.  Click *Record* (R) on the transport to start recording.
+3.  Click *Record* (R) on the transport to start recording.
 
 While recording when the cursor hits the Out-marker, Waveform will
 automatically loop back for the next take. You can do as many takes as
@@ -5390,7 +5390,7 @@ the process.
 
 *Show the Takes Following Loop Recording*
 
-1.  Click on the plus (+) icon in the lower right corner of the clip and
+2.  Click on the plus (+) icon in the lower right corner of the clip and
     select *Show takes.* That expands the clip to show all of the
     individual takes. If you play back over this section of the Edit,
     you will hear the very last take you did during loop recording.
@@ -5400,7 +5400,7 @@ the process.
 
 *Takes in the Expanded View*
 
-1.  To build a composite take, click and drag a range over a phrase from
+3.  To build a composite take, click and drag a range over a phrase from
     any take. That phrase is instantly promoted to the active take. This
     drag-to-select action is called "swiping."
 
@@ -5415,7 +5415,7 @@ where you started playback whenever you stop playback. Do so by enabling
 it easier to audition phrase by phrase without needing to constantly
 reposition the cursor.
 
-1.  Continue swiping and auditioning to build up the composite. If you
+4.  Continue swiping and auditioning to build up the composite. If you
     want to switch a selected phrase to a different take, just click
     another take. The selection instantly moves to that take.
 
@@ -5424,7 +5424,7 @@ reposition the cursor.
 
 *Building the Composite Take*
 
-1.  If the swipe selection doesn't fully enclose a phrase, adjust either
+5.  If the swipe selection doesn't fully enclose a phrase, adjust either
     edge of the selection by simply dragging the edge to trim it.
 
 
