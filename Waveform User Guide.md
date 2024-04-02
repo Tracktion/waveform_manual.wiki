@@ -2136,7 +2136,7 @@ file...*
 
 ![](images/09----03.png)
 
-*Tip. Quickly Locate Exported Mixes in *Project folder &gt; Exported**
+*Tip. Quickly Locate Exported Mixes in *Project folder > Exported**
 
 Browser Files Info
 :   Information about the selected file shows in the Files tab footer.
@@ -3537,7 +3537,7 @@ Properties.
 
 ![](images/12----21.png)
 
-**Render Clips &gt; Merge the selected clips**
+**Render Clips > Merge the selected clips**
 
 In a few moments, Waveform combines them into a single contiguous clip.
 There are many ways to merge, render, and export that we will touch on
@@ -5036,7 +5036,7 @@ can quickly render all the clips back to a singled clip. To do so:
 
 ![](images/17----21.png)
 
-**Render Clips &gt; Merge the selected clips**
+**Render Clips > Merge the selected clips**
 
 
 ![](images/17----22.png)
@@ -6915,7 +6915,7 @@ available in the Menu section under *Snapping \> Edit Groove Templates*.
 
 ![](images/26----09.png)
 
-**Snapping &gt; Edit groove templates**
+**Snapping > Edit groove templates**
 
 Select this to open the groove template editor. Click on any of the
 presets to see how the logic works.
@@ -7621,7 +7621,7 @@ and names.
 
 ![](images/27----25.png)
 
-*Always use *Create Preset &gt; Include patterns**
+*Always use *Create Preset > Include patterns**
 
 To save a preset, select the Step clip by clicking the header. Then
 click *Create Preset \> Include patterns* in Actions. You can name and
@@ -9760,7 +9760,7 @@ There are several ways to run a macro:
 
 ![](images/37----09.png)
 
-*Running Macros using *Run Script &gt; User Macros**
+*Running Macros using *Run Script > User Macros**
 
 1.  Add macros to the Custom Menu. At the bottom of the Keyboard
     Shortcuts page, click to enable *Show Script Tree Editor*. Then drag
@@ -10757,7 +10757,7 @@ Options menu into a new submenu: *Scroll Behaviour.*
 
 ![](images/38----54.png)
 
-*Options &gt; Scroll Behaviour*
+*Options > Scroll Behaviour*
 
 The Scroll Behaviour menu features the new default option *Scroll with
 playback*. Here is a rundown of what each options does:
@@ -11558,8 +11558,10 @@ By default, clips follow the global quantisation but this can be
 overridden so a clip has its own launch quantisation.
 
 
-![](images/clip_launcher_playback_clip_properties.jpeg"
-style="width: 100%" *Clip Properties*
+![](images/clip_launcher_playback_clip_properties.jpeg)
+
+*Clip Properties*
+
 
 Slots have a "has stop/rec button" property. Disabling this means that
 when a scene is launched, if a track is already playing a clip but
@@ -11570,8 +11572,7 @@ repeats through a whole song.
 
 ### Recording
 
-[Video explaining recording to the clip
-launcher](https://youtu.be/sQ3Epfh1zFY)
+[Video explaining recording to the clip launcher](https://youtu.be/sQ3Epfh1zFY)
 
 
 ![](images/clip_launcher_recording.jpeg)
@@ -11599,12 +11600,12 @@ scenes.
 
 ### Performance Recording
 
-[Video explaining capturing a clip launcher performance to the
-arranger](https://youtu.be/IVMlTjLriuY)
+[Video explaining capturing a clip launcher performance to the arranger](https://youtu.be/IVMlTjLriuY)
 
 
-![](images/clip_launcher_performance_recording.jpeg"
-style="width: 100%" *Clip Launcher Performance Recording*
+![](images/clip_launcher_performance_recording.jpeg)
+
+*Clip Launcher Performance Recording*
 
 The clip launcher can be used in a live setting to create rich
 performances. Sometimes though, you want to capture this live
@@ -11630,8 +11631,7 @@ rendered out.
 
 ### Sequencing (Follow Actions)
 
-[Video explaining clip launcher sequencing and follow
-actions](https://youtu.be/JYDDkxRHXtM)
+[Video explaining clip launcher sequencing and follow actions](https://youtu.be/JYDDkxRHXtM)
 
 In the above section we've seen how to manually trigger slots and scenes
 but it's also possible to automate this with Follow Actions. These
@@ -11643,9 +11643,9 @@ The follow actions can be found in either the properties panel under the
 selected.
 
 
-<img
-src="images/clip_launcher_sequencing_follow_actions_and_groups.jpeg"
-style="width: 100%" *Clip Follow Actions*
+![](images/clip_launcher_sequencing_follow_actions_and_groups.jpeg)
+
+*Clip Follow Actions*
 
 The first property determines if the action should be performed after a
 duration of beats or a number of loops have been played. If the clip
@@ -11701,8 +11701,9 @@ bar, you can use the scene triggers to move through sections of a song.
 #### Action Probabilities
 
 
-![](images/clip_launcher_sequencing_follow_actions_multiple.jpeg"
-style="width: 100%" *Clip Follow Action Probabilities*
+![](images/clip_launcher_sequencing_follow_actions_multiple.jpeg)
+
+*Clip Follow Action Probabilities*
 
 In the above image you can see two actions have been added to the clip.
 The slider next to each action is the "weight" or probability that each
@@ -11727,8 +11728,7 @@ without worrying about the randomness.
 
 ### External Controllers
 
-[Video explaining using the clip launcher with external
-controllers](https://youtu.be/hW3aw1sACdc)
+[Video explaining using the clip launcher with external controllers](https://youtu.be/hW3aw1sACdc)
 
 External controllers can be used to control the launching of clips in
 much the same way the arranger section.
@@ -11736,8 +11736,9 @@ much the same way the arranger section.
 #### Configuration
 
 
-![](images/clip_launcher_controllers_midi_settings.jpeg"
-style="width: 100%" *Controller MIDI Settings*
+![](images/clip_launcher_controllers_midi_settings.jpeg)
+
+*Controller MIDI Settings*
 
 First, go to the ***\"MIDI Devices\"*** settings page and if your device
 is not shown, press the ***\"Refresh Devices\"*** button. Once visible,
@@ -11745,9 +11746,9 @@ ensure all the input and output devices are set to ***\"Enabled\"***
 from the list.
 
 
-<img
-src="images/clip_launcher_controllers_control_surface_settings.jpeg"
-style="width: 100%" *Control Surface Settings*
+![](images/clip_launcher_controllers_control_surface_settings.jpeg)
+
+*Control Surface Settings*
 
 Next go to the ***\"Control Surfaces\"*** settings page and select your
 device. Ensure the correct ***\"Input Device\"*** and ***\"Output
@@ -11760,8 +11761,9 @@ Clip Slot Selection\"*** option to enable this.
 #### Playback and Recording
 
 
-![](images/clip_launcher_controllers_control_surface_edit.jpeg"
-style="width: 100%" *Control Surface Buttons*
+![](images/clip_launcher_controllers_control_surface_edit.jpeg)
+
+*Control Surface Buttons*
 
 Control surfaces vary by model but most have buttons to launch clips,
 launch scenes and navigate around the session.
@@ -11803,7 +11805,7 @@ look of tracks, clips and notes to your preferences.
 
 ![](images/60----01.png)
 
-*Settings &gt; Appearance Page*
+*Settings > Appearance Page*
 
 This video is a walkthrough of all the features in this chapter.
 
@@ -11844,7 +11846,7 @@ Scale it down when working on an extra large monitor to big screen TV.
 to try other fonts you can do that here.
 
 **Use low detail interface** \*Simplifies interface graphics which might
-make it feel more responsive. Default: disabled)
+make it feel more responsive. (Default: disabled)
 
 #### Browser
 
@@ -11981,7 +11983,7 @@ Waveform to match the way you like to work.
 
 ![](images/66----01.png)
 
-*Settings &gt; General*
+*Settings > General*
 
 ### Controls and Parameters on the Page by Section
 
@@ -12283,7 +12285,7 @@ selector. Also, you can validate plugins files from this page.
 
 ![](images/70----01.png)
 
-*Settings &gt; Plugins*
+*Settings > Plugins*
 
 ### Controls and Parameters
 
@@ -12460,7 +12462,7 @@ specific workflows.
 
 ![](images/72----01.png)
 
-*Settings &gt; Advanced*
+*Settings > Advanced*
 
 ### Controls and Parameters on the Advanced Page by Section:
 
