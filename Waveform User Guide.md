@@ -4863,7 +4863,7 @@ slightly.
 
 *Split the Beginning of the Note*
 
-1.  Position the cursor just after the note and press slash ( / ) again.
+4.  Position the cursor just after the note and press slash ( / ) again.
     The bad note is now separated to its own Audio clip.
 
 
@@ -4871,14 +4871,14 @@ slightly.
 
 *Split After the Note*
 
-1.  Click to select the single note. Trim the clip to shorten it a bit.
+5.  Click to select the single note. Trim the clip to shorten it a bit.
 
 
 ![](images/17----05.png)
 
 *Trim the Clip*
 
-1.  Zoom in enough so you can see the alignment between the note and the
+6.  Zoom in enough so you can see the alignment between the note and the
     drums. Grab the note and slide it to line up with the correct drum
     hit.
 
@@ -4887,7 +4887,7 @@ slightly.
 
 *Drag the Clip to the Correct Time*
 
-1.  Complete the edit by trimming and crossfading into the other notes.
+7.  Complete the edit by trimming and crossfading into the other notes.
 
 
 ![](images/17----07.png)
@@ -4991,7 +4991,7 @@ lengthen an ending note.
 
 *Hold Opt / Alt While Trimming to Stretch a Clip*
 
-1.  Audition the playback to make sure that it sounds clean. The more
+3.  Audition the playback to make sure that it sounds clean. The more
     you stretch it the more chance you have to degrade the audio
     quality, but you might be surprised at how well this really works.
 
@@ -5261,7 +5261,7 @@ after take, until you hit *Stop*.
 
 ![](images/missing.png)
 
-*Turn on *Loop* for loop recording mode*
+*Turn on __Loop__ for loop recording mode*
 
 ### Loop Recording Step-by-Step
 
