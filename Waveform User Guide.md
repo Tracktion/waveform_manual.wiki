@@ -5616,23 +5616,23 @@ Here is the setup:
 
 *Connect Your Guitar to your Interface*
 
-1.  Create a new track, select the input, and arm it for recording.
+2.  Create a new track, select the input, and arm it for recording.
 
 
 ![](images/21----03.png)
 
 *Select the Input and Arm It*
 
-1.  Make sure that direct monitoring of your signal though the audio
+3.  Make sure that direct monitoring of your signal though the audio
     interface is turned all the way down or disabled. To make this work
     you need to monitor 100% of your guitar signal through Waveform.
 
 
-![](images/missing.png)
+![](images/21----04.png)
 
 *Turn off Any Input Monitoring on Your Interface*
 
-1.  Select the input and turn on *Live Input Monitoring*. At this point
+4.  Select the input and turn on *Live Input Monitoring*. At this point
     you should be able to hear your dry unprocessed guitar signal.
 
 
@@ -5640,7 +5640,7 @@ Here is the setup:
 
 *Enable *Live Input Monitoring**
 
-1.  Open the Browser and go to the Search tab, and type in a few
+5.  Open the Browser and go to the Search tab, and type in a few
     characters of the name of your amp simulator plugin. Drag the plugin
     to the mixer section.
 
@@ -5649,7 +5649,7 @@ Here is the setup:
 
 *Drag the Amp Sim Plugin to the Mixer*
 
-1.  If the UI window for the plugin didn't open, double click it. If you
+6.  If the UI window for the plugin didn't open, double click it. If you
     have *Live Input Monitoring* enabled you should hear sound through
     the plugin when you play. Select a preset and it should sound like
     you are playing through a guitar amp, maybe even amps, effects,
