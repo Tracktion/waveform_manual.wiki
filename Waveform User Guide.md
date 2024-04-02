@@ -851,12 +851,10 @@ To do that follow these steps:
 2.  Click *Reset to Defaults* at the bottom of the page
 3.  Select *Restore default Waveform key-mappings*
 
-<figure class="image" style="width: 359px">
-<img src="images/01----01.png" style="width: 100%"
-alt="Settings Tab: Set the Keyboard Shortcuts to Match this Book" />
-<figcaption aria-hidden="true">Settings Tab: Set the Keyboard Shortcuts
-to Match this Book</figcaption>
-</figure>
+
+![](images/01----01.png)
+
+*Settings Tab: Set the Keyboard Shortcuts to Match this Book*
 
 This set of keyboard shortcuts was carefully designed for efficient
 workflow, and keeps the commands consistent between Mac and Windows.
@@ -916,17 +914,15 @@ folder using the Finder (macOS) or File Explorer (Windows).
 The Menu at the lower left of the Project tab includes a button - *Get
 Demo Songs*. Click that for a quick way to download the demos.
 
-<figure class="image" style="width: 137px">
-<img src="images/03----23.png" style="width: 100%"
-alt="Get Demo Songs Button " />
-<figcaption>Get Demo Songs Button</figcaption>
-</figure>
+![](images/03----23.png)
 
-<figure class="image" style="width: 248px">
-<img src="images/03----24.png" style="width: 100%"
-alt="Get Demo Songs Dialog Box" />
-<figcaption aria-hidden="true">Get Demo Songs Dialog Box</figcaption>
-</figure>
+*Get Demo Songs Button*
+
+
+![](images/03----24.png)
+
+*Get Demo Songs Dialog Box*
+
 
 Select the songs to download from the list, choose the destination
 folder then click *Download*. We suggest using your newly created
@@ -937,12 +933,10 @@ Demo song downloading will be handled in the background. You can use the
 Progress Meter in the upper right corner to see how the downloads are
 progressing.
 
-<figure class="image" style="width: 261px">
-<img src="images/03----25.png" style="width: 100%"
-alt="Checking the Progress of Demo Downloads" />
-<figcaption aria-hidden="true">Checking the Progress of Demo
-Downloads</figcaption>
-</figure>
+![](images/03----25.png)
+
+*Checking the Progress of Demo Downloads*
+
 
 When the downloads are finished, the demo songs will appear at the
 bottom of your Active Projects.
@@ -950,20 +944,15 @@ bottom of your Active Projects.
 **Tip:** We like to reorganize the demos into a folder to keep them
 separate from my own projects.
 
-<figure class="image" style="width: 190px">
-<img src="images/03----26.png" style="width: 100%"
-alt="Demo Songs in a Folder" />
-<figcaption aria-hidden="true">Demo Songs in a Folder</figcaption>
-</figure>
+![](images/03----26.png)
+
+*Demo Songs in a Folder*
+
 
 ### Moving On
 
 With Waveform installed, and a few demo files ready to play with, it's
 time to move on to configuring your audio interface.
-
-
-
-
 
 
 ## Chapter 4 - Audio Device Setup
@@ -973,11 +962,10 @@ interface. While Waveform does work with a computer's internal audio,
 most users will use an external audio interface. Waveform supports Core
 Audio on macOS and ASIO and Windows Sound (WASAPI) on Windows.
 
-<figure class="image" style="width: 467px">
-<img src="images/04----00.png" style="width: 100%"
-alt="Audio Device Page" />
-<figcaption aria-hidden="true">Audio Device Page</figcaption>
-</figure>
+![](images/04----00.png)
+
+*Audio Device Page*
+
 
 **Warning:** To configure Waveform for recording, you must use the
 Auto-Detect feature along with a hardware loopback. If you don't, then
@@ -996,12 +984,10 @@ configured as an audio device in Waveform.
     installed and the device hooked up, it should appear as an option
     for the *Output:* property.
 
-<figure class="image" style="width: 468px">
-<img src="images/04----01.png" style="width: 100%"
-alt="OS X - Audio Device Output and Input Properties" />
-<figcaption aria-hidden="true">OS X - Audio Device Output and Input
-Properties</figcaption>
-</figure>
+![](images/04----01.png)
+
+*OS X - Audio Device Output and Input Properties*
+
 
 **Note:** With macOS, USB audio interfaces that follow USB Audio Class 1
 (1998) or USB Audio Class 2 (2009) will function without installing any
@@ -1017,11 +1003,9 @@ is a simple 2 in / 2 out interface.
 **Note:** On OS X, you can select the input device and output device
 separately.
 
-<figure class="image" style="width: 468px">
-<img src="images/04----02.png" style="width: 100%"
-alt="Audio Device *Test* Button on Mac" />
-<figcaption>Audio Device <em>Test</em> Button on Mac</figcaption>
-</figure>
+![](images/04----02.png)
+
+*Audio Device **Test** Button on Mac*
 
 Test Button
 :   There is a convenient *Test* button next to the audio device
@@ -1031,8 +1015,7 @@ Test Button
 
 ### Audio Device Setup in Windows
 
-If you haven't already, navigate to *Settings tab \> Audio Devices
-page.*
+If you haven't already, navigate to *Settings tab \> Audio Devices page.*
 
 Audio Device Type
 :   Waveform gives Windows users four choices for audio device type.
@@ -1042,11 +1025,10 @@ Audio Device Type
 -   DirectSound
 -   ASIO
 
-<figure class="image" style="width: 300px">
-<img src="images/04----03.png" style="width: 100%"
-alt="Windows Audio Device Types" />
-<figcaption aria-hidden="true">Windows Audio Device Types</figcaption>
-</figure>
+![](images/04----03.png)
+
+*Windows Audio Device Types*
+
 
 Any of the above four options might work with your computer, but there
 are definite differences, and best choices:
@@ -1097,11 +1079,10 @@ With the audio device type set, you can choose any audio interface
 connected to your computer or the internal sound. Select your device if
 it's not already shown for the *Device:* property.
 
-<figure class="image" style="width: 468px">
-<img src="images/04----04.png" style="width: 100%"
-alt="ASIO Device Setup on Windows" />
-<figcaption aria-hidden="true">ASIO Device Setup on Windows</figcaption>
-</figure>
+![](images/04----04.png)
+
+*ASIO Device Setup on Windows*
+
 
 Control Panel
 :   On some but not all audio interfaces, clicking the *Control Panel*
@@ -1118,22 +1099,20 @@ The default for the sample rate is 44100 Hz, which matches the sample
 rate for CDs. We suggest choosing this sample rate or 48000 Hz unless
 you have a specific reason to choose a different sample rate.
 
-<figure class="image" style="width: 416px">
-<img src="images/04----10.png" style="width: 100%"
-alt="Setting the Sample Rate" />
-<figcaption aria-hidden="true">Setting the Sample Rate</figcaption>
-</figure>
+![](images/04----10.png)
+
+*Setting the Sample Rate*
+
 
 ### Testing for Audio Playback
 
 It is a good idea to test playback to make sure you get sound as well as
 a complete stereo image. Here is one way to do that:
 
-<figure class="image" style="width: 467px">
-<img src="images/04----05.png" style="width: 100%"
-alt="Loading the SubWays Demo" />
-<figcaption aria-hidden="true">Loading the SubWays Demo</figcaption>
-</figure>
+![](images/04----05.png)
+
+*Loading the SubWays Demo*
+
 
 1.  Go back to the Projects tab and select one of the demo tunes -
     Subways is a good choice.
@@ -1141,11 +1120,10 @@ alt="Loading the SubWays Demo" />
     it.
 3.  Click *Play* (spacebar) and you should hear music!
 
-<figure class="image" style="width: 468px">
-<img src="images/04----06.png" style="width: 100%"
-alt="Successful Play Back" />
-<figcaption aria-hidden="true">Successful Play Back</figcaption>
-</figure>
+![](images/04----06.png)
+
+*Successful Play Back*
+
 
 ### About Latency
 
@@ -1232,41 +1210,34 @@ Here are the steps:
 5.  In Waveform go to *Settings \> Audio Devices.*
 6.  In the Channels list click on one of the Inputs
 
-<figure class="image" style="width: 455px">
-<img src="images/04----11.png" style="width: 100%"
-alt="Select an Input" />
-<figcaption aria-hidden="true">Select an Input</figcaption>
-</figure>
+![](images/04----11.png)
+
+*Select an Input*
+
 
 1.  In the Properties section click *Auto-Detect.*
 
-<figure class="image" style="width: 468px">
-<img src="images/04----12.png" style="width: 100%"
-alt="*Auto-Detect* &amp; *Time Adjust* Parameters" />
-<figcaption><em>Auto-Detect</em> &amp; <em>Time Adjust</em>
-Parameters</figcaption>
-</figure>
+![](images/04----12.png)
+
+*Auto-Detect & Time Adjust Parameters*
+
 
 1.  Click *Run Test.* Waveform will send a short test signal from the
     output to the input. It will calculate the delay between output and
     input.
 
-<figure class="image" style="width: 468px">
-<img src="images/04----13.png" style="width: 100%"
-alt="Recording Synch Test Dialog Box" />
-<figcaption aria-hidden="true">Recording Synch Test Dialog
-Box</figcaption>
-</figure>
+![](images/04----13.png)
+
+*Recording Synch Test Dialog Box*
+
 
 1.  Click *Apply* and Waveform will copy the delay value to the Time
     Adjust property.
 
-<figure class="image" style="width: 325px">
-<img src="images/04----14.png" style="width: 100%"
-alt="Applying the Auto-Detect Result to *Time Adjust*" />
-<figcaption>Applying the Auto-Detect Result to <em>Time
-Adjust</em></figcaption>
-</figure>
+![](images/04----14.png)
+
+*Applying the Auto-Detect Result to *Time Adjust**
+
 
 For recordings to be aligned during overdubs, you must repeat this every
 time you make a change to the *Sample rate* or *Audio buffer size.* If
