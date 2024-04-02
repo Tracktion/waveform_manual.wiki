@@ -1,704 +1,525 @@
 ![](images/title_page.svg)
 
 © 2020 - 2021 Bill Edstrom
+
 © 2024 Tracktion Corporation
 
 # Table of Contents
-
-1.  [About This Book]()
-    1.  [Tracktion Waveform User Guide - A Work In
-        Process]
-    2.  [Suggestion: Don't Print]
-2.  [Chapter 1 - Introduction]
-    1.  [What's in the Book?]
-    2.  [Video Resources]
-    3.  [Setting Tracktion Keyboard Shortcuts]
-    4.  [Modifier Keys
-        Conventions]
-    5.  [Moving On]
-3.  [Chapter 3 - Installing the Demo Projects]
-    1.  [Establish a Waveform Projects
-        Folder]
-    2.  [Project Tab: Get Demo
-        Songs]
-    3.  [Moving On]
-4.  [Chapter 4 - Audio Device Setup]
-    1.  [Audio Device Setup Setup on
-        macOS]
-    2.  [Audio Device Setup in
-        Windows]
-    3.  [Choosing the Audio
-        Interface]
-    4.  [Setting the Sample Rate]
-    5.  [Testing for Audio
-        Playback]
-    6.  [About Latency]
-    7.  [Managing Latency]
-    8.  [Calibrating Input Latency Compensation]
-    9.  [Resetting to the
-        Defaults]
-    10. [Advanced Audio Device
-        Settings]
-    11. [Moving On]
-5.  [Chapter 5 - Basic
-    Navigation]
-    1.  [Tabs and Menus]
-    2.  [Controls Panel /
-        Toolbar]
-    3.  [Pop-up Help]
-    4.  [Roll-over Help]
-    5.  [Creating a Project]
-    6.  [Opening the Edit]
-    7.  [The Edit Tab]
-    8.  [Basic Navigation]
-    9.  [Zooming In and Out]
-    10. [Positioning the Cursor]
-    11. [Changing the Tempo]
-    12. [Changing Tempo at a Specific
-        Bar]
-    13. [Offsetting and Scaling the Tempo
-        Curve]
-    14. [Moving On]
-6.  [Chapter 7 - Getting Help]
-    1.  [Pop-up Help]
-    2.  [Roll-over Help]
-    3.  [Quick Start Guide]
-    4.  [Keyboard Shortcut List]
-    5.  [Tracktion Videos]
-    6.  [Tracktion Forums]
-    7.  [Tracktion Support]
-    8.  [Moving On]
-7.  [Chapter 8 - The Edit Tab]
-    1.  [The Parts of a Waveform
-        Edit]
-    2.  [The Browser]
-    3.  [The Arrangement]
-    4.  [Timeline]
-    5.  [The Track Section]
-    6.  [Clips]
-    7.  [The Mixer]
-    8.  [The Controls Panel]
-    9.  [The Menu Section]
-    10. [Properties Section]
-    11. [Master Section]
-    12. [Master Section Buttons]
-    13. [Moving On]
-8.  [Chapter 9 - The Browser]
-    1.  [Browser Files Tab]
-    2.  [Browser Presets Tab]
-        1.  [Saving Presets]
-    3.  [Using Presets]
-    4.  [Applying Presets]
-    5.  [Tracks Tab]
-    6.  [Search Tab]
-    7.  [Notifications Tab]
-    8.  [Markers Tab]
-    9.  [Clipboard Tab]
-    10. [Moving On]
-9.  [Chapter 10 - Using Markers]
-    1.  [In-marker amp; Out-marker]
-    2.  [Navigate Using the In-marker amp;
-        Out-marker]
-    3.  [Zooming to the
-        In-marker/Out-marker]
-    4.  [Looping Playback Over the Marked
-        Region]
-    5.  [Auto Punch and the Marked
-        Region]
-    6.  [The Marker Track]
-    7.  [Adding Markers]
-    8.  [Marker Clip Properties]
-    9.  [Navigating by Markers]
-    10. [The Browser Markers Tab]
-    11. [Renumbering Markers]
-    12. [Adjust Markers (Wave File
-        Markers)]
-    13. [Moving On]
-10. [Chapter 11 - Selecting and Snapping]
-    1.  [Selecting a Clip]
-    2.  [Auditioning a Clip]
-    3.  [Selecting Multiple
-        Clips]
-    4.  [Shift Selecting Clips]
-    5.  [Deselecting Clips]
-    6.  [Using Snap-to-Grid]
-    7.  [Enable/Disable
-        Snap-to-Grid]
-    8.  [About Snap Resolution]
-    9.  [Snapping Clips to the
-        Grid]
-    10. [Snapping the Cursor to the
-        Grid]
-    11. [Snapping Clips to Other
-        Clips]
-    12. [Overriding Snap-to-Grid]
-    13. [Nudging Clips]
-    14. [Nudging Notes]
-    15. [Moving On]
-11. [Chapter 12 - Audio Clips and Editing Audio]
-    1.  [Parts of an Audio Clip]
-    2.  [Moving Clips]
-    3.  [Deleting Clips]
-    4.  [Audio Clip Handles]
-    5.  [Splitting a Clip]
-    6.  [Duplicating Clips]
-    7.  [Fade-in/Fade-out]
-    8.  [Pitch Fade]
-    9.  [Crossfades]
-    10. [Drag Crossfade]
-    11. [Edge Fades]
-    12. [Copy and Paste]
-    13. [Clip Gain, Mute, amp; Pan]
-    14. [Reversing Audio Clips]
-    15. [Merging Clips to One
-        Clip]
-    16. [Deleting a Section of Audio Removing
-        Space]
-    17. [Edit with Melodyne]
-    18. [Moving On]
-12. [Chapter 13 - Working With
-    Loops]
-    1.  [Getting Loops Into
-        Waveform]
-    2.  [Setting the Edit Tempo]
-    3.  [Dragging Loops to a
-        Track]
-    4.  [Dragging in Multiple Clips from the
-        Browser]
-    5.  [Looping the Loop]
-    6.  [Duplicating Clips]
-    7.  [Loop Properties]
-    8.  [Moving On]
-13. [Chapter 14 - Keyboard Shortcuts]
-    1.  [Keyboard Shortcuts Page]
-    2.  [Setting a Keyboard
-        Shortcut]
-    3.  [Changing a Keyboard
-        Shortcut]
-    4.  [Saving Keyboard Shortcuts to a
-        File]
-    5.  [Loading Keyboard Shortcuts from a
-        File]
-    6.  [Printing a List of Keyboard
-        Shortcuts]
-    7.  [Moving On]
-14. [Chapter 15 - Recording Audio]
-    1.  [Configure the Input]
-    2.  [The Input Object]
-    3.  [Customizing Input Names
-        Globally]
-    4.  [Customizing Input Names for an
-        Edit]
-    5.  [About MIDI Inputs]
-    6.  [Setting Up Inputs for Multi-track
-        Recording]
-    7.  [Number of Inputs]
-    8.  [Enable a Track for
-        Recording]
-    9.  [Hit Record]
-    10. [Enable Recording for All Inputs at
-        Once]
-    11. [Input Meters]
-    12. [Dragging the Input Object Track to
-        Track]
-    13. [Renaming a Track]
-    14. [Recording Steps in
-        Review]
-    15. [Working with the Click]
-    16. [Enabling the Click
-        Track]
-    17. [Listening on Headphones While
-        Recording]
-    18. [Live Input Monitoring]
-    19. [If at First You Don't
-        Succeed]
-    20. [Abort Record and Delete the
-        Take]
-    21. [Recording a Stereo
-        Signal]
-    22. [Retrospective Record]
-    23. [Safe-Record Mode]
-    24. [Moving On]
-15. [Chapter 16 - Recording
-    Overdubs]
-    1.  [Set up the Drum Loop]
-    2.  [Get Ready to Record]
-    3.  [Record the Rhythm Guitar
-        Part]
-    4.  [Doubling the Rhythm
-        Guitar]
-    5.  [Overdub a Bassline]
-    6.  [Rename Tracks]
-    7.  [Adding Additional
-        Tracks]
-    8.  [Rearranging Tracks]
-    9.  [Adjust the Mix]
-    10. [Moving on]
-16. [Chapter 17 - Clean-up
-    Editing]
-    1.  [Trimming]
-    2.  [Correcting Small Timing
-        Problems]
-    3.  [Correcting Timing by Slip
-        Editing]
-    4.  [Fade-outs]
-    5.  [Stretch an Ending Note]
-    6.  [Fixing Clicks at the Edit
-        Points]
-    7.  [Rendering to a Single Audio
-        Clip]
-    8.  [Moving On]
-17. [Chapter 18 - Warp Time]
-    1.  [Warp Time Mode]
-    2.  [The Warp Time Editor]
-    3.  [Working with Warp
-        Points]
-    4.  [Warp Points and
-        Snapping]
-    5.  [Limitations of Warp Time
-        editing]
-    6.  [Time Stretch Algorithm]
-    7.  [Moving On]
-18. [Chapter 19 - Loop Recording]
-    1.  [Getting into Loop Recording
-        Mode]
-    2.  [Loop Recording
-        Step-by-Step]
-    3.  [Selecting the Best Take]
-    4.  [Unpacking Takes to
-        Tracks]
-    5.  [Moving on]
-19. [Chapter 20 - Comping]
-    1.  [Copy Your Edit]
-    2.  [Comping Takes]
-    3.  [Flatten Comp]
-    4.  [Setting up a Comp Group]
-    5.  [Comping Tracks Using a Comp
-        Group]
-    6.  [Comp Group Editor]
-    7.  [Moving On]
-20. [Chapter 21 - Using an Amp Simulator
-    Plugin]
-    1.  [Setting Up the Track]
-    2.  [Recording with the Amp
-        Sim]
-        1.  [Guitar amp; Impedance]
-    3.  [Managing Latency]
-    4.  [Speed of Sound Through
-        Air]
-    5.  [Dialing in the Guitar
-        Tone]
-    6.  [Using a Tuner Plugin]
-    7.  [Moving On]
-21. [Chapter 22 - MIDI Setup]
-    1.  [MIDI Drivers]
-    2.  [Set Up the MIDI Inputs]
-    3.  [Naming MIDI
-        Inputs/Outputs]
-    4.  [Disabling Unused MIDI
-        Inputs]
-    5.  [Configuring the Track]
-    6.  [Insert a Synth Plugin]
-    7.  [Using a Virtual
-        Keyboard]
-    8.  [Moving On]
-22. [Chapter 23 - MIDI
-    Recording]
-    1.  [Setting up a Track]
-    2.  [Recording a MIDI
-        Performance]
-    3.  [Playing Back a MIDI
-        Performance]
-    4.  [Piano Roll View]
-    5.  [MIDI Record Modes - The Action
-        Property]
-        1.  [Merge Mode]
-        2.  [Replace Mode]
-        3.  [Overlay Mode]
-    6.  [MIDI Input Quantize]
-    7.  [Moving On]
-23. [Chapter 24 - MIDI Loop
-    Recording]
-    1.  [Loop Recording in Merge
-        Mode]
-    2.  [Recording to Prepare for MIDI
-        Comping]
-    3.  [Comping MIDI Takes]
-    4.  [Flattening the Composite to a Single
-        Clip]
-    5.  [Moving On]
-24. [Chapter 25 - MIDI Editing]
-    1.  [Trimming MIDI Clips]
-    2.  [Moving MIDI Clips]
-    3.  [Moving a MIDI Clip
-        Track-to-Track]
-    4.  [Slip Editing MIDI Clips]
-    5.  [Reframing a MIDI Clip]
-    6.  [Splitting a MIDI Clip]
-    7.  [The MIDI Note Editor]
-    8.  [Setting the Number of Octaves amp; Note
-        Height]
-    9.  [Mouse Wheel Options for MIDI
-        Editing]
-    10. [Basic MIDI Editing -
-        Pitch]
-    11. [Per Note Automation]
-    12. [Nudging Notes]
-    13. [Note Length]
-    14. [Snapping During Note
-        Editing]
-    15. [Copying and Duplicating
-        Notes]
-    16. [Adjusting Pitch and Velocity in
-        Properties]
-    17. [Note Start, Length, amp;
-        End]
-    18. [The Pencil Tool]
-    19. [The Eraser Tool]
-    20. [The Line Tool]
-    21. [Note Colors]
-    22. [Selecting Multiple
-        Notes]
-    23. [Editing the Note
-        Velocity]
-    24. [Step Entry Mode]
-    25. [Hearing Notes While
-        Editing]
-    26. [The Velocity Editor]
-    27. [Editing other Controller
-        Data]
-    28. [Moving On]
-25. [Chapter 26 - Quantizing MIDI Notes]
-    1.  [How to Quantize]
-    2.  [Quantizing Note Lengths]
-    3.  [Quantizing with Groove]
-    4.  [Defining Groove
-        Templates]
-    5.  [Complex Groove
-        Templates]
-    6.  [Managing Groove
-        Templates]
-    7.  [Moving On]
-26. [Chapter 27 - Step Clips]
-    1.  [Step Clips Overview]
-    2.  [Inserting a Step Clip Into the
-        Edit]
-    3.  [Programming a Drum Beat with a Step
-        Clip]
-    4.  [Step Clip Actions amp;
-        Properties]
-    5.  [The Step Clip Footer]
-    6.  [Variation Options]
-    7.  [Step Clip Variation
-        Actions]
-    8.  [Step Clip Pattern Section
-        Actions]
-    9.  [Step Clip Row
-        Properties]
-    10. [Step Clip Row Actions]
-    11. [Deleting a Row]
-    12. [Velocity Gate Editor]
-    13. [Looping Step Clips]
-    14. [Render a Step Clip to
-        MIDI]
-    15. [Step Clip Presets]
-    16. [Moving On]
-27. [Chapter 29 - Using Plugins]
-    1.  [The In-line Mixer]
-    2.  [Adjusting the Size of the In-line Mixer
-        Section]
-    3.  [Working with Plugins]
-    4.  [Assigning a Quick Control
-        Parameter]
-    5.  [Third-Party Plugins]
-    6.  [Searching for Plugins]
-    7.  [Using Master Plugins]
-28. [Chapter 30 - Built-in Effects
-    Plugins]
-    1.  [Waveform Effects]
-    2.  [Volume amp; Pan Plugin]
-    3.  [Level Meter]
-    4.  [The 4-Band Equalizer]
-    5.  [Reverb]
-    6.  [Delay]
-    7.  [Chorus]
-    8.  [The Phaser]
-    9.  [The Compressor/Limiter]
-    10. [Pitch Shifter]
-    11. [The Low/High-Pass
-        Filter]
-    12. [Text Plugin]
-    13. [Saving Presets]
-    14. [Moving On]
-29. [Chapter 31 - Effects Bus
-    Tracks]
-    1.  [Create the Bus Track]
-    2.  [Adding the Effect
-        Plugin]
-    3.  [Aux Return Plugin]
-    4.  [Adding Aux Sends to the
-        Channels]
-    5.  [Adjusting the Send
-        Level]
-    6.  [Assigning the Aux Bus]
-    7.  [Solo Isolate]
-    8.  [Effects Bus Track
-        Presets]
-    9.  [Moving On]
-30. [Chapter 32 - Clip Effects]
-    1.  [Inserting Plugins on
-        Clips]
-    2.  [Removing Clip Plugins]
-    3.  [Creative Uses]
-    4.  [Echo Throw Example]
-    5.  [Moving On]
-31. [Chapter 33 -- Folder
-    Tracks]
-    1.  [Creating a Folder Track]
-    2.  [Working with Folder
-        Tracks]
-    3.  [The Folder Track VCA]
-    4.  [Editing With Folder
-        Tracks]
-    5.  [Automating a Fade within a Folder
-        Track]
-    6.  [Moving On]
-32. [Chapter 34 - Submix
-    Tracks]
-    1.  [Creating a Submix Track]
-    2.  [Working with Submix
-        Tracks]
-    3.  [Creating an Old School Submix
-        Track]
-33. [Chapter 35 - Automation]
-    1.  [Activating Automation on a
-        Track]
-    2.  [Choosing What to
-        Automate]
-    3.  [Adding Points to the Automation
-        Curve]
-    4.  [Automating Fade-ins and
-        Fade-outs]
-    5.  [Converting a Clip Fade-in or Fade-out to
-        Automation]
-    6.  [Reading Automation]
-    7.  [Automation Curve
-        Properties]
-    8.  [How to Find Out What Automation is Active for a
-        Track]
-    9.  [Remap on Tempo Change]
-    10. [Writing Automation on the
-        Fly]
-    11. [Automation Lock]
-    12. [Moving On]
-34. [Chapter 36 - Mixing Down]
-    1.  [Master Section
-        Processing]
-    2.  [Exporting to a WAV File]
-    3.  [Locating the Exported
-        File]
-    4.  [Exporting to an MP3
-        File]
-    5.  [Additional Render
-        Properties]
-    6.  [Moving On]
-35. [Chapter 37 - Macros]
-    1.  [Script Editor]
-    2.  [Creating a Macro]
-    3.  [Deleting a Macro]
-    4.  [Programming a Macro]
-    5.  [Running a Macro]
-    6.  [Javascript Programming]
-    7.  [Hover Tooltip]
-    8.  [RTZ Macro Example]
-    9.  [Merge Clips Macro
-        Example]
-    10. [Importing and Exporting
-        Macros]
-    11. [TSC Code Samples]
-    12. [My Code Samples]
-    13. [Moving On]
-36. [Chapter 38 - New in Waveform Version 8]
-    1.  [Tracktion 7 New
-        Features]
-    2.  [New Interface Look]
-    3.  [Compact Toolbar]
-    4.  [Working with Properties in Compact
-        Mode]
-    5.  [Keyboard Shortcut to Toggle the
-        Toolbar]
-    6.  [Browser Position]
-    7.  [Multiple Browser Panes]
-    8.  [Synchronized Previews]
-    9.  [Zoom Tool]
-    10. [Project Tab - Three Column
-        View]
-    11. [Project Tab - Edit
-        Previews]
-    12. [Project Tab - Get Demo
-        Songs]
-    13. [Drag to Set In-marker amp;
-        Out-marker]
-    14. [Auto Show Panels]
-    15. [Visual Plugin Selector]
-    16. [Group Clips]
-    17. [Linked Clips]
-    18. [Automation Patterns]
-    19. [Automation Ramps]
-    20. [Plugin Sidechains]
-    21. [First Run Setup
-        Progress]
-    22. [Scroll Behaviour]
-    23. [Track LFOs]
-    24. [Clip Layer Effects]
-    25. [Updated Plugin Racks]
-    26. [Mastering with
-        CloudBounce]
-    27. [Moving on]
-37. [Chapter 39 - Visual Plugin Selector]
-    1.  [Using the Visual Plugin
-        Selector]
-    2.  [Determining Plugin
-        Technology]
-    3.  [Customizing the Thumbnail
-        Image]
-    4.  [Scanning to Capture
-        Thumbnails]
-    5.  [Opening Visual Plugin Selector with a
-        Shortcut]
-38. [Chapter 40 - Track LFOs]
-    1.  [Inserting a Track LFO]
-    2.  [Track LFO Properties]
-    3.  [Other Properties]
-    4.  [Removing LFO
-        Assignments]
-    5.  [Video Tutorial]
-    6.  [Moving On]
-39. [Chapter 41 - Clip Layer Effects]
-    1.  [Volume - Volume]
-    2.  [Volume - Fade]
-    3.  [Volume - Step]
-    4.  [Time/Pitch - Pitch
-        Shift]
-    5.  [Time/Pitch - Tape Stop/Start (Pitch
-        Fade)]
-    6.  [Time/Pitch - Warp Time]
-    7.  [Effects - Plugin Layer]
-    8.  [Effects - Reverse Clip
-        Layer]
-    9.  [Mastering - Normalise
-        Layer]
-    10. [Mastering - Mono Layer]
-    11. [Mastering - Phase Invert
-        Layer]
-    12. [Moving On]
-40. [Chapter 42 - MIDI Effects]
-    1.  [Waveform Effects]
-    2.  [Waveform Utilities]
-41. [Chapter 43 - Clip Launcher]
-    1.  [Playback]
-        1.  [Playing and stopping clips]
-        2.  [Scenes]
-        3.  [Clip/Slot Properties]
-    2.  [Recording]
-    3.  [Performance Recording]
-    4.  [Sequencing (Follow Actions)]
-        1.  [Global Actions]
-        2.  [Track Scope]
-        3.  [Other Scopes]
-        4.  [Action Probabilities]
-    5.  [External Controllers]
-        1.  [Configuration]
-        2.  [Playback and Recording]
-        3.  [Mixer Control]
-42. [Reference Section]
-    1.  [Chapter 60 - Reference: Settings gt; Appearance]
-        1.  [Controls and Parameters by
-            Section]
-            1.  [Language]
-            2.  [Look and Feel]
-            3.  [Browser]
-            4.  [Clips]
-            5.  [Tracks]
-            6.  [MIDI Note Colour]
-    2.  [Chapter 66 - Reference: Settings gt; General]
-        1.  [Controls and Parameters on the Page by
-            Section]
-            1.  [Profile]
-            2.  [Startup]
-            3.  [Browser]
-            4.  [Editing]
-            5.  [Features]
-            6.  [Meters]
-            7.  [MIDI]
-            8.  [Mixing Defaults]
-            9.  [Mouse]
-            10. [Plugin Windows]
-            11. [Saving]
-            12. [Track Inputs]
-    3.  [Chapter 70 - Reference: Settings gt; Plugins]
-        1.  [Controls and
-            Parameters]
-            1.  [Scanning for
-                Plugins]
-    4.  [Chapter 72 - Reference: Settings gt; Advanced]
-        1.  [Controls and Parameters on the Advanced Page by
-            Section:]
-            1.  [Application]
-            2.  [Audio Engine]
-            3.  [Automation]
-            4.  [Experimental]
-            5.  [Low Latency Mode]
-            6.  [MIDI]
-            7.  [Performance]
-            8.  [Plugin Processing]
-            9.  [Source Files]
-    5.  [Appendix A - Video Links]
-        1.  [Creating a Tempo
-            Map]
-        2.  [Punch In/Out on the
-            fly]
-        3.  [Tracktion Compressor
-            Sidechain]
-        4.  [Track
-            Tags]
-        5.  [Automation
-            Improvements]
-        6.  [Insert
-            Plugin]
-        7.  [Creating a
-            Submix]
-        8.  [Basic Audio
-            Editing]
-        9.  [Warp
-            Time]
-        10. [Pitch
-            Fade]
-        11. [Comp
-            Groups]
-        12. [Merge Selected
-            Clips]
-        13. [Step Clips
-            Overview]
-        14. [Step Clips
-            Velocity/Gate]
-        15. [Step Clips Randomize Each
-            Step]
-        16. [Step Clips
-            Groove]
-        17. [Step Clips Route Channels to Different
-            Synths]
-        18. [Drag to Set the In-marker and
-            Out-marker]
-        19. [Track LFOs
-            Demonstration]
-        20. [Sync Preview with Multiple
-            Browsers]
-        21. [How to Invoke
-            Melodyne]
-        22. [Automation Patterns and
-            Ramps]
-
+- [Table of Contents](#table-of-contents)
+  - [About This Book](#about-this-book)
+    - [Tracktion Waveform User Guide - A Work In Process](#tracktion-waveform-user-guide---a-work-in-process)
+    - [Suggestion: Don't Print](#suggestion-dont-print)
+  - [Introduction](#introduction)
+    - [What's in the Book?](#whats-in-the-book)
+    - [Video Resources](#video-resources)
+    - [Setting Tracktion Keyboard Shortcuts](#setting-tracktion-keyboard-shortcuts)
+    - [Modifier Keys Conventions](#modifier-keys-conventions)
+    - [Moving On](#moving-on)
+  - [Installing the Demo Projects](#installing-the-demo-projects)
+    - [Establish a Waveform Projects Folder](#establish-a-waveform-projects-folder)
+    - [Project Tab: Get Demo Songs](#project-tab-get-demo-songs)
+    - [Moving On](#moving-on-1)
+  - [Audio Device Setup](#audio-device-setup)
+    - [Audio Device Setup Setup on macOS](#audio-device-setup-setup-on-macos)
+    - [Audio Device Setup in Windows](#audio-device-setup-in-windows)
+    - [Choosing the Audio Interface](#choosing-the-audio-interface)
+    - [Setting the Sample Rate](#setting-the-sample-rate)
+    - [Testing for Audio Playback](#testing-for-audio-playback)
+    - [About Latency](#about-latency)
+    - [Managing Latency](#managing-latency)
+    - [Calibrating Input Latency Compensation](#calibrating-input-latency-compensation)
+    - [Resetting to the Defaults](#resetting-to-the-defaults)
+    - [Advanced Audio Device Settings](#advanced-audio-device-settings)
+    - [Moving On](#moving-on-2)
+  - [Basic Navigation](#basic-navigation)
+    - [Tabs and Menus](#tabs-and-menus)
+    - [Controls Panel / Toolbar](#controls-panel--toolbar)
+    - [Pop-up Help](#pop-up-help)
+    - [Roll-over Help](#roll-over-help)
+    - [Creating a Project](#creating-a-project)
+    - [Opening the Edit](#opening-the-edit)
+    - [The Edit Tab](#the-edit-tab)
+    - [Basic Navigation](#basic-navigation-1)
+    - [Zooming In and Out](#zooming-in-and-out)
+    - [Positioning the Cursor](#positioning-the-cursor)
+    - [Changing the Tempo](#changing-the-tempo)
+    - [Changing Tempo at a Specific Bar](#changing-tempo-at-a-specific-bar)
+    - [Offsetting and Scaling the Tempo Curve](#offsetting-and-scaling-the-tempo-curve)
+    - [Moving On](#moving-on-3)
+  - [Getting Help](#getting-help)
+    - [Pop-up Help](#pop-up-help-1)
+    - [Roll-over Help](#roll-over-help-1)
+    - [Quick Start Guide](#quick-start-guide)
+    - [Keyboard Shortcut List](#keyboard-shortcut-list)
+    - [Tracktion Videos](#tracktion-videos)
+    - [Tracktion Forums](#tracktion-forums)
+    - [Tracktion Support](#tracktion-support)
+    - [Moving On](#moving-on-4)
+  - [The Edit Tab](#the-edit-tab-1)
+    - [The Parts of a Waveform Edit](#the-parts-of-a-waveform-edit)
+    - [The Browser](#the-browser)
+    - [The Arrangement](#the-arrangement)
+    - [Timeline](#timeline)
+    - [The Track Section](#the-track-section)
+    - [Clips](#clips)
+    - [The Mixer](#the-mixer)
+    - [The Controls Panel](#the-controls-panel)
+    - [The Menu Section](#the-menu-section)
+    - [Properties Section](#properties-section)
+    - [Master Section](#master-section)
+    - [Master Section Buttons](#master-section-buttons)
+    - [Moving On](#moving-on-5)
+  - [The Browser](#the-browser-1)
+    - [Browser Files Tab](#browser-files-tab)
+    - [Browser Presets Tab](#browser-presets-tab)
+      - [Saving Presets](#saving-presets)
+    - [Using Presets](#using-presets)
+    - [Applying Presets](#applying-presets)
+    - [Tracks Tab](#tracks-tab)
+    - [Search Tab](#search-tab)
+    - [Notifications Tab](#notifications-tab)
+    - [Markers Tab](#markers-tab)
+    - [Clipboard Tab](#clipboard-tab)
+    - [Moving On](#moving-on-6)
+  - [Using Markers](#using-markers)
+    - [In-marker \& Out-marker](#in-marker--out-marker)
+    - [Navigate Using the In-marker \& Out-marker](#navigate-using-the-in-marker--out-marker)
+    - [Zooming to the In-marker/Out-marker](#zooming-to-the-in-markerout-marker)
+    - [Looping Playback Over the Marked Region](#looping-playback-over-the-marked-region)
+    - [Auto Punch and the Marked Region](#auto-punch-and-the-marked-region)
+    - [The Marker Track](#the-marker-track)
+    - [Adding Markers](#adding-markers)
+    - [Marker Clip Properties](#marker-clip-properties)
+    - [Navigating by Markers](#navigating-by-markers)
+    - [The Browser Markers Tab](#the-browser-markers-tab)
+    - [Renumbering Markers](#renumbering-markers)
+    - [Adjust Markers (Wave File Markers)](#adjust-markers-wave-file-markers)
+    - [Moving On](#moving-on-7)
+  - [Selecting and Snapping](#selecting-and-snapping)
+    - [Selecting a Clip](#selecting-a-clip)
+    - [Auditioning a Clip](#auditioning-a-clip)
+    - [Selecting Multiple Clips](#selecting-multiple-clips)
+    - [Shift Selecting Clips](#shift-selecting-clips)
+    - [Deselecting Clips](#deselecting-clips)
+    - [Using Snap-to-Grid](#using-snap-to-grid)
+    - [Enable/Disable Snap-to-Grid](#enabledisable-snap-to-grid)
+    - [About Snap Resolution](#about-snap-resolution)
+    - [Snapping Clips to the Grid](#snapping-clips-to-the-grid)
+    - [Snapping the Cursor to the Grid](#snapping-the-cursor-to-the-grid)
+    - [Snapping Clips to Other Clips](#snapping-clips-to-other-clips)
+    - [Overriding Snap-to-Grid](#overriding-snap-to-grid)
+    - [Nudging Clips](#nudging-clips)
+    - [Nudging Notes](#nudging-notes)
+    - [Moving On](#moving-on-8)
+  - [Audio Clips and Editing Audio](#audio-clips-and-editing-audio)
+    - [Parts of an Audio Clip](#parts-of-an-audio-clip)
+    - [Moving Clips](#moving-clips)
+    - [Deleting Clips](#deleting-clips)
+    - [Audio Clip Handles](#audio-clip-handles)
+    - [Splitting a Clip](#splitting-a-clip)
+    - [Duplicating Clips](#duplicating-clips)
+    - [Fade-in/Fade-out](#fade-infade-out)
+    - [Pitch Fade](#pitch-fade)
+    - [Crossfades](#crossfades)
+    - [Drag Crossfade](#drag-crossfade)
+    - [Edge Fades](#edge-fades)
+    - [Copy and Paste](#copy-and-paste)
+    - [Clip Gain, Mute, \& Pan](#clip-gain-mute--pan)
+    - [Reversing Audio Clips](#reversing-audio-clips)
+    - [Merging Clips to One Clip](#merging-clips-to-one-clip)
+    - [Deleting a Section of Audio Removing Space](#deleting-a-section-of-audio-removing-space)
+    - [Edit with Melodyne](#edit-with-melodyne)
+    - [Moving On](#moving-on-9)
+  - [Working With Loops](#working-with-loops)
+    - [Getting Loops Into Waveform](#getting-loops-into-waveform)
+    - [Setting the Edit Tempo](#setting-the-edit-tempo)
+    - [Dragging Loops to a Track](#dragging-loops-to-a-track)
+    - [Dragging in Multiple Clips from the Browser](#dragging-in-multiple-clips-from-the-browser)
+    - [Looping the Loop](#looping-the-loop)
+    - [Duplicating Clips](#duplicating-clips-1)
+    - [Loop Properties](#loop-properties)
+    - [Moving On](#moving-on-10)
+  - [Keyboard Shortcuts](#keyboard-shortcuts)
+    - [Keyboard Shortcuts Page](#keyboard-shortcuts-page)
+    - [Setting a Keyboard Shortcut](#setting-a-keyboard-shortcut)
+    - [Changing a Keyboard Shortcut](#changing-a-keyboard-shortcut)
+    - [Saving Keyboard Shortcuts to a File](#saving-keyboard-shortcuts-to-a-file)
+    - [Loading Keyboard Shortcuts from a File](#loading-keyboard-shortcuts-from-a-file)
+    - [Printing a List of Keyboard Shortcuts](#printing-a-list-of-keyboard-shortcuts)
+    - [Moving On](#moving-on-11)
+  - [Recording Audio](#recording-audio)
+    - [Configure the Input](#configure-the-input)
+    - [The Input Object](#the-input-object)
+    - [Customizing Input Names Globally](#customizing-input-names-globally)
+    - [Customizing Input Names for an Edit](#customizing-input-names-for-an-edit)
+    - [About MIDI Inputs](#about-midi-inputs)
+    - [Setting Up Inputs for Multi-track Recording](#setting-up-inputs-for-multi-track-recording)
+    - [Number of Inputs](#number-of-inputs)
+    - [Enable a Track for Recording](#enable-a-track-for-recording)
+    - [Hit Record](#hit-record)
+    - [Enable Recording for All Inputs at Once](#enable-recording-for-all-inputs-at-once)
+    - [Input Meters](#input-meters)
+    - [Dragging the Input Object Track to Track](#dragging-the-input-object-track-to-track)
+    - [Renaming a Track](#renaming-a-track)
+    - [Recording Steps in Review](#recording-steps-in-review)
+    - [Working with the Click](#working-with-the-click)
+    - [Enabling the Click Track](#enabling-the-click-track)
+    - [Listening on Headphones While Recording](#listening-on-headphones-while-recording)
+    - [Live Input Monitoring](#live-input-monitoring)
+    - [If at First You Don't Succeed](#if-at-first-you-dont-succeed)
+    - [Abort Record and Delete the Take](#abort-record-and-delete-the-take)
+    - [Recording a Stereo Signal](#recording-a-stereo-signal)
+    - [Retrospective Record](#retrospective-record)
+    - [Safe-Record Mode](#safe-record-mode)
+    - [Moving On](#moving-on-12)
+  - [Recording Overdubs](#recording-overdubs)
+    - [Set up the Drum Loop](#set-up-the-drum-loop)
+    - [Get Ready to Record](#get-ready-to-record)
+    - [Record the Rhythm Guitar Part](#record-the-rhythm-guitar-part)
+    - [Doubling the Rhythm Guitar](#doubling-the-rhythm-guitar)
+    - [Overdub a Bassline](#overdub-a-bassline)
+    - [Rename Tracks](#rename-tracks)
+    - [Adding Additional Tracks](#adding-additional-tracks)
+    - [Rearranging Tracks](#rearranging-tracks)
+    - [Adjust the Mix](#adjust-the-mix)
+    - [Moving on](#moving-on-13)
+  - [Clean-up Editing](#clean-up-editing)
+    - [Trimming](#trimming)
+    - [Correcting Small Timing Problems](#correcting-small-timing-problems)
+    - [Correcting Timing by Slip Editing](#correcting-timing-by-slip-editing)
+    - [Fade-outs](#fade-outs)
+    - [Stretch an Ending Note](#stretch-an-ending-note)
+    - [Fixing Clicks at the Edit Points](#fixing-clicks-at-the-edit-points)
+    - [Rendering to a Single Audio Clip](#rendering-to-a-single-audio-clip)
+    - [Moving On](#moving-on-14)
+  - [Warp Time](#warp-time)
+    - [Warp Time Mode](#warp-time-mode)
+    - [The Warp Time Editor](#the-warp-time-editor)
+    - [Working with Warp Points](#working-with-warp-points)
+    - [Warp Points and Snapping](#warp-points-and-snapping)
+    - [Limitations of Warp Time editing](#limitations-of-warp-time-editing)
+    - [Time Stretch Algorithm](#time-stretch-algorithm)
+    - [Moving On](#moving-on-15)
+  - [Loop Recording](#loop-recording)
+    - [Getting into Loop Recording Mode](#getting-into-loop-recording-mode)
+    - [Loop Recording Step-by-Step](#loop-recording-step-by-step)
+    - [Selecting the Best Take](#selecting-the-best-take)
+    - [Unpacking Takes to Tracks](#unpacking-takes-to-tracks)
+    - [Moving on](#moving-on-16)
+  - [Comping](#comping)
+    - [Copy Your Edit](#copy-your-edit)
+    - [Comping Takes](#comping-takes)
+    - [Flatten Comp](#flatten-comp)
+    - [Setting up a Comp Group](#setting-up-a-comp-group)
+    - [Comping Tracks Using a Comp Group](#comping-tracks-using-a-comp-group)
+    - [Comp Group Editor](#comp-group-editor)
+    - [Moving On](#moving-on-17)
+  - [Using an Amp Simulator Plugin](#using-an-amp-simulator-plugin)
+    - [Setting Up the Track](#setting-up-the-track)
+    - [Recording with the Amp Sim](#recording-with-the-amp-sim)
+      - [Guitar \& Impedance](#guitar--impedance)
+    - [Managing Latency](#managing-latency-1)
+    - [Speed of Sound Through Air](#speed-of-sound-through-air)
+    - [Dialing in the Guitar Tone](#dialing-in-the-guitar-tone)
+    - [Using a Tuner Plugin](#using-a-tuner-plugin)
+    - [Moving On](#moving-on-18)
+  - [MIDI Setup](#midi-setup)
+    - [MIDI Drivers](#midi-drivers)
+    - [Set Up the MIDI Inputs](#set-up-the-midi-inputs)
+    - [Naming MIDI Inputs/Outputs](#naming-midi-inputsoutputs)
+    - [Disabling Unused MIDI Inputs](#disabling-unused-midi-inputs)
+    - [Configuring the Track](#configuring-the-track)
+    - [Insert a Synth Plugin](#insert-a-synth-plugin)
+    - [Using a Virtual Keyboard](#using-a-virtual-keyboard)
+    - [Moving On](#moving-on-19)
+  - [MIDI Recording](#midi-recording)
+    - [Setting up a Track](#setting-up-a-track)
+    - [Recording a MIDI Performance](#recording-a-midi-performance)
+    - [Playing Back a MIDI Performance](#playing-back-a-midi-performance)
+    - [Piano Roll View](#piano-roll-view)
+    - [MIDI Record Modes - The *Action* Property](#midi-record-modes---the-action-property)
+      - [Merge Mode](#merge-mode)
+      - [Replace Mode](#replace-mode)
+      - [Overlay Mode](#overlay-mode)
+    - [MIDI Input Quantize](#midi-input-quantize)
+    - [Moving On](#moving-on-20)
+  - [MIDI Loop Recording](#midi-loop-recording)
+    - [Loop Recording in Merge Mode](#loop-recording-in-merge-mode)
+    - [Recording to Prepare for MIDI Comping](#recording-to-prepare-for-midi-comping)
+    - [Comping MIDI Takes](#comping-midi-takes)
+    - [Flattening the Composite to a Single Clip](#flattening-the-composite-to-a-single-clip)
+    - [Moving On](#moving-on-21)
+  - [MIDI Editing](#midi-editing)
+    - [Trimming MIDI Clips](#trimming-midi-clips)
+    - [Moving MIDI Clips](#moving-midi-clips)
+    - [Moving a MIDI Clip Track-to-Track](#moving-a-midi-clip-track-to-track)
+    - [Slip Editing MIDI Clips](#slip-editing-midi-clips)
+    - [Reframing a MIDI Clip](#reframing-a-midi-clip)
+    - [Splitting a MIDI Clip](#splitting-a-midi-clip)
+    - [The MIDI Note Editor](#the-midi-note-editor)
+    - [Setting the Number of Octaves \& Note Height](#setting-the-number-of-octaves--note-height)
+    - [Mouse Wheel Options for MIDI Editing](#mouse-wheel-options-for-midi-editing)
+    - [Basic MIDI Editing - Pitch](#basic-midi-editing---pitch)
+    - [Per Note Automation](#per-note-automation)
+    - [Nudging Notes](#nudging-notes-1)
+    - [Note Length](#note-length)
+    - [Snapping During Note Editing](#snapping-during-note-editing)
+    - [Copying and Duplicating Notes](#copying-and-duplicating-notes)
+    - [Adjusting Pitch and Velocity in Properties](#adjusting-pitch-and-velocity-in-properties)
+    - [Note Start, Length, \& End](#note-start-length--end)
+    - [The Pencil Tool](#the-pencil-tool)
+    - [The Eraser Tool](#the-eraser-tool)
+    - [The Line Tool](#the-line-tool)
+    - [Note Colors](#note-colors)
+    - [Selecting Multiple Notes](#selecting-multiple-notes)
+    - [Editing the Note Velocity](#editing-the-note-velocity)
+    - [Step Entry Mode](#step-entry-mode)
+    - [Hearing Notes While Editing](#hearing-notes-while-editing)
+    - [The Velocity Editor](#the-velocity-editor)
+    - [Editing other Controller Data](#editing-other-controller-data)
+    - [Moving On](#moving-on-22)
+  - [Quantizing MIDI Notes](#quantizing-midi-notes)
+    - [How to Quantize](#how-to-quantize)
+    - [Quantizing Note Lengths](#quantizing-note-lengths)
+    - [Quantizing with Groove](#quantizing-with-groove)
+    - [Defining Groove Templates](#defining-groove-templates)
+    - [Complex Groove Templates](#complex-groove-templates)
+    - [Managing Groove Templates](#managing-groove-templates)
+    - [Moving On](#moving-on-23)
+  - [Step Clips](#step-clips)
+    - [Step Clips Overview](#step-clips-overview)
+    - [Inserting a Step Clip Into the Edit](#inserting-a-step-clip-into-the-edit)
+    - [Programming a Drum Beat with a Step Clip](#programming-a-drum-beat-with-a-step-clip)
+    - [Step Clip Actions \& Properties](#step-clip-actions--properties)
+    - [The Step Clip Footer](#the-step-clip-footer)
+    - [Variation Options](#variation-options)
+    - [Step Clip Variation Actions](#step-clip-variation-actions)
+    - [Step Clip Pattern Section Actions](#step-clip-pattern-section-actions)
+    - [Step Clip Row Properties](#step-clip-row-properties)
+    - [Step Clip Row Actions](#step-clip-row-actions)
+    - [Deleting a Row](#deleting-a-row)
+    - [Velocity Gate Editor](#velocity-gate-editor)
+    - [Looping Step Clips](#looping-step-clips)
+    - [Render a Step Clip to MIDI](#render-a-step-clip-to-midi)
+    - [Step Clip Presets](#step-clip-presets)
+    - [Moving On](#moving-on-24)
+  - [Using Plugins](#using-plugins)
+    - [The In-line Mixer](#the-in-line-mixer)
+    - [Adjusting the Size of the In-line Mixer Section](#adjusting-the-size-of-the-in-line-mixer-section)
+    - [Working with Plugins](#working-with-plugins)
+    - [Assigning a Quick Control Parameter](#assigning-a-quick-control-parameter)
+    - [Third-Party Plugins](#third-party-plugins)
+    - [Searching for Plugins](#searching-for-plugins)
+    - [Using Master Plugins](#using-master-plugins)
+  - [Built-in Effects Plugins](#built-in-effects-plugins)
+    - [Waveform Effects](#waveform-effects)
+    - [Volume \& Pan Plugin](#volume--pan-plugin)
+    - [Level Meter](#level-meter)
+    - [The 4-Band Equalizer](#the-4-band-equalizer)
+    - [Reverb](#reverb)
+    - [Delay](#delay)
+    - [Chorus](#chorus)
+    - [The Phaser](#the-phaser)
+    - [The Compressor/Limiter](#the-compressorlimiter)
+    - [Pitch Shifter](#pitch-shifter)
+    - [The Low/High-Pass Filter](#the-lowhigh-pass-filter)
+    - [Text Plugin](#text-plugin)
+    - [Saving Presets](#saving-presets-1)
+    - [Moving On](#moving-on-25)
+  - [Effects Bus Tracks](#effects-bus-tracks)
+    - [Create the Bus Track](#create-the-bus-track)
+    - [Adding the Effect Plugin](#adding-the-effect-plugin)
+    - [Aux Return Plugin](#aux-return-plugin)
+    - [Adding Aux Sends to the Channels](#adding-aux-sends-to-the-channels)
+    - [Adjusting the Send Level](#adjusting-the-send-level)
+    - [Assigning the Aux Bus](#assigning-the-aux-bus)
+    - [Solo Isolate](#solo-isolate)
+    - [Effects Bus Track Presets](#effects-bus-track-presets)
+    - [Moving On](#moving-on-26)
+  - [Clip Effects](#clip-effects)
+    - [Inserting Plugins on Clips](#inserting-plugins-on-clips)
+    - [Removing Clip Plugins](#removing-clip-plugins)
+    - [Creative Uses](#creative-uses)
+    - [Echo Throw Example](#echo-throw-example)
+    - [Moving On](#moving-on-27)
+  - [Folder Tracks](#folder-tracks)
+    - [Creating a Folder Track](#creating-a-folder-track)
+    - [Working with Folder Tracks](#working-with-folder-tracks)
+    - [The Folder Track VCA](#the-folder-track-vca)
+    - [Editing With Folder Tracks](#editing-with-folder-tracks)
+    - [Automating a Fade within a Folder Track](#automating-a-fade-within-a-folder-track)
+    - [Moving On](#moving-on-28)
+  - [Submix Tracks](#submix-tracks)
+    - [Creating a Submix Track](#creating-a-submix-track)
+    - [Working with Submix Tracks](#working-with-submix-tracks)
+    - [Creating an Old School Submix Track](#creating-an-old-school-submix-track)
+  - [Automation](#automation)
+    - [Activating Automation on a Track](#activating-automation-on-a-track)
+    - [Choosing What to Automate](#choosing-what-to-automate)
+    - [Adding Points to the Automation Curve](#adding-points-to-the-automation-curve)
+    - [Automating Fade-ins and Fade-outs](#automating-fade-ins-and-fade-outs)
+    - [Converting a Clip Fade-in or Fade-out to Automation](#converting-a-clip-fade-in-or-fade-out-to-automation)
+    - [Reading Automation](#reading-automation)
+    - [Automation Curve Properties](#automation-curve-properties)
+    - [How to Find Out What Automation is Active for a Track](#how-to-find-out-what-automation-is-active-for-a-track)
+    - [Remap on Tempo Change](#remap-on-tempo-change)
+    - [Writing Automation on the Fly](#writing-automation-on-the-fly)
+    - [Automation Lock](#automation-lock)
+    - [Moving On](#moving-on-29)
+  - [Mixing Down](#mixing-down)
+    - [Master Section Processing](#master-section-processing)
+    - [Exporting to a WAV File](#exporting-to-a-wav-file)
+    - [Locating the Exported File](#locating-the-exported-file)
+    - [Exporting to an MP3 File](#exporting-to-an-mp3-file)
+    - [Additional Render Properties](#additional-render-properties)
+    - [Moving On](#moving-on-30)
+  - [Macros](#macros)
+    - [Script Editor](#script-editor)
+    - [Creating a Macro](#creating-a-macro)
+    - [Deleting a Macro](#deleting-a-macro)
+    - [Programming a Macro](#programming-a-macro)
+    - [Running a Macro](#running-a-macro)
+    - [Javascript Programming](#javascript-programming)
+    - [Hover Tooltip](#hover-tooltip)
+    - [RTZ Macro Example](#rtz-macro-example)
+    - [Merge Clips Macro Example](#merge-clips-macro-example)
+    - [Importing and Exporting Macros](#importing-and-exporting-macros)
+    - [TSC Code Samples](#tsc-code-samples)
+    - [My Code Samples](#my-code-samples)
+    - [Moving On](#moving-on-31)
+  - [New in Waveform Version 8](#new-in-waveform-version-8)
+    - [Tracktion 7 New Features](#tracktion-7-new-features)
+    - [New Interface Look](#new-interface-look)
+    - [Compact Toolbar](#compact-toolbar)
+    - [Working with Properties in Compact Mode](#working-with-properties-in-compact-mode)
+    - [Keyboard Shortcut to Toggle the Toolbar](#keyboard-shortcut-to-toggle-the-toolbar)
+    - [Browser Position](#browser-position)
+    - [Multiple Browser Panes](#multiple-browser-panes)
+    - [Synchronized Previews](#synchronized-previews)
+    - [Zoom Tool](#zoom-tool)
+    - [Project Tab - Three Column View](#project-tab---three-column-view)
+    - [Project Tab - Edit Previews](#project-tab---edit-previews)
+    - [Project Tab - Get Demo Songs](#project-tab---get-demo-songs)
+    - [Drag to Set In-marker \& Out-marker](#drag-to-set-in-marker--out-marker)
+    - [Auto Show Panels](#auto-show-panels)
+    - [Visual Plugin Selector](#visual-plugin-selector)
+    - [Group Clips](#group-clips)
+    - [Linked Clips](#linked-clips)
+    - [Automation Patterns](#automation-patterns)
+    - [Automation Ramps](#automation-ramps)
+    - [Plugin Sidechains](#plugin-sidechains)
+    - [First Run Setup Progress](#first-run-setup-progress)
+    - [Scroll Behaviour](#scroll-behaviour)
+    - [Track LFOs](#track-lfos)
+    - [Clip Layer Effects](#clip-layer-effects)
+    - [Updated Plugin Racks](#updated-plugin-racks)
+    - [Mastering with CloudBounce](#mastering-with-cloudbounce)
+    - [Moving on](#moving-on-32)
+  - [Visual Plugin Selector](#visual-plugin-selector-1)
+    - [Using the Visual Plugin Selector](#using-the-visual-plugin-selector)
+    - [Determining Plugin Technology](#determining-plugin-technology)
+    - [Customizing the Thumbnail Image](#customizing-the-thumbnail-image)
+    - [Scanning to Capture Thumbnails](#scanning-to-capture-thumbnails)
+    - [Opening Visual Plugin Selector with a Shortcut](#opening-visual-plugin-selector-with-a-shortcut)
+  - [Track LFOs](#track-lfos-1)
+    - [Inserting a Track LFO](#inserting-a-track-lfo)
+    - [Track LFO Properties](#track-lfo-properties)
+    - [Other Properties](#other-properties)
+    - [Removing LFO Assignments](#removing-lfo-assignments)
+    - [Video Tutorial](#video-tutorial)
+    - [Moving On](#moving-on-33)
+  - [Clip Layer Effects](#clip-layer-effects-1)
+    - [Volume - Volume](#volume---volume)
+    - [Volume - Fade](#volume---fade)
+    - [Volume - Step](#volume---step)
+    - [Time/Pitch - Pitch Shift](#timepitch---pitch-shift)
+    - [Time/Pitch - Tape Stop/Start (Pitch Fade)](#timepitch---tape-stopstart-pitch-fade)
+    - [Time/Pitch - Warp Time](#timepitch---warp-time)
+    - [Effects - Plugin Layer](#effects---plugin-layer)
+    - [Effects - Reverse Clip Layer](#effects---reverse-clip-layer)
+    - [Mastering - Normalise Layer](#mastering---normalise-layer)
+    - [Mastering - Mono Layer](#mastering---mono-layer)
+    - [Mastering - Phase Invert Layer](#mastering---phase-invert-layer)
+    - [Moving On](#moving-on-34)
+  - [MIDI Effects](#midi-effects)
+    - [Waveform Effects](#waveform-effects-1)
+    - [Waveform Utilities](#waveform-utilities)
+  - [Clip Launcher](#clip-launcher)
+    - [Playback](#playback)
+      - [Playing and stopping clips](#playing-and-stopping-clips)
+      - [Scenes](#scenes)
+      - [Clip/Slot Properties](#clipslot-properties)
+    - [Recording](#recording)
+    - [Performance Recording](#performance-recording)
+    - [Sequencing (Follow Actions)](#sequencing-follow-actions)
+      - [Global Actions](#global-actions)
+      - [Track Scope](#track-scope)
+      - [Other Scopes](#other-scopes)
+      - [Action Probabilities](#action-probabilities)
+    - [External Controllers](#external-controllers)
+      - [Configuration](#configuration)
+      - [Playback and Recording](#playback-and-recording)
+      - [Mixer Control](#mixer-control)
+- [Reference Section](#reference-section)
+  - [Reference: Settings \> Appearance](#reference-settings--appearance)
+    - [Controls and Parameters by Section](#controls-and-parameters-by-section)
+      - [Language](#language)
+      - [Look and Feel](#look-and-feel)
+      - [Browser](#browser)
+      - [Clips](#clips-1)
+      - [Tracks](#tracks)
+      - [MIDI Note Colour](#midi-note-colour)
+  - [Reference: Settings \> General](#reference-settings--general)
+    - [Controls and Parameters on the Page by Section](#controls-and-parameters-on-the-page-by-section)
+      - [Profile](#profile)
+      - [Startup](#startup)
+      - [Browser](#browser-1)
+      - [Editing](#editing)
+      - [Features](#features)
+      - [Meters](#meters)
+      - [MIDI](#midi)
+      - [Mixing Defaults](#mixing-defaults)
+      - [Mouse](#mouse)
+      - [Plugin Windows](#plugin-windows)
+      - [Saving](#saving)
+      - [Track Inputs](#track-inputs)
+  - [Reference: Settings \> Plugins](#reference-settings--plugins)
+    - [Controls and Parameters](#controls-and-parameters)
+      - [Scanning for Plugins](#scanning-for-plugins)
+  - [Reference: Settings \> Advanced](#reference-settings--advanced)
+    - [Controls and Parameters on the Advanced Page by Section:](#controls-and-parameters-on-the-advanced-page-by-section)
+      - [Application](#application)
+      - [Audio Engine](#audio-engine)
+      - [Automation](#automation-1)
+      - [Experimental](#experimental)
+      - [Low Latency Mode](#low-latency-mode)
+      - [MIDI](#midi-1)
+      - [Performance](#performance)
+      - [Plugin Processing](#plugin-processing)
+      - [Source Files](#source-files)
+  - [Appendix A - Video Links](#appendix-a---video-links)
+    - [Creating a Tempo Map](#creating-a-tempo-map)
+    - [Punch In/Out on the fly](#punch-inout-on-the-fly)
+    - [Tracktion Compressor Sidechain](#tracktion-compressor-sidechain)
+    - [Track Tags](#track-tags)
+    - [Automation Improvements](#automation-improvements)
+    - [Insert Plugin](#insert-plugin)
+    - [Creating a Submix](#creating-a-submix)
+    - [Basic Audio Editing](#basic-audio-editing)
+    - [Warp Time](#warp-time-1)
+    - [Pitch Fade](#pitch-fade-1)
+    - [Comp Groups](#comp-groups)
+    - [Merge Selected Clips](#merge-selected-clips)
+    - [Step Clips Overview](#step-clips-overview-1)
+    - [Step Clips Velocity/Gate](#step-clips-velocitygate)
+    - [Step Clips Randomize Each Step](#step-clips-randomize-each-step)
+    - [Step Clips Groove](#step-clips-groove)
+    - [Step Clips Route Channels to Different Synths](#step-clips-route-channels-to-different-synths)
+    - [Drag to Set the In-marker and Out-marker](#drag-to-set-the-in-marker-and-out-marker)
+    - [Track LFOs Demonstration](#track-lfos-demonstration)
+    - [Sync Preview with Multiple Browsers](#sync-preview-with-multiple-browsers)
+    - [How to Invoke Melodyne](#how-to-invoke-melodyne)
+    - [Automation Patterns and Ramps](#automation-patterns-and-ramps)
 
 
 ## About This Book
@@ -765,7 +586,7 @@ out-of-date.
 
 
 
-## Chapter 1 - Introduction
+## Introduction
 
 Welcome to the *Waveform User Guide*. The goal of this guide is to help
 you learn Waveform. If you are coming to Waveform from another DAW, or
@@ -894,7 +715,7 @@ examples here. Get ready to explore the world of Waveform!
 
 
 
-## Chapter 3 - Installing the Demo Projects
+## Installing the Demo Projects
 
 This chapter walks through the process of installing the Waveform demo
 songs. The demos are very useful because they give you something to
@@ -955,7 +776,7 @@ With Waveform installed, and a few demo files ready to play with, it's
 time to move on to configuring your audio interface.
 
 
-## Chapter 4 - Audio Device Setup
+## Audio Device Setup
 
 To use Waveform, it is essential to configure it to work with your audio
 interface. While Waveform does work with a computer's internal audio,
@@ -1290,7 +1111,7 @@ will be ready to move on.
 
 
 
-## Chapter 5 - Basic Navigation
+## Basic Navigation
 
 This chapter is an overview of how to operate Waveform. You will also
 learn how to set up Waveform for an efficient workflow, as well as how
@@ -1677,7 +1498,7 @@ more to come!
 
 
 
-## Chapter 7 - Getting Help
+## Getting Help
 
 This chapter is a summary of the various ways to get help when working
 with Waveform.
@@ -1796,7 +1617,7 @@ Next let's get into more detail on using Waveform!
 
 
 
-## Chapter 8 - The Edit Tab
+## The Edit Tab
 
 In this chapter you will learn the layout of the Edit tab. The Edit tab
 is where most of the action occurs during recording, editing, and
@@ -2324,7 +2145,7 @@ music with Waveform.
 
 
 
-## Chapter 9 - The Browser
+## The Browser
 
 The Waveform Browser provides quick access to files, loops, plugins, and
 presets. It allows previewing loops, filtering of your Tracks by tags,
@@ -2817,7 +2638,7 @@ and mixing.
 
 
 
-## Chapter 10 - Using Markers
+## Using Markers
 
 In this chapter, You will learn about using markers in Waveform. There
 are four different kinds of markers:
@@ -3275,7 +3096,7 @@ navigation into important locations within the Edit.
 
 
 
-## Chapter 11 - Selecting and Snapping
+## Selecting and Snapping
 
 In this chapter, we start working with clips. The examples focus on
 Audio Clips and MIDI Clips. Keep in mind that most of these techniques
@@ -3523,7 +3344,7 @@ chapter.
 
 
 
-## Chapter 12 - Audio Clips and Editing Audio
+## Audio Clips and Editing Audio
 
 In this chapter, you are going to learn how to work with Audio clips.
 and how to work with the integrated editing handles that are part of
@@ -4013,7 +3834,7 @@ chapter.
 
 
 
-## Chapter 13 - Working With Loops
+## Working With Loops
 
 In this chapter we introduce the looping capabilities of Waveform. You
 can drag in files from your loop library as Audio clips, repeat them
@@ -4250,7 +4071,7 @@ libraries in Waveform, but those are the fundamentals.
 
 
 
-## Chapter 14 - Keyboard Shortcuts
+## Keyboard Shortcuts
 
 In this chapter you will learn how to customize the keyboard shortcuts
 in Waveform. In [Chapter 1] we covered how to change the
@@ -4407,7 +4228,7 @@ about that, see [Chapter 37 - Macros].
 
 
 
-## Chapter 15 - Recording Audio
+## Recording Audio
 
 Now it's time to learn how to record your own instrument or vocal tracks
 into Waveform. First, you will learn how to configure track inputs for
@@ -4987,7 +4808,7 @@ next chapter we will continue on with overdub recording.
 
 
 
-## Chapter 16 - Recording Overdubs
+## Recording Overdubs
 
 In this chapter we walk through an example of recording a simple song.
 In the previous chapter, we explained how to use the *Click* feature to
@@ -5245,7 +5066,7 @@ how to work with tracks in Waveform.
 
 
 
-## Chapter 17 - Clean-up Editing
+## Clean-up Editing
 
 After you have some basic tracks recored, you can use the Waveform
 editing tools to clean up the clips and fix small problems with the
@@ -5542,7 +5363,7 @@ single clip.
 
 
 
-## Chapter 18 - Warp Time
+## Warp Time
 
 Warp Time is an audio editing option that was introduced in T6. Rather
 than needing to split out notes to move them, as discussed in the
@@ -5721,7 +5542,7 @@ potential to manipulate the timing of your Audio clips.
 
 
 
-## Chapter 19 - Loop Recording
+## Loop Recording
 
 Loop recording is a really cool way to quickly record multiple takes of
 a part onto a single track. Following loop recording, you can easily
@@ -5828,7 +5649,7 @@ comping, which is covered in the next chapter.
 
 
 
-## Chapter 20 - Comping
+## Comping
 
 In this chapter, we're going to go over the cool comping features in
 Waveform. Comping is an editing technique where you select the best
@@ -6101,7 +5922,7 @@ learning Waveform, make sure to explore these powerful features.
 
 
 
-## Chapter 21 - Using an Amp Simulator Plugin
+## Using an Amp Simulator Plugin
 
 In this chapter, you will learn how to use an amp simulator plugin while
 recording direct with an electric guitar in Waveform. Out of the box,
@@ -6353,7 +6174,7 @@ blend the sound of the amp sim with the real amp when mixing.
 
 
 
-## Chapter 22 - MIDI Setup
+## MIDI Setup
 
 We're going to move on to MIDI recording and editing in this and the
 next few chapters. The first step is to set up a MIDI keyboard so that
@@ -6553,7 +6374,7 @@ the track!
 
 
 
-## Chapter 23 - MIDI Recording
+## MIDI Recording
 
 In this chapter you'll learn how to record a MIDI performance from your
 controller. Your controller could be a keyboard or any other sort of
@@ -6771,7 +6592,7 @@ with MIDI!
 
 
 
-## Chapter 24 - MIDI Loop Recording
+## MIDI Loop Recording
 
 In this chapter you'll learn about loop recording and MIDI. Loop
 recording in merge mode can be useful for layering up a drum part, or
@@ -6923,7 +6744,7 @@ how to edit MIDI clips and MIDI notes.
 
 
 
-## Chapter 25 - MIDI Editing
+## MIDI Editing
 
 In this chapter you will learn MIDI editing. There are two aspects to
 MIDI editing. You can, of course, edit individual MIDI notes, but you
@@ -7401,7 +7222,7 @@ quantizing MIDI notes in the next chapter.
 
 
 
-## Chapter 26 - Quantizing MIDI Notes
+## Quantizing MIDI Notes
 
 The idea of quantizing is to correct the timing your MIDI performances.
 At a basic level, quantizing snaps each note to the nearest correct note
@@ -7663,7 +7484,7 @@ thing: Step clips. And that is up next!
 
 
 
-## Chapter 27 - Step Clips
+## Step Clips
 
 On the surface, a Step clip is a simple MIDI step sequencer, allowing
 you to turn notes on and off with a simple click. That is correct but
@@ -8364,7 +8185,7 @@ Synths](https://w-edstrom.wistia.com/medias/vncjr2ilh9)
 
 
 
-## Chapter 29 - Using Plugins
+## Using Plugins
 
 In this chapter, we will show you how to apply effects plugins using the
 In-line mixer or the separate mixer window.
@@ -8650,7 +8471,7 @@ alt="Right-click to *Add new plugin*" />
 
 
 
-## Chapter 30 - Built-in Effects Plugins
+## Built-in Effects Plugins
 
 The Waveform built-in effects are really quite simple. They act as
 plugins that you can combine to build up more complex effects chains in
@@ -9088,7 +8909,7 @@ creative potential when composing or mixing.
 
 
 
-## Chapter 31 - Effects Bus Tracks
+## Effects Bus Tracks
 
 In this chapter, you'll learn how to set up an effects bus track in
 Waveform. A *bus track* is configured to be shared by multiple tracks
@@ -9347,7 +9168,7 @@ is very straight forward.
 
 
 
-## Chapter 32 - Clip Effects
+## Clip Effects
 
 In Chapters 29 through 31 we covered using effects plugins in a variety
 of ways. Now, we want to show you how to apply plugins to individual
@@ -9428,7 +9249,7 @@ easy to use in Waveform, and they unlock all kinds of creative options!
 
 
 
-## Chapter 33 -- Folder Tracks
+## Folder Tracks
 
 With the Folder Tracks feature, you collect a group of tracks into a
 folder, allowing to you work with them together as unit. The obvious
@@ -9701,7 +9522,7 @@ can do with Folder Tracks.
 
 
 
-## Chapter 34 - Submix Tracks
+## Submix Tracks
 
 In professional mixing, it is common to submix drums to a stereo bus to
 add compression, EQ, and limiting before mixing it with other other
@@ -9821,7 +9642,7 @@ largely on which kind of tracks and the style of music.
 
 
 
-## Chapter 35 - Automation
+## Automation
 
 This chapter is an introduction to the automation features in Waveform.
 Automation allows you to program changes to many of the parameters that
@@ -10232,7 +10053,7 @@ automate them.
 
 
 
-## Chapter 36 - Mixing Down
+## Mixing Down
 
 In this chapter we're going to go over the steps required to mix down
 your Edit to a WAV file or MP3 file.
@@ -10521,7 +10342,7 @@ about Waveform and your own music. Have fun, and make a lot of music.
 
 
 
-## Chapter 37 - Macros
+## Macros
 
 Waveform includes not only programmable shortcuts, but also a full macro
 programming environment. You can develop keyboard shortcuts that combine
@@ -10871,7 +10692,7 @@ to explore the powerful capabilities of macro programming in Waveform.
 
 
 
-## Chapter 38 - New in Waveform Version 8
+## New in Waveform Version 8
 
 Waveform version 8 has many new and exciting features, that both enhance
 the workflow and open up new creative potential. New features include:
@@ -11873,7 +11694,7 @@ new additions.
 
 
 
-## Chapter 39 - Visual Plugin Selector
+## Visual Plugin Selector
 
 Waveform's Plugin object has useful option when working with plugins:
 Right-click it to open the Visual Plugin selector. This chapter walks
@@ -12028,7 +11849,7 @@ used Option + F11 / Alt + F11.
 
 
 
-## Chapter 40 - Track LFOs
+## Track LFOs
 
 Track LFOs allow you to quickly provide movement to any automatable
 plugin parameter. In this chapter, we will show you how to use the Track
@@ -12182,7 +12003,7 @@ aggressive tremolo. The best part is that the are super simple to use.
 
 
 
-## Chapter 41 - Clip Layer Effects
+## Clip Layer Effects
 
 Clip Layer effects were introduced with T7. They offer quick offline
 rendering of many common audio processes but arranged as layers. You can
@@ -12488,7 +12309,7 @@ that have yet to be discovered, that leverage the power of Clip Layers.
 
 
 
-## Chapter 42 - MIDI Effects
+## MIDI Effects
 
 Waveform offers several MIDI effects. These effects don't have any sound
 of their own. They modify the MIDI data coming from the MIDI clips on a
@@ -12557,7 +12378,7 @@ these before a virtual instrument to have any effect.
 :   Use this to use any Rewire compatible DAW as a plugin within
     Waveform.
 
-## Chapter 43 - Clip Launcher
+## Clip Launcher
 
 ### Playback
 
@@ -12907,7 +12728,7 @@ hardware device user manual for specific capabilities.
 
 
 
-## Chapter 60 - Reference: Settings \> Appearance
+## Reference: Settings \> Appearance
 
 Appearance: Set the language and overall look of Waveform. Tweak the
 look of tracks, clips and notes to your preferences.
@@ -13087,7 +12908,7 @@ multicolor option the MIDI editor
 
 
 
-## Chapter 66 - Reference: Settings \> General
+## Reference: Settings \> General
 
 The Settings \> General is the key settings page for customising
 Waveform to match the way you like to work.
@@ -13386,7 +13207,7 @@ you.
 
 
 
-## Chapter 70 - Reference: Settings \> Plugins
+## Reference: Settings \> Plugins
 
 Use the Settings tab, Plugins page to scan for third-party plugins.
 Manage which plugins are available to your edits. Create a list of
@@ -13566,7 +13387,7 @@ to access plugins.
 
 
 
-## Chapter 72 - Reference: Settings \> Advanced
+## Reference: Settings \> Advanced
 
 Advanced: This page includes technical options that can usually be left
 at the default settings. Advanced users can tweak these settings to
