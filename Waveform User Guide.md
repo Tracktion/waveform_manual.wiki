@@ -1477,7 +1477,7 @@ with Waveform.
 The first source of help is pop-up help. While useful at times, you can
 also turn off pop-up help with *Options \> Help \> Turn off pop-up
 help*. Press F1 to view pop-up help for the item under the pointer.
-Refer to [Chapter 5](pop-up-help) for an illustrated guide to pop-up
+Refer to [Pop-up Help](pop-up-help) for an illustrated guide to pop-up
 help.
 
 ### Roll-over Help
@@ -1670,8 +1670,7 @@ Clipboard
     plugins, or racks. It is particularly useful when copying items from
     other projects on the Projects tab.
 
-For much more about the Browser check out [Chapter 9 - The
-Browser].
+For much more about the Browser check out [The Browser](the-browser).
 
 **Tip:** Resize the Browser by dragging the right edge left or right.
 This is particularly helpful when working with the Search tab, which has
@@ -1744,8 +1743,8 @@ The Plugin Object
     an audio effect plugin or virtual instrument. When you drop the
     Plugin object, you get a menu of all available plugins and
     instruments. You can control the organization of the menu from the
-    Settings tab Plugins page. Refer to [Chapter 29 - Using
-    Plugins] for much more about inserting and using
+    Settings tab Plugins page. Refer to [Using
+    Plugins](using-plugins) for much more about inserting and using
     plugins.
 
 Show/Hide Buttons
@@ -1817,7 +1816,7 @@ Audio Clips
     change the pitch, timing, or speed. You can also edit Audio clips
     with Melodyne to adjust the intonation of recorded notes. T7 gives
     you Clip Layer Effects for even more options to manipulate audio
-    clips. See [Chapter 41 - Clip Layer Effects] to learn
+    clips. See [Clip Layer Effects](clip-layer-effects) to learn
     about this new type of audio processing.
 
 
@@ -2477,8 +2476,7 @@ selected marker or change its name in Properties.
 
 *Browser, Markers Tab*
 
-We have complete coverage of Markers and the Markers tab in [Chapter
-10 - Using Markers].
+We have complete coverage of Markers and the Markers tab in [Using Markers](using-markers).
 
 ### Clipboard Tab
 
@@ -2996,7 +2994,7 @@ clip that you want to add to the selection.
 Once you have multiple clips selected, you can perform operations on
 them as a group, such as moving them by dragging, duplicating, or
 deleting them. We'll cover more about clip editing operations in
-[Chapter 12 - Basic Audio Editing]. To clear a multiple
+[Basic Audio Editing](basic-audio-editing). To clear a multiple
 selection, simply press the Esc key.
 
 Another way to make a multiple selection is to use the lasso tool.
@@ -3150,8 +3148,7 @@ nudge move is by the grid increment.
 ### Nudging Notes
 
 Snapping is useful when working with Audio clips, but even more so when
-working with MIDI notes. We cover MIDI editing in [Chapter
-25] However, here is a preview while we are on the topic of
+working with MIDI notes. We cover MIDI editing in [MIDI editing](midi-editing) However, here is a preview while we are on the topic of
 nudging.
 
 
@@ -3216,8 +3213,7 @@ Body
 
 Plugins
 :   Audio clips can host plugins directly, so you might see one or more
-    plugins right on the clip body. Learn more about that in [Chapter
-    32 - Clip Effects].
+    plugins right on the clip body. Learn more about that in [Clip Effects](clip-effects).
 
 
 ![](images/12----04.png)
@@ -3791,8 +3787,7 @@ Auto-Tempo
 Warp Time
 :   With *Warp Time* enabled the waveform view to the right becomes a
     Warp Time editor. You can add warp points and do fine timing
-    adjustments. This powerful feature is covered in detail in [Chapter
-    18 - Warp Time].
+    adjustments. This powerful feature is covered in detail in [Warp Time](warp-time).
 
 Time Signature
 :   Edit *Time Signature* values to set the time signature of the file.
@@ -3863,7 +3858,7 @@ libraries in Waveform, but those are the fundamentals.
 ## Keyboard Shortcuts
 
 In this chapter you will learn how to customize the keyboard shortcuts
-in Waveform. In [Chapter 1] we covered how to change the
+in Waveform. In [Introduction](introduction) we covered how to change the
 default keyboard mapping. In short, go to the Settings tab and select
 the Keyboard Shortcuts page. Then near the bottom of the page click
 *Reset to Defaults*, and choose *Use alternative Waveform key-mappings*.
@@ -3997,7 +3992,7 @@ using normal web browser features.
 At this point you should have a good handle on how to customize the
 keyboard shortcuts in Waveform. Since T6, Waveform offers powerful macro
 scripting you can use to further customize keyboard shortcuts. For more
-about that, see [Chapter 37 - Macros].
+about that, see [Macros](macros).
 
 
 
@@ -4014,8 +4009,8 @@ time.
 
 ### Configure the Input
 
-We covered audio device setup back in [Chapter 4 - Audio Device
-Setup]. Refer back that chapter if you have any questions
+We covered audio device setup back in [Audio Device
+Setup](audio-device-setup). Refer back that chapter if you have any questions
 about setting up your audio interface.
 
 As a reminder, before recording with Waveform you need to use the
@@ -4793,7 +4788,7 @@ how to work with tracks in Waveform.
 
 After you have some basic tracks recored, you can use the Waveform
 editing tools to clean up the clips and fix small problems with the
-takes. We covered Audio clip editing in [Chapter 12]. In
+takes. We covered Audio clip editing in [Audio Clips and Editing Audio](audio-clips-and-editing-audio). In
 this chapter we will show you a few practical examples of how to use
 them.
 
@@ -4938,7 +4933,7 @@ you want to the note to start.
 
 **Note:** If you have automatic crossfade turned on then as you move one
 clip to overlap another, a crossfade will be created automatically. See
-[Chapter 12] for more about crossfades.
+[Audio Clips and Editing Audio](audio-clips-and-editing-audio) for more about crossfades.
 
 ### Fade-outs
 
@@ -5068,7 +5063,7 @@ The implementation is actually very simple. You can get up and running
 with Warp Time very quickly.
 
 **Tip:** Since T7, Warp time is also available as one of the Clip Layer
-Layer effects, as described in [Chapter 41]
+Layer effects, as described in [Clip Layer Effects](clip-layer-effects)
 
 ### Warp Time Mode
 
@@ -5231,7 +5226,7 @@ during playback.
 Loop recording also sets you up to use the track comping tools that are
 built into Waveform. Comping allows you to go phrase by phrase through
 the different takes and choose the best parts and create a composite
-best take. We cover comping in detail in [Chapter 20].
+best take. We cover comping in detail in [Comping](comping).
 
 ### Getting into Loop Recording Mode
 
@@ -5330,7 +5325,7 @@ to create the best possible take. Engineers have been doing this for
 years, but Traction makes it much easier than the traditional methods.
 
 Comping typically starts with takes recorded in *Loop* mode, covered in
-[Chapter 19 - Loop Recording].
+[Loop Recording](loop-recording).
 
 Loop recording used to be a prerequisite for doing comping. Starting
 with T6, Waveform also allows you to build composites from any
@@ -5344,8 +5339,7 @@ This is so you can return to the raw takes, in the event you later wish
 to do the composite a different way.
 
 **Note:** We are assuming that you have already recorded using the
-technique in the previous chapter. If not, go back to [Chapter
-19] and get some takes recorded!
+technique in the previous chapter. If not, go back to [Loop Recording](loop-recording) and get some takes recorded!
 
 1.  When you finish loop recording, make sure to save the Edit with
     *Save \> Save edit* (Cmd + S / ctrl + S).
@@ -5592,7 +5586,7 @@ Boogex, used as an example for this chapter. You can download it from
 Here is the setup:
 
 1.  Connect your guitar to the high impedance input on your audio
-    interface as described in [Chapter 16]. If your interface
+    interface as described in [Audio Device Setup](audio-device-setup). If your interface
     doesn't have a guitar input then use a suitable preamp.
 
 
@@ -6028,8 +6022,7 @@ interface will open up for the instrument plugin. Choose a suitable
 preset for the part.
 
 We covered all of this in the previous chapter. If when you play notes
-on your controller you don't hear anything, go back to [Chapter
-22] and make sure the MIDI input is set up correctly.
+on your controller you don't hear anything, go back to [MIDI Setup](midi-setup) and make sure the MIDI input is set up correctly.
 
 ### Recording a MIDI Performance
 
@@ -6061,16 +6054,16 @@ Recording MIDI is very much like recording audio:
 1.  To stop, either press R again or just hit the space bar.
 
 **Tip:** To record your MIDI performance with a metronome click,
-configure and enable *Click* using the procedure outlined in[Chapter
-15].
+configure and enable *Click* using the procedure outlined in [MIDI
+Editing](midi-editing).
 
 ### Playing Back a MIDI Performance
 
 If everything went according to plan, you'll have created a MIDI clip.
 Notice, the MIDI notes on the clip. If you zoom the track vertically,
 the MIDI clip will, at one point, flip to the MIDI editor mode. In this
-mode, you can edit MIDI notes, which we cover in [Chapter 25 - MIDI
-Editing].
+mode, you can edit MIDI notes, which we cover in [MIDI
+Editing](midi-editing).
 
 
 ![](images/missing.png)
@@ -6187,7 +6180,7 @@ a piano part.
 result during playback.
 
 There are other ways (Apply Groove) to quantize after the fact. We'll be
-getting into that in [Chapter 26 - Quantizing MIDI Notes].
+getting into that in [Quantizing MIDI Notes](quantizing-midi-notes).
 
 ### Moving On
 
@@ -7675,7 +7668,7 @@ In-line mixer or the separate mixer window.
 
 **Note:** Scanning plugins and setting up a favorites plugin list are
 done on the Settings tab, Plugins page. Check the reference section
-[Chapter 70]to learn more about that.
+[Reference: Settings > Plugins](reference-settings--plugins) to learn more about that.
 
 ### The In-line Mixer
 
@@ -10398,8 +10391,7 @@ want to use it somewhere else, copy it first.
 
 The Menu at the lower left of the Project tab includes a new button:
 *Get Demo Songs*. Click that for a quick way to download some Waveform
-demo Projects. For a full description of this feature refer to [Chapter
-3 - Installing the Demo Projects].
+demo Projects. For a full description of this feature refer to [Installing the Demo Projects](installing-the-demo-projects).
 
 ### Drag to Set In-marker & Out-marker
 
@@ -10447,8 +10439,8 @@ Behaviour page.
 
 With T7, The Plugin object shows a new right-click option to open the
 Visual Plugin Selector. Once open, you can drag a plugin thumbnail to
-the mixer in the normal way. See [Chapter 39 - Visual Plugin
-Selector] for a complete explanation of this feature.
+the mixer in the normal way. See [Visual Plugin
+Selector](visual-plugin-selector) for a complete explanation of this feature.
 
 ### Group Clips
 
@@ -10700,8 +10692,7 @@ These new features are easy to miss at first glance, but they provide
 tremendous creative potential when programming automation.
 
 **Tip:** The automation ramp features are also available when working
-the *Volume & Pan* Clip Layer effect which is explained in [Chapter 41 -
-Clip Layer Effects].
+the *Volume & Pan* Clip Layer effect which is explained in [Clip Layer Effects](clip-layer-effects).
 
 **Video Clip:** Here is a [video clip](https://youtu.be/koDUoO3XD-0)
 that demonstrates the automation ramp modifiers.
@@ -10788,7 +10779,7 @@ enabled and the other two options off.
 Starting with T7, Waveform offers a way to modulate plugin parameters
 without drawing in automation curves. This is done using *Track LFOs.*
 Track LFOs can be assigned to one or more plugin parameters. Track LFOs
-can also be beat synced to the Edit. [Chapter 40] has a
+can also be beat synced to the Edit. [Track LFOs](track-lfos) has a
 full explanation of Track LFOs.
 
 ### Clip Layer Effects
@@ -10796,15 +10787,14 @@ full explanation of Track LFOs.
 Clip Layer effects are an interesting way to apply common audio
 manipulations using layers. Clip Layer effects are accessed from the
 *FX* icon that appears on the header of Audio clips. Learn all about
-this powerful new feature in [Chapter 41 - Clip Layer
-Effects].
+this powerful new feature in [Clip Layer
+Effects](clip-layer-effects).
 
 ### Updated Plugin Racks
 
 Plugin racks will be covered in more detail in a future revision of this
 user's manual. In the meantime, check out this video series at Groove 3
-called [Tracktion Plugin Racks
-Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/Tracktion-Plugin-Racks-Explained).
+called [Tracktion Plugin Racks Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/Tracktion-Plugin-Racks-Explained).
 The series covers all the essentials of creating effects chains as well
 as using racks to route multi-output virtual instruments to different
 
@@ -11184,7 +11174,7 @@ the volume automation curve itself. To do so, click on the volume curve
 (which initially shows up as a line) and then you have access to the
 Properties for the that.
 
-**Tip:** See [Chapter 35] for more on editing the
+**Tip:** See [Automation](automation) for more on editing the
 automation curve. Everything about editing automation curves for tracks
 applies to volume Clip Layers as well.
 
