@@ -1122,12 +1122,11 @@ to change the tempo of your song.
 With Waveform open, you can see the Projects tab and the Settings tab.
 Click on the tab name or icon to switch to that tab.
 
-<figure class="image" style="width: 183px">
-<img src="images/05----02.png" style="width: 100%"
-alt="Projects Tab &amp; Settings Tab" />
-<figcaption aria-hidden="true">Projects Tab &amp; Settings
-Tab</figcaption>
-</figure>
+
+![](images/05----02.png)
+
+*Projects Tab & Settings Tab*
+
 
 Notice that there are no menus along top, as with other macOS and
 Windows programs. Menus are accessed by pressing the menu "hamburger"
@@ -1137,18 +1136,15 @@ Menus are located at the left side of the Controls panel if you have it
 expanded. The Menus are different depending on if you are on the
 Projects tab or an Edit tab.
 
-<figure class="image" style="width: 160px">
-<img src="images/05----04.png" style="width: 100%"
-alt="Menu Section in the Projects Tab" />
-<figcaption aria-hidden="true">Menu Section in the Projects
-Tab</figcaption>
-</figure>
 
-<figure class="image" style="width: 297px">
-<img src="images/05----03.png" style="width: 100%"
-alt="Menu Section in the Edit Tab" />
-<figcaption aria-hidden="true">Menu Section in the Edit Tab</figcaption>
-</figure>
+![](images/05----04.png)
+
+*Menu Section in the Projects Tab*
+
+
+![](images/05----03.png)
+
+*Menu Section in the Edit Tab*
 
 The only useful item you will find in the normal menu location is the
 command to close Waveform.
@@ -1160,12 +1156,10 @@ contains the menu, Properties and the Master section. The controls panel
 can optionally be collapsed to a compact toolbar. To switch between the
 full Controls panel and the Compact toolbar press F11.
 
-<figure class="image" style="width: 394px">
-<img src="images/05----04b.png" style="width: 100%"
-alt="Opening the Menu Section from the Compact Toolbar" />
-<figcaption aria-hidden="true">Opening the Menu Section from the Compact
-Toolbar</figcaption>
-</figure>
+
+![](images/05----04b.png)
+
+*Opening the Menu Section from the Compact Toolbar*
 
 You can access the menu panel from the compact toolbar by pressing the
 "hamburger" icon. The menu will open in a pop-up with all the normal
@@ -1173,23 +1167,20 @@ features.
 
 ### Pop-up Help
 
-<figure class="image" style="width: 280px">
-<img src="images/05----05.png" style="width: 100%"
-alt="Example of a Pop-up Help Message" />
-<figcaption aria-hidden="true">Example of a Pop-up Help
-Message</figcaption>
-</figure>
+
+![](images/05----05.png)
+
+*Example of a Pop-up Help Message*
 
 Pop-up help is helpful for the first few minutes, but you may not wish
 to use it after you are more familiar with the program. If you are using
 the alternative Waveform key-mappings, you can see available pop-up help
 by pointing at an item on screen and pressing F1.
 
-<figure class="image" style="width: 468px">
-<img src="images/05----06.png" style="width: 100%"
-alt="Disabling Pop-up Help" />
-<figcaption aria-hidden="true">Disabling Pop-up Help</figcaption>
-</figure>
+
+![](images/05----06.png)
+
+*Disabling Pop-up Help*
 
 Disable pop-up help from the Menu section using *Help \> Pop-up help*.
 De-select *Enable pop-up help*.
@@ -1201,11 +1192,10 @@ Rollover help messages appear in the upper right for controls and
 objects. The messages appear automatically as you roll over items on the
 screen.
 
-<figure class="image" style="width: 237px">
-<img src="images/05----07.png" style="width: 100%"
-alt="Example of Rollover Help" />
-<figcaption aria-hidden="true">Example of Rollover Help</figcaption>
-</figure>
+
+![](images/05----07.png)
+
+*Example of Rollover Help*
 
 **Tip:** If you find any help messages wrong or unclear, please a
 message and screenshot to support@tracktion.com
@@ -1215,12 +1205,10 @@ message and screenshot to support@tracktion.com
 The very first step to produce a song in Waveform is to create a
 project. To do so:
 
-<figure class="image" style="width: 160px">
-<img src="images/05----08.png" style="width: 100%"
-alt="The *New Project* button on the Projects tab" />
-<figcaption>The <em>New Project</em> button on the Projects
-tab</figcaption>
-</figure>
+
+![](images/05----08.png)
+
+*The *New Project* button on the Projects tab*
 
 1.  Go to the Projects tab
 2.  Click *New Project* and the New Project dialog box appears
@@ -1228,11 +1216,10 @@ tab</figcaption>
 4.  Select the *Location*
 5.  Click *Create Project*
 
-<figure class="image" style="width: 205px">
-<img src="images/05----09.png" style="width: 100%"
-alt="The New Project Dialog Box" />
-<figcaption aria-hidden="true">The New Project Dialog Box</figcaption>
-</figure>
+
+![](images/05----09.png)
+
+*The New Project Dialog Box*
 
 Click *Create Project* it will open to the Edit where you can compose,
 record, and mix. Click back to the Project tab and you will see the
@@ -1243,22 +1230,20 @@ For now, the most important entry in the "All Items" list follows the
 word "edit"; that file is called an Edit. In our example, the Edit name
 is "SummerSong100 Edit 1."
 
-<figure class="image" style="width: 467px">
-<img src="images/05----10.png" style="width: 100%"
-alt="All Items List" />
-<figcaption aria-hidden="true">All Items List</figcaption>
-</figure>
+
+![](images/05----10.png)
+
+*All Items List*
 
 N\>**Note:** Creating a project creates a folder, that in turn contains
 sub-folders that contain the project media, a Project file (`.Waveform`)
 and an Edit file (`songname.tractionedit`). The folder, Project, and
 Edit all use the name you provided in the New Project dialog box.
 
-<figure class="image" style="width: 162px">
-<img src="images/05----11.png" style="width: 100%"
-alt="Project Folder on Disk" />
-<figcaption aria-hidden="true">Project Folder on Disk</figcaption>
-</figure>
+
+![](images/05----11.png)
+
+*Project Folder on Disk*
 
 ### Opening the Edit
 
@@ -1296,11 +1281,10 @@ Start and Stop Playback
     located on the transport in the Master Section. Alternatively, press
     the Spacebar to toggle between start and stop.
 
-<figure class="image" style="width: 415px">
-<img src="images/05----01.png" style="width: 100%"
-alt="Return to Start on Stop" />
-<figcaption aria-hidden="true">Return to Start on Stop</figcaption>
-</figure>
+
+![](images/05----01.png)
+
+*Return to Start on Stop*
 
 **Tip:** By default, the cursor will jump back to the start position
 when you stop playback. If you would like the cursor to instead remain
@@ -1321,12 +1305,10 @@ Here are some basic ways to control zooming:
 keyboard shortcuts. These are also available from the Zoom menu by
 right-clicking the Timeline.
 
-<figure class="image" style="width: 468px">
-<img src="images/05----01b.png" style="width: 100%"
-alt="Zoom Actions on Timeline Context Menu" />
-<figcaption aria-hidden="true">Zoom Actions on Timeline Context
-Menu</figcaption>
-</figure>
+
+![](images/05----01b.png)
+
+*Zoom Actions on Timeline Context Menu*
 
 You can also use the quick zoom tool:
 
@@ -1359,12 +1341,10 @@ There are numerous ways to position the cursor, including:
 the background or the body of clips, de-select the option "Clicking the
 background locates the cursor" in Settings \> General \> Editing
 
-<figure class="image" style="width: 325px">
-<img src="images/05----13.png" style="width: 100%"
-alt="Drag to Position Cursor Setting" />
-<figcaption aria-hidden="true">Drag to Position Cursor
-Setting</figcaption>
-</figure>
+
+![](images/05----13.png)
+
+*Drag to Position Cursor Setting*
 
 **Tip:** You can change the way clicking on the Timeline works by
 selecting *Options \> Timeline drag action \> Drag to position
@@ -1382,41 +1362,35 @@ Tempo in Waveform is managed using the Tempo track at the top of the
 screen. You can hide or show the Tempo track using the *Eye* panel
 selector at the upper right F9.
 
-<figure class="image" style="width: 275px">
-<img src="images/05----14.png" style="width: 100%"
-alt="Show or Hide the Tempo Track with the *Eye* Panel Selector F9" />
-<figcaption>Show or Hide the Tempo Track with the <em>Eye</em> Panel
-Selector F9</figcaption>
-</figure>
+
+![](images/05----14.png)
+
+*Show or Hide the Tempo Track with the *Eye* Panel Selector F9*
 
 The Tempo is represented as a line in the Tempo track. This line is
 called the "Tempo Curve." For a fixed tempo tune it will appear as a
 line set to a beats-per-minute (BPM) value.
 
-<figure class="image" style="width: 200px">
-<img src="images/05----15.png" style="width: 100%"
-alt="Fixed BPM Tempo Curve" />
-<figcaption aria-hidden="true">Fixed BPM Tempo Curve</figcaption>
-</figure>
+
+![](images/05----15.png)
+
+*Fixed BPM Tempo Curve*
 
 For tunes with tempo changes it might appear with step ups or step downs
 in tempo, or even gradual tempo changes represented as curves (thus the
 name Tempo Curve). In other software this is often called a "tempo map."
 
-<figure class="image" style="width: 275px">
-<img src="images/05----16.png" style="width: 100%"
-alt="Varying BPM Tempo Curve" />
-<figcaption aria-hidden="true">Varying BPM Tempo Curve</figcaption>
-</figure>
+
+![](images/05----16.png)
+
+*Varying BPM Tempo Curve*
 
 To change the tempo of your Edit:
 
-<figure class="image" style="width: 468px">
-<img src="images/05----17.png" style="width: 100%"
-alt="Changing Tempo: *A*, Click BPM Readout. *B*, Adjust BPM property." />
-<figcaption>Changing Tempo: <em>A</em>, Click BPM Readout. <em>B</em>,
-Adjust BPM property.</figcaption>
-</figure>
+
+![](images/05----17.png)
+
+*Changing Tempo: *A*, Click BPM Readout. *B*, Adjust BPM property.*
 
 1.  Click the tempo BMP readout in the Master section. The Properties
     section will show the Tempo properties
@@ -1437,12 +1411,10 @@ Map](https://youtu.be/leqRsEZRUJI)
 To change the tempo at a specific bar, use the action *Insert tempo
 change at cursor* (Opt + T / Alt + T). Here are the steps:
 
-<figure class="image" style="width: 275px">
-<img src="images/05----18.png" style="width: 100%"
-alt="Right-click Timeline: *Insert tempo change at cursor*" />
-<figcaption>Right-click Timeline: <em>Insert tempo change at
-cursor</em></figcaption>
-</figure>
+
+![](images/05----18.png)
+
+*Right-click Timeline: *Insert tempo change at cursor**
 
 1.  Position the cursor where you want the tempo change to occur
 2.  Right-click on the timeline, and select *Insert tempo change at
@@ -1467,12 +1439,10 @@ Removing all Tempo Changes
 
 ### Offsetting and Scaling the Tempo Curve
 
-<figure class="image" style="width: 225px">
-<img src="images/05----19.png" style="width: 100%"
-alt="Displace Curve and Scale Curve Controls" />
-<figcaption aria-hidden="true">Displace Curve and Scale Curve
-Controls</figcaption>
-</figure>
+
+![](images/05----19.png)
+
+*Displace Curve and Scale Curve Controls*
 
 Displace Tempo Curve
 :   Click anywhere on the Tempo Curve. In Properties, drag left or right
@@ -1528,22 +1498,19 @@ Studying the keyboard shortcut list, is a great way to get more familiar
 with Waveform. Navigate to the Settings tab, Keyboard Shortcuts page.
 Here you will see all the assignable actions grouped by category.
 
-<figure class="image" style="width: 332px">
-<img src="images/07----03.png" style="width: 100%"
-alt="View as HTML Button" />
-<figcaption aria-hidden="true">View as HTML Button</figcaption>
-</figure>
+
+![](images/07----03.png)
+
+*View as HTML Button*
 
 For a searchable list click *View as HTML* to load the current list in
 your web browser. From here you can search it with Cmd + F / Ctrl + F or
 print it out.
 
-<figure class="image" style="width: 409px">
-<img src="images/07----02.png" style="width: 100%"
-alt="HTML View of Keyboard Shortcuts Assignments" />
-<figcaption aria-hidden="true">HTML View of Keyboard Shortcuts
-Assignments</figcaption>
-</figure>
+
+![](images/07----02.png)
+
+*HTML View of Keyboard Shortcuts Assignments*
 
 ### Tracktion Videos
 
@@ -1583,14 +1550,12 @@ In large part, your success with getting issues resolved, requesting
 features, and reporting bugs, depends on following the recommended
 guidelines, when filling out the request form.
 
-[Waveform Request
-Form](https://tracktion.zendesk.com/hc/en-us/requests/new)
+[Waveform Request Form](https://tracktion.zendesk.com/hc/en-us/requests/new)
 
-<figure class="image" style="width: 464px">
-<img src="images/07----01.png" style="width: 100%"
-alt="Waveform Request Form" />
-<figcaption aria-hidden="true">Waveform Request Form</figcaption>
-</figure>
+
+![](images/07----01.png)
+
+*Waveform Request Form*
 
 Request Form Checklist:
 
@@ -1637,12 +1602,10 @@ to load the alternative key-mappings.
 The Edit tab is made up of four main parts: The Browser, the
 Arrangement, the Mixer, and the Controls panel.
 
-<figure class="image" style="width: 468px">
-<img src="images/08----03.png" style="width: 100%"
-alt="Parts of the Edit Tab: A, Browser. B, Arrangement. C, Controls panel" />
-<figcaption aria-hidden="true">Parts of the Edit Tab: A, Browser. B,
-Arrangement. C, Controls panel</figcaption>
-</figure>
+
+![](images/08----03.png)
+
+*Parts of the Edit Tab: A, Browser. B, Arrangement. C, Controls panel*
 
 ### The Browser
 
@@ -1655,12 +1618,10 @@ plugins, messages, and markers.
 top or right side of the Edit, by dragging its icon to the appropriate
 edge of the screen.
 
-<figure class="image" style="width: 460px">
-<img src="images/08----01.png" style="width: 100%"
-alt="Browser Open/Close Icon, A. Browser Tabs, B." />
-<figcaption aria-hidden="true">Browser Open/Close Icon, A. Browser Tabs,
-B.</figcaption>
-</figure>
+
+![](images/08----01.png)
+
+*Browser Open/Close Icon, A. Browser Tabs, B.*
 
 Here is a short description of each Browser tab:
 
@@ -1722,13 +1683,11 @@ numerous search columns that might be hidden.
 The Arrangement is made up of the Timeline, Track Headers & Inputs,
 Tracks, and the Mixer.
 
-<figure class="image" style="width: 468px">
-<img src="images/08----05.png" style="width: 100%"
-alt="Parts of the Arrangement: A, The Timeline. B, Track Headers &amp; Inputs. C, Tracks. D, The Mixer" />
-<figcaption aria-hidden="true">Parts of the Arrangement: A, The
-Timeline. B, Track Headers &amp; Inputs. C, Tracks. D, The
-Mixer</figcaption>
-</figure>
+
+![](images/08----05.png)
+
+*Parts of the Arrangement: A, The Timeline. B, Track Headers & Inputs. C, Tracks. D, The Mixer*
+Timeline. B, Track Headers & Inputs. C, Tracks. D, The
 
 ### Timeline
 
@@ -1747,21 +1706,18 @@ In-marker & Out-marker
     editing options. The keyboard shortcuts are I to position the
     In-marker, and O to position the Out-marker.
 
-<figure class="image" style="width: 423px">
-<img src="images/08----06.png" style="width: 100%"
-alt="In-marker &amp; Out-marker" />
-<figcaption aria-hidden="true">In-marker &amp; Out-marker</figcaption>
-</figure>
+
+![](images/08----06.png)
+
+*In-marker & Out-marker*
 
 Tempo Track
 :   The Tempo track appears below the timeline, when open. Here you
     define the the tempo and tempo changes. Open and close the Tempo
     track using F9.
 
-<figure class="image" style="width: 343px">
-<img src="images/08----07.png" style="width: 100%" alt="Tempo Track" />
-<figcaption aria-hidden="true">Tempo Track</figcaption>
-</figure>
+
+![](images/08----07.png) *Tempo Track*
 
 Marker Track
 :   There are actually two marker tracks that can be opened below the
@@ -1769,10 +1725,8 @@ Marker Track
     The other is for absolute time in terms of hours:minutes:seconds and
     milliseconds. Cycle through the options with F10.
 
-<figure class="image" style="width: 193px">
-<img src="images/08----08.png" style="width: 100%" alt="Marker Track" />
-<figcaption aria-hidden="true">Marker Track</figcaption>
-</figure>
+
+![](images/08----08.png) *Marker Track*
 
 The Clip Object
 :   Above the right side of the Timeline you find the Clip object. Some
@@ -1781,12 +1735,10 @@ The Clip Object
     a track to create an empty clip of any of the four types - MIDI
     clip, Audio clip, Edit clip, or Step clip.
 
-<figure class="image" style="width: 453px">
-<img src="images/08----09.png" style="width: 100%"
-alt="Clip Object and Plugin Object" />
-<figcaption aria-hidden="true">Clip Object and Plugin
-Object</figcaption>
-</figure>
+
+![](images/08----09.png)
+
+*Clip Object and Plugin Object*
 
 The Plugin Object
 :   Drag the plugin object to the mixer section of any track to insert
@@ -1802,13 +1754,11 @@ Show/Hide Buttons
     declutter the screen. Here are the buttons to control those filled
     by the corresponding keyboard shortcuts.
 
-<figure class="image" style="width: 403px">
-<img src="images/08----10.png" style="width: 100%"
-alt="Show Hide Buttons. A, Show/Hide the Tempo track. B, Show/Hide the Inputs. C, Show/Hide the Mixer, D, Show/Hide the Controls Panel, E, Show/Hide the Marker Track" />
-<figcaption aria-hidden="true">Show Hide Buttons. A, Show/Hide the Tempo
+
+![](images/08----10.png)
+
+*Show Hide Buttons. A, Show/Hide the Tempo track. B, Show/Hide the Inputs. C, Show/Hide the Mixer, D, Show/Hide the Controls Panel, E, Show/Hide the Marker Track*
 track. B, Show/Hide the Inputs. C, Show/Hide the Mixer, D, Show/Hide the
-Controls Panel, E, Show/Hide the Marker Track</figcaption>
-</figure>
 
 -   Show/Hide Tempo Track (F9)
 -   Show/Hide Marker Track (F10)
@@ -1833,11 +1783,10 @@ Track Headers
     *name* property. Tracks can be reordered by grabbing any track from
     the header and dragging it to a new location.
 
-<figure class="image" style="width: 193px">
-<img src="images/08----11.png" style="width: 100%"
-alt="Track Headers" />
-<figcaption aria-hidden="true">Track Headers</figcaption>
-</figure>
+
+![](images/08----11.png)
+
+*Track Headers*
 
 Inputs
 :   Inputs appear as right facing rectangular arrows. Click on an input
@@ -1846,10 +1795,8 @@ Inputs
     options are available in Properties. You can even drag an input to
     another track to continue recording.
 
-<figure class="image" style="width: 235px">
-<img src="images/08----12.png" style="width: 100%" alt="Inputs" />
-<figcaption aria-hidden="true">Inputs</figcaption>
-</figure>
+
+![](images/08----12.png) *Inputs*
 
 **Tip:** Resize tracks using the zoom tools in the lower right corner of
 the arrangement.
@@ -1874,10 +1821,8 @@ Audio Clips
     clips. See [Chapter 41 - Clip Layer Effects] to learn
     about this new type of audio processing.
 
-<figure class="image" style="width: 217px">
-<img src="images/08----13.png" style="width: 100%" alt="Audio Clip" />
-<figcaption aria-hidden="true">Audio Clip</figcaption>
-</figure>
+
+![](images/08----13.png) *Audio Clip*
 
 MIDI Clips
 :   MIDI clips are the Waveform container for MIDI performance data. The
@@ -1886,10 +1831,8 @@ MIDI Clips
     editor. The MIDI editor comes with a full set of tools for editing,
     entering, and modifying MIDI notes.
 
-<figure class="image" style="width: 217px">
-<img src="images/08----14.png" style="width: 100%" alt="MIDI Clip" />
-<figcaption aria-hidden="true">MIDI Clip</figcaption>
-</figure>
+
+![](images/08----14.png) *MIDI Clip*
 
 Step Clips
 :   Step clips are a unique type of inline step sequencer that gives you
@@ -1899,10 +1842,8 @@ Step Clips
     Waveform users program complete compositions entirely with Step
     clips.
 
-<figure class="image" style="width: 217px">
-<img src="images/08----15.png" style="width: 100%" alt="Step Clip" />
-<figcaption aria-hidden="true">Step Clip</figcaption>
-</figure>
+
+![](images/08----15.png) *Step Clip*
 
 Edit Clips
 :   Edit clips are another unique Waveform concept. You can embed and
@@ -1914,20 +1855,17 @@ Edit Clips
     several students singing over the same underlying track. It is a
     very unique feature and uses for it are still being discovered!
 
-<figure class="image" style="width: 214px">
-<img src="images/08----16.png" style="width: 100%" alt="Edit Clip" />
-<figcaption aria-hidden="true">Edit Clip</figcaption>
-</figure>
+
+![](images/08----16.png) *Edit Clip*
 
 Edit clips behave in the arrangement just like Audio Clips. How can you
 tell the difference? They have an additional tab in the Properties panel
 to manage the link to the underlying Edit.
 
-<figure class="image" style="width: 314px">
-<img src="images/08----17.png" style="width: 100%"
-alt="Edit Clip Properties" />
-<figcaption aria-hidden="true">Edit Clip Properties</figcaption>
-</figure>
+
+![](images/08----17.png)
+
+*Edit Clip Properties*
 
 ### The Mixer
 
@@ -1942,12 +1880,10 @@ The Volume & Pan and Level Meter plugins are installed by default,
 however you can remove, reorder, or even add more instances of them. You
 will find the following things on every track by default:
 
-<figure class="image" style="width: 426px">
-<img src="images/08----18.png" style="width: 100%"
-alt="Mixer Default Setup: Volume &amp; Pan Plugin, Level Meter Plugin, Solo Button, Mute Button" />
-<figcaption aria-hidden="true">Mixer Default Setup: Volume &amp; Pan
-Plugin, Level Meter Plugin, Solo Button, Mute Button</figcaption>
-</figure>
+
+![](images/08----18.png)
+
+*Mixer Default Setup: Volume & Pan Plugin, Level Meter Plugin, Solo Button, Mute Button*
 
 Volume & Pan Plugin
 :   This acts as like the channel fader and pan controls on a
@@ -1978,11 +1914,10 @@ Solo
 **Tip:** Right-click on either *Mute* or *Solo* to access a menu. From
 here you can reset all the solo and mute states for all tracks.
 
-<figure class="image" style="width: 180px">
-<img src="images/08----23.png" style="width: 100%"
-alt="Mute/Solo Right-Click Menu" />
-<figcaption aria-hidden="true">Mute/Solo Right-Click Menu</figcaption>
-</figure>
+
+![](images/08----23.png)
+
+*Mute/Solo Right-Click Menu*
 
 Note that starting with Waveform version 8, there is also an alternative
 "traditional" mixer view available, that displays the mixer channels
@@ -1997,12 +1932,10 @@ Making up roughly the lower third of the Edit tab, the Controls panel is
 made up of three main parts: The Menu section, the Properties section,
 and the Master section.
 
-<figure class="image" style="width: 468px">
-<img src="images/08----04.png" style="width: 100%"
-alt="Sections of the Controls Panel: A, Menu section. B, Properties section, C, Master section" />
-<figcaption aria-hidden="true">Sections of the Controls Panel: A, Menu
-section. B, Properties section, C, Master section</figcaption>
-</figure>
+
+![](images/08----04.png)
+
+*Sections of the Controls Panel: A, Menu section. B, Properties section, C, Master section*
 
 ### The Menu Section
 
@@ -2013,12 +1946,10 @@ Menu section using a path syntax separated by "greater-than" symbols.
 For example, "to set a one bar count-in choose *Click Track \>
 Pre-record count-in length \> Use a 1 bar count-in.*
 
-<figure class="image" style="width: 165px">
-<img src="images/08----19.png" style="width: 100%"
-alt="Menu Section of the Controls Panel" />
-<figcaption aria-hidden="true">Menu Section of the Controls
-Panel</figcaption>
-</figure>
+
+![](images/08----19.png)
+
+*Menu Section of the Controls Panel*
 
 ### Properties Section
 
@@ -2029,12 +1960,10 @@ automatically switch to show the values and actions that are relevant to
 whatever you have selected. This is a key concept when using Waveform,
 and is central to its design.
 
-<figure class="image" style="width: 414px">
-<img src="images/08----20.png" style="width: 100%"
-alt="Properties Section of the Controls Panel" />
-<figcaption aria-hidden="true">Properties Section of the Controls
-Panel</figcaption>
-</figure>
+
+![](images/08----20.png)
+
+*Properties Section of the Controls Panel*
 
 ### Master Section
 
@@ -2042,11 +1971,10 @@ The Master section contains cursor position information, the Transport,
 Master plugins, Master volume control, and a set of global control
 buttons.
 
-<figure class="image" style="width: 468px">
-<img src="images/08----21.png" style="width: 100%"
-alt="The Master Section" />
-<figcaption aria-hidden="true">The Master Section</figcaption>
-</figure>
+
+![](images/08----21.png)
+
+*The Master Section*
 
 Cursor Position Info
 :   At the top of the Master section, you will notice three key pieces
@@ -2096,11 +2024,10 @@ The Master section buttons include some of the most used functions in
 Waveform. This is a description of what these buttons are for along with
 the shortcut used to toggle the button.
 
-<figure class="image" style="width: 130px">
-<img src="images/08----22.png" style="width: 100%"
-alt="The Master Section Buttons" />
-<figcaption aria-hidden="true">The Master Section Buttons</figcaption>
-</figure>
+
+![](images/08----22.png)
+
+*The Master Section Buttons*
 
 Loop
 :   *Loop* (L) turns looping between the In-marker and Out-marker on and
@@ -2168,11 +2095,10 @@ them in the Files tab as well.
 Browser Files Tab Controls
 :   Here are controls at the top of the files tab.
 
-<figure class="image" style="width: 343px">
-<img src="images/09----01.png" style="width: 100%"
-alt="Browser Files Tab Controls" />
-<figcaption aria-hidden="true">Browser Files Tab Controls</figcaption>
-</figure>
+
+![](images/09----01.png)
+
+*Browser Files Tab Controls*
 
 Browser Files Tab Menu
 :   In use, the Files tab shows a list of files. Click the Files menu
@@ -2180,11 +2106,10 @@ Browser Files Tab Menu
     These aren't labeled in the software, but the graphic here shows
     what each section does.
 
-<figure class="image" style="width: 468px">
-<img src="images/09----02.png" style="width: 100%"
-alt="Browser Files Menu" />
-<figcaption aria-hidden="true">Browser Files Menu</figcaption>
-</figure>
+
+![](images/09----02.png)
+
+*Browser Files Menu*
 
 Creating Bookmarks
 :   To create a bookmark to a favorite file location, navigate in the
@@ -2209,12 +2134,10 @@ the parent project folder. To get to the resulting file directly on your
 system, right click any file and select *Open the folder containing this
 file...*
 
-<figure class="image" style="width: 87px">
-<img src="images/09----03.png" style="width: 100%"
-alt="Tip. Quickly Locate Exported Mixes in *Project folder &gt; Exported*" />
-<figcaption>Tip. Quickly Locate Exported Mixes in <em>Project folder
-&gt; Exported</em></figcaption>
-</figure>
+
+![](images/09----03.png)
+
+*Tip. Quickly Locate Exported Mixes in *Project folder &gt; Exported**
 
 Browser Files Info
 :   Information about the selected file shows in the Files tab footer.
@@ -2222,11 +2145,10 @@ Browser Files Info
     number of beats, BPM, and time signature. The info varies depending
     on what meta data is included with the file.
 
-<figure class="image" style="width: 468px">
-<img src="images/09----04.png" style="width: 100%"
-alt="Browser Files Tab Footer" />
-<figcaption aria-hidden="true">Browser Files Tab Footer</figcaption>
-</figure>
+
+![](images/09----04.png)
+
+*Browser Files Tab Footer*
 
 Auditioning Files
 :   Click any audio file in the files list and use the *Play/Stop*
@@ -2250,12 +2172,10 @@ categorize and organize presets to your liking.
 For the Presets tab to be useful, you need to save presets. Here is a
 quick summary for the most common types.
 
-<figure class="image" style="width: 139px">
-<img src="images/09----05.png" style="width: 100%"
-alt="Preset Line in Properties Section" />
-<figcaption aria-hidden="true">Preset Line in Properties
-Section</figcaption>
-</figure>
+
+![](images/09----05.png)
+
+*Preset Line in Properties Section*
 
 Plugins
 :   For instrument or effects plugins, select the plugin in the mixer,
@@ -2276,11 +2196,10 @@ Step Clips
     Choosing either opens the Preset Details dialog box to complete the
     process.
 
-<figure class="image" style="width: 142px">
-<img src="images/09----06.png" style="width: 100%"
-alt="Step Clip Create Preset" />
-<figcaption aria-hidden="true">Step Clip Create Preset</figcaption>
-</figure>
+
+![](images/09----06.png)
+
+*Step Clip Create Preset*
 
 **Tip:** If you exclude patterns, a Step clip will use the default *Step
 Length* and *Number of Steps.* We suggest always choosing *Include
@@ -2295,12 +2214,10 @@ Tracks
     use *Track plugins* for a convenient way to save a channel strip
     configuration for quick recall.
 
-<figure class="image" style="width: 295px">
-<img src="images/09----07.png" style="width: 100%"
-alt="Track Header Right-click, Save Preset" />
-<figcaption aria-hidden="true">Track Header Right-click, Save
-Preset</figcaption>
-</figure>
+
+![](images/09----07.png)
+
+*Track Header Right-click, Save Preset*
 
 ### Using Presets
 
@@ -2309,22 +2226,20 @@ Search field. Once you find a preset to work with, drag it to the
 appropriate section of the arrangement. Here are some other important
 features.
 
-<figure class="image" style="width: 152px">
-<img src="images/09----08.png" style="width: 100%"
-alt="Preset Right-click Menu" />
-<figcaption aria-hidden="true">Preset Right-click Menu</figcaption>
-</figure>
+
+![](images/09----08.png)
+
+*Preset Right-click Menu*
 
 Renaming a Preset
 :   Right-click any preset in the list and select *Edit Preset.* This
     opens the *Preset Details* dialog box. Here you can update the name,
     description, and tags.
 
-<figure class="image" style="width: 208px">
-<img src="images/09----09.png" style="width: 100%"
-alt="*Preset Details* Dialog Box" />
-<figcaption><em>Preset Details</em> Dialog Box</figcaption>
-</figure>
+
+![](images/09----09.png)
+
+**Preset Details* Dialog Box*
 
 Deleting a Preset
 :   Right-click a preset and select *Delete Preset* to remove it
@@ -2356,11 +2271,10 @@ The Apply Button
     to quickly audition. When you disable *Apply*, use *Undo* (Cmd + Z /
     Ctrl + Z) to remove any plugins applied this way.
 
-<figure class="image" style="width: 160px">
-<img src="images/09----10.png" style="width: 100%"
-alt="Browser Preset Tab *Apply* Button" />
-<figcaption>Browser Preset Tab <em>Apply</em> Button</figcaption>
-</figure>
+
+![](images/09----10.png)
+
+*Browser Preset Tab *Apply* Button*
 
 Using Part of Preset
 :   Rack and Track presets are made up of several components (e.g.
@@ -2369,12 +2283,10 @@ Using Part of Preset
     components. Now you can drag any of those components to your
     arrangement.
 
-<figure class="image" style="width: 115px">
-<img src="images/09----11.png" style="width: 100%"
-alt="Expanded View Showing Preset Components" />
-<figcaption aria-hidden="true">Expanded View Showing Preset
-Components</figcaption>
-</figure>
+
+![](images/09----11.png)
+
+*Expanded View Showing Preset Components*
 
 Auditioning Instrument Presets
 :   Select the instrument preset you want to audition. Make sure
@@ -2384,12 +2296,10 @@ Auditioning Instrument Presets
     You can also audition Instrument presets, by selecting a track that
     contains MIDI clips and playing it while *Apply* is enabled.
 
-<figure class="image" style="width: 160px">
-<img src="images/09----12.png" style="width: 100%"
-alt="Selecting Input for Instrument Preview" />
-<figcaption aria-hidden="true">Selecting Input for Instrument
-Preview</figcaption>
-</figure>
+
+![](images/09----12.png)
+
+*Selecting Input for Instrument Preview*
 
 ### Tracks Tab
 
@@ -2406,11 +2316,10 @@ Tagging Tracks
     the tags into the *Tag* field in Properties. You can enter as many
     tags as you like separated by commas.
 
-<figure class="image" style="width: 176px">
-<img src="images/09----13.png" style="width: 100%"
-alt="Tagging Tracks" />
-<figcaption aria-hidden="true">Tagging Tracks</figcaption>
-</figure>
+
+![](images/09----13.png)
+
+*Tagging Tracks*
 
 **Note:** Tags are case sensitive, so "GTR" is a different tag than
 "gtr."
@@ -2423,11 +2332,10 @@ Filtering by Tags
     shown. If you turn off *Show Only Tagged Tracks*, then all tracks
     are shown.
 
-<figure class="image" style="width: 384px">
-<img src="images/09----14.png" style="width: 100%"
-alt="Show Only Tagged Tracks" />
-<figcaption aria-hidden="true">Show Only Tagged Tracks</figcaption>
-</figure>
+
+![](images/09----14.png)
+
+*Show Only Tagged Tracks*
 
 Removing Tags
 :   You can remove a tag from a single track by editing the *Tag*
@@ -2450,11 +2358,10 @@ Searching
     its header. You can rearrange the columns by dragging them. Search
     terms are not case sensitive.
 
-<figure class="image" style="width: 268px">
-<img src="images/09----15.png" style="width: 100%"
-alt="Search Results List" />
-<figcaption aria-hidden="true">Search Results List</figcaption>
-</figure>
+
+![](images/09----15.png)
+
+*Search Results List*
 
 **Tip:** If you can't see all the search list columns, expand the width
 of the Browser by dragging the right edge.
@@ -2465,11 +2372,10 @@ What to Search For?
     *Presets*, and *Plugins*. Notice that the tag field will adjust to
     include only the appropriate tags for the types of items enabled.
 
-<figure class="image" style="width: 84px">
-<img src="images/09----16.png" style="width: 100%"
-alt="Browser, Search Tab Filters" />
-<figcaption aria-hidden="true">Browser, Search Tab Filters</figcaption>
-</figure>
+
+![](images/09----16.png)
+
+*Browser, Search Tab Filters*
 
 Tag Field
 :   To filter by tags, click any combination of tags. The logic for the
@@ -2477,12 +2383,10 @@ Tag Field
     and "Mallets" tags, the results list will only show items tagged
     with both Drums and Mallets.
 
-<figure class="image" style="width: 189px">
-<img src="images/09----17.png" style="width: 100%"
-alt="Browser Search Tab, Tag Field" />
-<figcaption aria-hidden="true">Browser Search Tab, Tag
-Field</figcaption>
-</figure>
+
+![](images/09----17.png)
+
+*Browser Search Tab, Tag Field*
 
 Setting Tags
 :   You can set or change the tags for one or more items in the results
@@ -2492,12 +2396,10 @@ Setting Tags
     editing where you and type in or edit the tags. Separate the tags
     with commas.
 
-<figure class="image" style="width: 188px">
-<img src="images/09----18.png" style="width: 100%"
-alt="Browser, Search Results List Right-click *Set Tags*" />
-<figcaption>Browser, Search Results List Right-click <em>Set
-Tags</em></figcaption>
-</figure>
+
+![](images/09----18.png)
+
+*Browser, Search Results List Right-click *Set Tags**
 
 For loops, the same right-click and *Set Tags* opens the larger *Tag*
 dialog box. From there you can see available tags, type in new ones, or
@@ -2516,12 +2418,10 @@ Audition
     preview also features a nice waveform thumbnail to give you a visual
     reference to the loop content.
 
-<figure class="image" style="width: 189px">
-<img src="images/09----19.png" style="width: 100%"
-alt="Audition with Thumbnail Preview for Loops" />
-<figcaption aria-hidden="true">Audition with Thumbnail Preview for
-Loops</figcaption>
-</figure>
+
+![](images/09----19.png)
+
+*Audition with Thumbnail Preview for Loops*
 
 Using Search Results
 :   Anything you find and want to use, drag from the search results to
@@ -2549,11 +2449,10 @@ Scroll through the list using the mouse wheel or the scroll bar along
 the right side. Here are a few things you can do with the notifications
 that appear in the list:
 
-<figure class="image" style="width: 450px">
-<img src="images/09----20.png" style="width: 100%"
-alt="Browser, Notifications Tab" />
-<figcaption aria-hidden="true">Browser, Notifications Tab</figcaption>
-</figure>
+
+![](images/09----20.png)
+
+*Browser, Notifications Tab*
 
 Show the Installed Plugin
 :   Click the arrow on the message to jump directly to that plugin on
@@ -2574,11 +2473,10 @@ Marker track. You can also use it navigate to any marker by
 double-clicking on the marker name. You can also quickly delete the
 selected marker or change its name in Properties.
 
-<figure class="image" style="width: 351px">
-<img src="images/09----21.png" style="width: 100%"
-alt="Browser, Markers Tab" />
-<figcaption aria-hidden="true">Browser, Markers Tab</figcaption>
-</figure>
+
+![](images/09----21.png)
+
+*Browser, Markers Tab*
 
 We have complete coverage of Markers and the Markers tab in [Chapter
 10 - Using Markers].
@@ -2596,11 +2494,10 @@ arrangement. It is particularly useful when you want to copy elements
 from other projects on the Projects tab, then drag or paste them into a
 different Edit. You can also copy and paste between Edits.
 
-<figure class="image" style="width: 144px">
-<img src="images/09----24.png" style="width: 100%"
-alt="Browser, Clipboard tab" />
-<figcaption aria-hidden="true">Browser, Clipboard tab</figcaption>
-</figure>
+
+![](images/09----24.png)
+
+*Browser, Clipboard tab*
 
 Here are few things to know about the clipboard:
 
@@ -2615,12 +2512,10 @@ Dragging Clipboard Items to the Arrangement
     However before dragging, you can remove the items you don't want by
     right-clicking and selecting *Remove item from clipboard.*
 
-<figure class="image" style="width: 184px">
-<img src="images/09----23.png" style="width: 100%"
-alt="Removing an Item from the Clipboard" />
-<figcaption aria-hidden="true">Removing an Item from the
-Clipboard</figcaption>
-</figure>
+
+![](images/09----23.png)
+
+*Removing an Item from the Clipboard*
 
 Clearing the Clipboard
 :   To remove all items from the clipboard. Right-click any item and
@@ -2647,11 +2542,10 @@ In-marker and Out-marker
 :   Together these define the "marked region", that is the region for
     looped playback and loop recording.
 
-<figure class="image" style="width: 211px">
-<img src="images/10----01.png" style="width: 100%"
-alt="In-marker and Out-marker" />
-<figcaption aria-hidden="true">In-marker and Out-marker</figcaption>
-</figure>
+
+![](images/10----01.png)
+
+*In-marker and Out-marker*
 
 Bars & Beats markers (B&B Markers)
 :   Bars & Beats markers can be used to identify song sections, give you
@@ -2661,19 +2555,15 @@ Bars & Beats markers (B&B Markers)
     on the Marker track. They also appear as narrow pointers on the
     Timeline when the Marker track is closed.
 
-<figure class="image" style="width: 258px">
-<img src="images/10----02.png" style="width: 100%"
-alt="Bars &amp; Beats Markers on the Marker Track" />
-<figcaption aria-hidden="true">Bars &amp; Beats Markers on the Marker
-Track</figcaption>
-</figure>
 
-<figure class="image" style="width: 285px">
-<img src="images/10----03.png" style="width: 100%"
-alt="Bars &amp; Beats Markers on the Timeline (with Marker track closed)" />
-<figcaption aria-hidden="true">Bars &amp; Beats Markers on the Timeline
-(with Marker track closed)</figcaption>
-</figure>
+![](images/10----02.png)
+
+*Bars & Beats Markers on the Marker Track*
+
+
+![](images/10----03.png)
+
+*Bars & Beats Markers on the Timeline (with Marker track closed)*
 
 Timecode Markers (TC Markers)
 :   Timecode markers mark a specific time offset into the Edit, and are
@@ -2682,19 +2572,15 @@ Timecode Markers (TC Markers)
     a clock icon on the Marker track. They appear as rounded pointers on
     the Timeline if the Marker track is closed.
 
-<figure class="image" style="width: 177px">
-<img src="images/10----04.png" style="width: 100%"
-alt="Timecode Marker on the Marker Track" />
-<figcaption aria-hidden="true">Timecode Marker on the Marker
-Track</figcaption>
-</figure>
 
-<figure class="image" style="width: 193px">
-<img src="images/10----04b.png" style="width: 100%"
-alt="Timecode Marker on the Timeline (with Marker track closed)" />
-<figcaption aria-hidden="true">Timecode Marker on the Timeline (with
-Marker track closed)</figcaption>
-</figure>
+![](images/10----04.png)
+
+*Timecode Marker on the Marker Track*
+
+
+![](images/10----04b.png)
+
+*Timecode Marker on the Timeline (with Marker track closed)*
 
 **Note:** In Waveform, the term 'marked region' means the range of an
 edit that occurs between the In-marker and the Out-marker.
@@ -2704,11 +2590,10 @@ Wave File Markers
     Audio clips. These are the least useful type of markers. More about
     them near the end of this chapter.
 
-<figure class="image" style="width: 102px">
-<img src="images/10----28.png" style="width: 100%"
-alt="Wave File Markers" />
-<figcaption aria-hidden="true">Wave File Markers</figcaption>
-</figure>
+
+![](images/10----28.png)
+
+*Wave File Markers*
 
 ### In-marker & Out-marker
 
@@ -2718,12 +2603,10 @@ range over which playback will loop when the *Loop* button in engaged in
 the Master section. They also define what is called the "marked region"
 used for numerous editing actions.
 
-<figure class="image" style="width: 148px">
-<img src="images/10----19.png" style="width: 100%"
-alt="The In-marker &amp; Out-marker" />
-<figcaption aria-hidden="true">The In-marker &amp;
-Out-marker</figcaption>
-</figure>
+
+![](images/10----19.png)
+
+*The In-marker & Out-marker*
 
 Pressing I will locate the In-marker to the cursor position. Pressing O
 locates the the Out-marker to the cursor position.
@@ -2751,12 +2634,10 @@ you can quickly zoom in to that region. To do that, right-click the
 Timeline and select *Zoom to show the marked region* or simply to press
 F7.
 
-<figure class="image" style="width: 309px">
-<img src="images/10----07.png" style="width: 100%"
-alt="Right-click the Timeline, Zoom to In-marker/Out-marker" />
-<figcaption aria-hidden="true">Right-click the Timeline, Zoom to
-In-marker/Out-marker</figcaption>
-</figure>
+
+![](images/10----07.png)
+
+*Right-click the Timeline, Zoom to In-marker/Out-marker*
 
 ### Looping Playback Over the Marked Region
 
@@ -2765,11 +2646,10 @@ In-marker and Out-marker to define the loop range. Turn on looped
 playback by engaging the *Loop* button (L). Playback will repeat that
 section over and over until you stop playback.
 
-<figure class="image" style="width: 96px">
-<img src="images/10----06.png" style="width: 100%"
-alt="Enabling Loop Playback" />
-<figcaption aria-hidden="true">Enabling Loop Playback</figcaption>
-</figure>
+
+![](images/10----06.png)
+
+*Enabling Loop Playback*
 
 **Note:** When *Loop* is enabled, playback will only play within the
 marked region. If the cursor is located earlier than the In-marker or
@@ -2785,12 +2665,10 @@ recording, position the cursor before the In-marker and press *Record*
 on the Transport. Even though the track is armed for recording, no
 recording will happen until the cursor gets to the In-marker.
 
-<figure class="image" style="width: 125px">
-<img src="images/10----08.png" style="width: 100%"
-alt="Enabling Auto Punch Recording" />
-<figcaption aria-hidden="true">Enabling Auto Punch
-Recording</figcaption>
-</figure>
+
+![](images/10----08.png)
+
+*Enabling Auto Punch Recording*
 
 **Tip:** Auto punch recording means that recording is only allowed
 between the In-marker and Out-marker. Also, punch recording only works
@@ -2798,43 +2676,36 @@ when *Loop* is off.
 
 ### The Marker Track
 
-<figure class="image" style="width: 425px">
-<img src="images/10----09.png" style="width: 100%" alt="Marker Track" />
-<figcaption aria-hidden="true">Marker Track</figcaption>
-</figure>
+
+![](images/10----09.png) *Marker Track*
 
 Let's take a closer look at the Marker track. You can open and close the
 Marker track with the Marker track show/hide button.
 
-<figure class="image" style="width: 93px">
-<img src="images/10----10.png" style="width: 100%"
-alt="Marker Track Show/Hide Button" />
-<figcaption aria-hidden="true">Marker Track Show/Hide
-Button</figcaption>
-</figure>
+
+![](images/10----10.png)
+
+*Marker Track Show/Hide Button*
 
 The Marker track can contain either Bars & Beats markers or Timecode
 markers. If you don't like to see the types mixed together on the same
 track, there is an additional split mode that shows each type on
 separate lanes.
 
-<figure class="image" style="width: 271px">
-<img src="images/10----11.png" style="width: 100%"
-alt="Marker Track Split Mode" />
-<figcaption aria-hidden="true">Marker Track Split Mode</figcaption>
-</figure>
+
+![](images/10----11.png)
+
+*Marker Track Split Mode*
 
 To access that mode, select the Marker track by clicking the header.
 Then in Properties, de-select *Use a single track for all types of
 marker.* In this mode, the Marker track has two lanes. The top lane
 shows Timecode Markers and the bottom lane shows Bars & Beats Markers.
 
-<figure class="image" style="width: 249px">
-<img src="images/10----12.png" style="width: 100%"
-alt="Marker Track Properties Setup for Split Mode" />
-<figcaption aria-hidden="true">Marker Track Properties Setup for Split
-Mode</figcaption>
-</figure>
+
+![](images/10----12.png)
+
+*Marker Track Properties Setup for Split Mode*
 
 **Note:** F10 is my assignment for the keyboard action *Toggle the
 marker view mode*. Pressing F10 cycles through the three marker track
@@ -2855,12 +2726,10 @@ Drag the Clip Object
     Marker track is in split mode, the type of Marker (B&B or TC) is
     determined by which lane you drop the Clip object on.
 
-<figure class="image" style="width: 174px">
-<img src="images/10----13.png" style="width: 100%"
-alt="Adding a Marker by Dragging the Clip Object" />
-<figcaption aria-hidden="true">Adding a Marker by Dragging the Clip
-Object</figcaption>
-</figure>
+
+![](images/10----13.png)
+
+*Adding a Marker by Dragging the Clip Object*
 
 Press Return
 :   The Return key (Enter on PCs) has several functions related to
@@ -2874,43 +2743,36 @@ Right-click the Marker Track Header
 :   Right-click the Marker track header and choose which type of marker
     to add at the cursor position.
 
-<figure class="image" style="width: 200px">
-<img src="images/10----14.png" style="width: 100%"
-alt="Add a Marker from the Marker Track Right-click Menu" />
-<figcaption aria-hidden="true">Add a Marker from the Marker Track
-Right-click Menu</figcaption>
-</figure>
+
+![](images/10----14.png)
+
+*Add a Marker from the Marker Track Right-click Menu*
 
 Marker Track Properties Buttons
 :   Click the Marker track header to select it, then look in Properties.
     There you will find the buttons *New Bars & Beats Marker* and *New
     Absolute TC Marker.*
 
-<figure class="image" style="width: 162px">
-<img src="images/10----15.png" style="width: 100%"
-alt="Add a Marker from Marker Track Properties" />
-<figcaption aria-hidden="true">Add a Marker from Marker Track
-Properties</figcaption>
-</figure>
+
+![](images/10----15.png)
+
+*Add a Marker from Marker Track Properties*
 
 Browser Markers Tab *Add* Button
 :   You can add either kind of Marker Clip using the selections on the
     Browser, Markers tab.
 
-<figure class="image" style="width: 144px">
-<img src="images/10----16.png" style="width: 100%"
-alt="Add a Marker from the Browser, Markers Tab" />
-<figcaption aria-hidden="true">Add a Marker from the Browser, Markers
-Tab</figcaption>
-</figure>
+
+![](images/10----16.png)
+
+*Add a Marker from the Browser, Markers Tab*
 
 ### Marker Clip Properties
 
-<figure class="image" style="width: 144px">
-<img src="images/10----17.png" style="width: 100%"
-alt="Marker Clip Properties" />
-<figcaption aria-hidden="true">Marker Clip Properties</figcaption>
-</figure>
+
+![](images/10----17.png)
+
+*Marker Clip Properties*
 
 Marker clips behave like other clips in several ways. You can adjust the
 length using the trim handles, you can split them, drag them, duplicate
@@ -2982,12 +2844,10 @@ appear in green in the upper right of the Waveform window. When you see
 the number, you have about two seconds hit Return before the number
 disappears.
 
-<figure class="image" style="width: 189px">
-<img src="images/10----18.png" style="width: 100%"
-alt="Marker Number As It Appears Momentarily" />
-<figcaption aria-hidden="true">Marker Number As It Appears
-Momentarily</figcaption>
-</figure>
+
+![](images/10----18.png)
+
+*Marker Number As It Appears Momentarily*
 
 If you enter a number that doesn't have a matching Marker, then Waveform
 will insert a marker with that number at the cursor. Also, if you just
@@ -3008,11 +2868,10 @@ the Marker track. You can also use it navigate to any marker by
 double-clicking on the marker name in the list. You can also quickly
 delete the selected marker or change its name in Properties.
 
-<figure class="image" style="width: 351px">
-<img src="images/10----21.png" style="width: 100%"
-alt="Browser, Markers Tab" />
-<figcaption aria-hidden="true">Browser, Markers Tab</figcaption>
-</figure>
+
+![](images/10----21.png)
+
+*Browser, Markers Tab*
 
 Select marker clips
 :   Single-click a marker in the list to select it.
@@ -3029,12 +2888,10 @@ Add a Marker
 :   Click *Add* at the bottom of the Markers tab. Select from the two
     types: *Absolute timecode marker* and *Bars & Beats Marker*.
 
-<figure class="image" style="width: 142px">
-<img src="images/10----22.png" style="width: 100%"
-alt="Adding a Marker from the Markers Tab" />
-<figcaption aria-hidden="true">Adding a Marker from the Markers
-Tab</figcaption>
-</figure>
+
+![](images/10----22.png)
+
+*Adding a Marker from the Markers Tab*
 
 Delete a Marker
 :   Select a marker in the list and click *Delete* or just press Delete
@@ -3045,12 +2902,10 @@ Change a Marker from one Type to the Other
 :   Select the Marker and edit the Type property in Properties. Or drag
     it from the TC Marker track to the B & B Marker track or vice-versa.
 
-<figure class="image" style="width: 182px">
-<img src="images/10----25.png" style="width: 100%"
-alt="Absolute Timecode Marker Track - *Marker - TC*" />
-<figcaption>Absolute Timecode Marker Track - <em>Marker -
-TC</em></figcaption>
-</figure>
+
+![](images/10----25.png)
+
+*Absolute Timecode Marker Track - *Marker - TC**
 
 ### Renumbering Markers
 
@@ -3071,19 +2926,15 @@ Markers* actions in Audio clip properties. You also add and remove them
 by dragging the marker object in Audio clip properties *View Source
 Info.*
 
-<figure class="image" style="width: 358px">
-<img src="images/10----26.png" style="width: 100%"
-alt="Wave File Markers in View Source Info" />
-<figcaption aria-hidden="true">Wave File Markers in View Source
-Info</figcaption>
-</figure>
 
-<figure class="image" style="width: 237px">
-<img src="images/10----27.png" style="width: 100%"
-alt="Adjust Markers Options in Audio Clip Properties" />
-<figcaption aria-hidden="true">Adjust Markers Options in Audio Clip
-Properties</figcaption>
-</figure>
+![](images/10----26.png)
+
+*Wave File Markers in View Source Info*
+
+
+![](images/10----27.png)
+
+*Adjust Markers Options in Audio Clip Properties*
 
 ### Moving On
 
@@ -3112,11 +2963,10 @@ with selecting clips.
 To select a clip, simply click on the clip. The clip is highlighted and
 its properties appear in Properties.
 
-<figure class="image" style="width: 174px">
-<img src="images/11----01.png" style="width: 100%"
-alt="A Selected Clip" />
-<figcaption aria-hidden="true">A Selected Clip</figcaption>
-</figure>
+
+![](images/11----01.png)
+
+*A Selected Clip*
 
 ### Auditioning a Clip
 
@@ -3126,11 +2976,10 @@ clip to jump to a new spot as playback continues. Click anywhere outside
 the clip and the auditioning will stop. Moving pointers above and below
 the clip indicate the playback position.
 
-<figure class="image" style="width: 170px">
-<img src="images/11----02.png" style="width: 100%"
-alt="Audio Clip Being Auditioned" />
-<figcaption aria-hidden="true">Audio Clip Being Auditioned</figcaption>
-</figure>
+
+![](images/11----02.png)
+
+*Audio Clip Being Auditioned*
 
 Auditioning essentially solos the clip; everything else within the Edit
 is muted in this mode.
@@ -3140,11 +2989,10 @@ is muted in this mode.
 To select more than one clip, hold down Cmd / Ctrl then click on each
 clip that you want to add to the selection.
 
-<figure class="image" style="width: 381px">
-<img src="images/11----03.png" style="width: 100%"
-alt="Multiple Clips Selection" />
-<figcaption aria-hidden="true">Multiple Clips Selection</figcaption>
-</figure>
+
+![](images/11----03.png)
+
+*Multiple Clips Selection*
 
 Once you have multiple clips selected, you can perform operations on
 them as a group, such as moving them by dragging, duplicating, or
@@ -3155,12 +3003,10 @@ selection, simply press the Esc key.
 Another way to make a multiple selection is to use the lasso tool.
 Here's how that works:
 
-<figure class="image" style="width: 220px">
-<img src="images/11----04.png" style="width: 100%"
-alt="Multiple Selection with Lasso" />
-<figcaption aria-hidden="true">Multiple Selection with
-Lasso</figcaption>
-</figure>
+
+![](images/11----04.png)
+
+*Multiple Selection with Lasso*
 
 1.  Hold down Opt / Alt until you see a **plus** cursor.
 2.  Now as you drag, the cursor draws a yellow box.
@@ -3203,12 +3049,10 @@ To toggle snap-to-grid on or off, click on the *Snap* button (Q) in the
 Master section. When snap-to-grid is enabled the *Snap* button appears
 highlighted.
 
-<figure class="image" style="width: 153px">
-<img src="images/11----10.png" style="width: 100%"
-alt="Snap Button Enable in the Master Section" />
-<figcaption aria-hidden="true">Snap Button Enable in the Master
-Section</figcaption>
-</figure>
+
+![](images/11----10.png)
+
+*Snap Button Enable in the Master Section*
 
 Pressing Q also toggles *Snap* on and off. You can also control the
 snapping state from the menu section - *Snapping \> Enable snapping.*
@@ -3223,12 +3067,10 @@ The snap resolution is dependent on the zoom level. If you're zoomed way
 out, the snap resolution might be one bar. The more you zoom in, the
 snap resolution gets finer and finer.
 
-<figure class="image" style="width: 169px">
-<img src="images/11----05.png" style="width: 100%"
-alt="Hover Over Timeline to See Snap Resolution" />
-<figcaption aria-hidden="true">Hover Over Timeline to See Snap
-Resolution</figcaption>
-</figure>
+
+![](images/11----05.png)
+
+*Hover Over Timeline to See Snap Resolution*
 
 **Tip:** You can always see what your current snap resolution is by
 hovering the mouse pointer over the Timeline. A tooltip appears showing,
@@ -3242,11 +3084,10 @@ exactly where it's snapping, look at the *Start* parameter in
 Properties. Snap-to-grid makes it easy to align a clip to a bar or beat
 of the music.
 
-<figure class="image" style="width: 119px">
-<img src="images/11----06.png" style="width: 100%"
-alt="Clip Properties *Start*" />
-<figcaption>Clip Properties <em>Start</em></figcaption>
-</figure>
+
+![](images/11----06.png)
+
+*Clip Properties *Start**
 
 **Note:** Snap-to-grid is an alignment of the beginning of a clip to a
 grid line. Notice that snapping also applies to editing functions like
@@ -3259,10 +3100,8 @@ setting. Turn on *Snapping \> Snap cursor movement* and the cursor
 position will snap to the grid. Remember that the snap resolution is
 determined by the zoom level.
 
-<figure class="image" style="width: 195px">
-<img src="images/11----07.png" style="width: 100%" alt="caption" />
-<figcaption aria-hidden="true">caption</figcaption>
-</figure>
+
+![](images/11----07.png) *caption*
 
 To test this, zoom out so that the snap resolution is "Beat." Now move
 the cursor around and it will obviously snap to the nearest beat.
@@ -3279,12 +3118,10 @@ clips. It seems as if they are magnetically attracted to each other.
 This is useful for any editing where you want to arrange clips
 end-to-end, for example when editing voiceover tracks.
 
-<figure class="image" style="width: 195px">
-<img src="images/11----08.png" style="width: 100%"
-alt="Snap Clips to Neighbours Option" />
-<figcaption aria-hidden="true">Snap Clips to Neighbours
-Option</figcaption>
-</figure>
+
+![](images/11----08.png)
+
+*Snap Clips to Neighbours Option*
 
 **Tip:** A problem with *Snap clips to neighbors* is that you need to
 have snapping enabled for it work. To snap clips to other clips with
@@ -3318,11 +3155,10 @@ working with MIDI notes. We cover MIDI editing in [Chapter
 25] However, here is a preview while we are on the topic of
 nudging.
 
-<figure class="image" style="width: 217px">
-<img src="images/11----09.png" style="width: 100%"
-alt="The Waveform MIDI Editor" />
-<figcaption aria-hidden="true">The Waveform MIDI Editor</figcaption>
-</figure>
+
+![](images/11----09.png)
+
+*The Waveform MIDI Editor*
 
 Double-click on the header of a MIDI clip. It goes into the large view
 so you can see the MIDI editor. MIDI notes work much like clips, in that
@@ -3356,52 +3192,47 @@ Notice that an Audio clip has several parts. It has a header that
 includes trim and slip handles. It has a body that contains the waveform
 thumbnail and fade handles.
 
-<figure class="image" style="width: 414px">
-<img src="images/12----01.png" style="width: 100%"
-alt="Main Parts of and Audio Clip" />
-<figcaption aria-hidden="true">Main Parts of and Audio Clip</figcaption>
-</figure>
+
+![](images/12----01.png)
+
+*Main Parts of and Audio Clip*
 
 Header
 :   Move Audio clips by dragging from the header. The header includes
     the trim handles (hollow), slip handles (solid), and other tools.
 
-<figure class="image" style="width: 383px">
-<img src="images/12----02.png" style="width: 100%"
-alt="Audio Clip Header" />
-<figcaption aria-hidden="true">Audio Clip Header</figcaption>
-</figure>
+
+![](images/12----02.png)
+
+*Audio Clip Header*
 
 Body
 :   The Audio clip body features the waveform thumbnail, fade handles,
     and the clip name.
 
-<figure class="image" style="width: 345px">
-<img src="images/12----03.png" style="width: 100%"
-alt="Audio Clip Body" />
-<figcaption aria-hidden="true">Audio Clip Body</figcaption>
-</figure>
+
+![](images/12----03.png)
+
+*Audio Clip Body*
 
 Plugins
 :   Audio clips can host plugins directly, so you might see one or more
     plugins right on the clip body. Learn more about that in [Chapter
     32 - Clip Effects].
 
-<figure class="image" style="width: 126px">
-<img src="images/12----04.png" style="width: 100%"
-alt="Audio Clip Effects" />
-<figcaption aria-hidden="true">Audio Clip Effects</figcaption>
-</figure>
+
+![](images/12----04.png)
+
+*Audio Clip Effects*
 
 Properties
 :   Like most other object in Waveform, Audio Clips have lots of
     additional properties and controls in Properties.
 
-<figure class="image" style="width: 412px">
-<img src="images/12----05.png" style="width: 100%"
-alt="Audio Clip Properties" />
-<figcaption aria-hidden="true">Audio Clip Properties</figcaption>
-</figure>
+
+![](images/12----05.png)
+
+*Audio Clip Properties*
 
 **Note:** If you accidentally move or edit an Audio clip, you can always
 press *Undo* (Cmd + Z / Ctrl + Z) at the top of the Menu section.
@@ -3412,12 +3243,10 @@ As you move the mouse pointer over the Audio clip header, it changes to
 a grabbing hand. Use that to drag the clip forward or backward in time.
 If *Snap* is on, the beginning of the clip will snap by grid increments.
 
-<figure class="image" style="width: 127px">
-<img src="images/12----06.png" style="width: 100%"
-alt="Move Audio Clips by Dragging from the Header" />
-<figcaption aria-hidden="true">Move Audio Clips by Dragging from the
-Header</figcaption>
-</figure>
+
+![](images/12----06.png)
+
+*Move Audio Clips by Dragging from the Header*
 
 **Note:** As we discussed previously, the grid resolution depends on the
 zoom level.
@@ -3439,11 +3268,10 @@ Backspace. The cut (Cmd + X / Ctrl + X) keyboard action does the same
 thing. If you need yet another way to delete, locate and click the
 convenient *Delete* button in Properties.
 
-<figure class="image" style="width: 161px">
-<img src="images/12----07.png" style="width: 100%"
-alt="Audio Clip Properties *Delete* button" />
-<figcaption>Audio Clip Properties <em>Delete</em> button</figcaption>
-</figure>
+
+![](images/12----07.png)
+
+*Audio Clip Properties *Delete* button*
 
 **Tip:** As you work with clips sometimes you just want clear the
 selection. The fastest way is to just hit Esc.
@@ -3462,11 +3290,10 @@ Trimming
     *Snap* turned on, trimming snaps to the grid. To trim freely, hold
     down Cmd / Ctrl as you drag or turn *Snap* off.
 
-<figure class="image" style="width: 339px">
-<img src="images/12----08.png" style="width: 100%"
-alt="Audio Clip Trim Handles" />
-<figcaption aria-hidden="true">Audio Clip Trim Handles</figcaption>
-</figure>
+
+![](images/12----08.png)
+
+*Audio Clip Trim Handles*
 
 Slip Editing
 :   Slip editing means moving the waveform within the clip without
@@ -3474,11 +3301,10 @@ Slip Editing
     shaped handle left or right to slip edit. You can override
     snap-to-grid during slip editing by holding down Cmd / Ctrl.
 
-<figure class="image" style="width: 182px">
-<img src="images/12----09.png" style="width: 100%"
-alt="Audio Clip Slip Handle" />
-<figcaption aria-hidden="true">Audio Clip Slip Handle</figcaption>
-</figure>
+
+![](images/12----09.png)
+
+*Audio Clip Slip Handle*
 
 Reframing
 :   The hollow box shaped handle allows reframing the clip. Drag it left
@@ -3509,12 +3335,10 @@ quickest way:
 2.  Position the cursor where you want to make the split
 3.  Press slash (/)
 
-<figure class="image" style="width: 167px">
-<img src="images/12----10.png" style="width: 100%"
-alt="Audio Clip, Right after Split" />
-<figcaption aria-hidden="true">Audio Clip, Right after
-Split</figcaption>
-</figure>
+
+![](images/12----10.png)
+
+*Audio Clip, Right after Split*
 
 **Tip:** If you want to make numerous splits, you can keep holding down
 the left mouse button as you drag the cursor and press slash (/) - never
@@ -3526,12 +3350,10 @@ options to slip at the cursor along with options to split at the
 in-marker or out-marker. Keep in mind that these actions will only
 affect selected clips.
 
-<figure class="image" style="width: 166px">
-<img src="images/12----11.png" style="width: 100%"
-alt="Audio Clip Properties, Split Clips Actions" />
-<figcaption aria-hidden="true">Audio Clip Properties, Split Clips
-Actions</figcaption>
-</figure>
+
+![](images/12----11.png)
+
+*Audio Clip Properties, Split Clips Actions*
 
 ### Duplicating Clips
 
@@ -3549,11 +3371,10 @@ In the upper corners of the Audio clip body, notice the fade handles.
 Each is shaped like a tiny box with a diagonally line through it. Grab a
 fade handle and pull it inward. This action draws a fade-in or fade-out.
 
-<figure class="image" style="width: 350px">
-<img src="images/12----12.png" style="width: 100%"
-alt="Audio Clip Fades" />
-<figcaption aria-hidden="true">Audio Clip Fades</figcaption>
-</figure>
+
+![](images/12----12.png)
+
+*Audio Clip Fades*
 
 **Video Clip:** [Fade-in/Fade-out
 Demo](http://vimeo.com/user356034/fades)
@@ -3562,11 +3383,10 @@ By default, you will get a linear fade, but there are other fade types
 available in Properties for the clip. For more control, directly edit
 the *Fade In* and *Fade Out* numerical values in Properties.
 
-<figure class="image" style="width: 456px">
-<img src="images/12----13.png" style="width: 100%"
-alt="Audio Clip, Fade Properties" />
-<figcaption aria-hidden="true">Audio Clip, Fade Properties</figcaption>
-</figure>
+
+![](images/12----13.png)
+
+*Audio Clip, Fade Properties*
 
 ### Pitch Fade
 
@@ -3575,12 +3395,10 @@ and pitch fade. Pitch fade gives you a very cool tape stop effect or
 tape run-up effect. The fade graphic is shaded darker than for volume
 fades.
 
-<figure class="image" style="width: 167px">
-<img src="images/12----14.png" style="width: 100%"
-alt="Right-click Fade Handle, Pitch Fade Speed Up" />
-<figcaption aria-hidden="true">Right-click Fade Handle, Pitch Fade Speed
-Up</figcaption>
-</figure>
+
+![](images/12----14.png)
+
+*Right-click Fade Handle, Pitch Fade Speed Up*
 
 Here is a video tutorial demonstrating pitch fade:
 
@@ -3596,22 +3414,19 @@ Here are the steps to create a crossfade:
 1.  Drag a clip so that it it overlaps another one somewhat.
 2.  Press X on the keyboard.
 
-<figure class="image" style="width: 176px">
-<img src="images/12----15.png" style="width: 100%"
-alt="Crossfaded Audio Clips" />
-<figcaption aria-hidden="true">Crossfaded Audio Clips</figcaption>
-</figure>
+
+![](images/12----15.png)
+
+*Crossfaded Audio Clips*
 
 That's it: a crossfade. It's a fade-out that overlaps the fade-in of the
 next clip. You can adjust the fade shapes using the buttons in
 Properties, just like any other fade.
 
-<figure class="image" style="width: 146px">
-<img src="images/12----16.png" style="width: 100%"
-alt="Fade-in/Fade-out Shape Buttons" />
-<figcaption aria-hidden="true">Fade-in/Fade-out Shape
-Buttons</figcaption>
-</figure>
+
+![](images/12----16.png)
+
+*Fade-in/Fade-out Shape Buttons*
 
 **Note:** Keep in mind that the fade shape buttons only operate on the
 selected clip. You will need to select the clip on the appropriate side
@@ -3625,12 +3440,10 @@ default*. When set to *On by Default*, the simple act of dragging a clip
 so that it overlaps another clip will create a crossfade. Other DAWs
 call this "auto-crossfade."
 
-<figure class="image" style="width: 163px">
-<img src="images/12----17.png" style="width: 100%"
-alt="Settings Tab, General page, Drag Crossfade Default" />
-<figcaption aria-hidden="true">Settings Tab, General page, Drag
-Crossfade Default</figcaption>
-</figure>
+
+![](images/12----17.png)
+
+*Settings Tab, General page, Drag Crossfade Default*
 
 **Note:** In Waveform, *Drag-X Fade* is actually a property of each
 Audio clip. When you change *Default Drag X-Fade* it will only take
@@ -3643,11 +3456,10 @@ an Audio Clip to avoid popping. This is especially true if you split a
 clip in the middle of a note. The solution is add as short fade-in and
 fade-out to the clip. Waveform calls those "edge fades."
 
-<figure class="image" style="width: 206px">
-<img src="images/12----18.png" style="width: 100%"
-alt="*Apply Edge Fade*" />
-<figcaption><em>Apply Edge Fade</em></figcaption>
-</figure>
+
+![](images/12----18.png)
+
+**Apply Edge Fade**
 
 The good news is that you can instantly add edge fades by clicking
 *Apply Edge Fade* in Properties. This applies 7 ms fades to the start
@@ -3669,12 +3481,10 @@ Waveform has not only clip gain but also clip mute and pan - all
 available in Properties. When working with stereo Audio clips, *Pan*
 works as a balance control.
 
-<figure class="image" style="width: 468px">
-<img src="images/12----19.png" style="width: 100%"
-alt="Audio Clip Gain, Mute, Pan, &amp; Active Channels" />
-<figcaption aria-hidden="true">Audio Clip Gain, Mute, Pan, &amp; Active
-Channels</figcaption>
-</figure>
+
+![](images/12----19.png)
+
+*Audio Clip Gain, Mute, Pan, & Active Channels*
 
 Gain
 :   Drag the slider left or right to adjust the Gain value.
@@ -3713,11 +3523,10 @@ Another cool thing you can do is reverse a clip so the audio plays
 backwards. Simply click the *Reverse* button in Properties. The waveform
 thumbnail reverses and the sound will be backwards on playback.
 
-<figure class="image" style="width: 468px">
-<img src="images/12----20.png" style="width: 100%"
-alt="Reversing an Audio Clip" />
-<figcaption aria-hidden="true">Reversing an Audio Clip</figcaption>
-</figure>
+
+![](images/12----20.png)
+
+*Reversing an Audio Clip*
 
 ### Merging Clips to One Clip
 
@@ -3726,23 +3535,19 @@ single clip. To do so, select all the clips using shift select or lasso
 selection. Then choose *Render Clips \> Merge the selected clips* in
 Properties.
 
-<figure class="image" style="width: 218px">
-<img src="images/12----21.png" style="width: 100%"
-alt="*Render Clips &gt; Merge the selected clips*" />
-<figcaption><em>Render Clips &gt; Merge the selected
-clips</em></figcaption>
-</figure>
+
+![](images/12----21.png)
+
+**Render Clips &gt; Merge the selected clips**
 
 In a few moments, Waveform combines them into a single contiguous clip.
 There are many ways to merge, render, and export that we will touch on
 later.
 
-<figure class="image" style="width: 462px">
-<img src="images/12----22.png" style="width: 100%"
-alt="Merge Clips, Before and After" />
-<figcaption aria-hidden="true">Merge Clips, Before and
-After</figcaption>
-</figure>
+
+![](images/12----22.png)
+
+*Merge Clips, Before and After*
 
 Here is video demo of merging clips:
 
@@ -3761,12 +3566,10 @@ do this, it is easy if you follow these steps:
 3.  In Properties, choose *Delete \> Delete marked region of selected
     clips, and move up any selected clips* (Cmd + J / Ctrl + J).
 
-<figure class="image" style="width: 467px">
-<img src="images/12----23.png" style="width: 100%"
-alt="Delete a Section Removing the Space" />
-<figcaption aria-hidden="true">Delete a Section Removing the
-Space</figcaption>
-</figure>
+
+![](images/12----23.png)
+
+*Delete a Section Removing the Space*
 
 ### Edit with Melodyne
 
@@ -3779,31 +3582,26 @@ Here is how to invoke Melodyne on an Audio clip:
 
 1.  Select an Audio clip.
 
-<figure class="image" style="width: 427px">
-<img src="images/12----24.png" style="width: 100%"
-alt="Change *Stretch* Property to *Melodyne*" />
-<figcaption>Change <em>Stretch</em> Property to
-<em>Melodyne</em></figcaption>
-</figure>
+
+![](images/12----24.png)
+
+*Change *Stretch* Property to *Melodyne**
 
 1.  In Properties change the *Stretch* property to *Melodyne*. The word
     Melodyne appears at the center of the clip.
 
-<figure class="image" style="width: 341px">
-<img src="images/12----25.png" style="width: 100%"
-alt="Audio Clip with Melodyne Invoked" />
-<figcaption aria-hidden="true">Audio Clip with Melodyne
-Invoked</figcaption>
-</figure>
+
+![](images/12----25.png)
+
+*Audio Clip with Melodyne Invoked*
 
 1.  Click the word "Melodyne" at the center of the clip to open the
     Melodyne UI.
 
-<figure class="image" style="width: 467px">
-<img src="images/12----26.png" style="width: 100%"
-alt="The Melodyne UI" />
-<figcaption aria-hidden="true">The Melodyne UI</figcaption>
-</figure>
+
+![](images/12----26.png)
+
+*The Melodyne UI*
 
 1.  Edit pitch and time by manipulating the note "blobs" in the Melodyne
     UI. Note that the transport and loop is synchronized between
@@ -3867,11 +3665,10 @@ If you know the tempo of the loop, you might want to set the tempo of
 your Edit to that tempo before dragging the loop in. That will give you
 the most natural results.
 
-<figure class="image" style="width: 468px">
-<img src="images/13----02.png" style="width: 100%"
-alt="Changing the Tempo" />
-<figcaption aria-hidden="true">Changing the Tempo</figcaption>
-</figure>
+
+![](images/13----02.png)
+
+*Changing the Tempo*
 
 Here is how to change the tempo:
 
@@ -3908,12 +3705,10 @@ track or separate tracks. This is great when working with multitrack
 drum loops. It even creates additional tracks if there aren't enough
 available.
 
-<figure class="image" style="width: 348px">
-<img src="images/13----01.png" style="width: 100%"
-alt="Dragging Loops to Separate Tracks" />
-<figcaption aria-hidden="true">Dragging Loops to Separate
-Tracks</figcaption>
-</figure>
+
+![](images/13----01.png)
+
+*Dragging Loops to Separate Tracks*
 
 ### Looping the Loop
 
@@ -3922,11 +3717,10 @@ mode for that clip. Once the clip is in looping mode it will immediately
 appear to be twice as long. Enabling looping gives you one repeat right
 away.
 
-<figure class="image" style="width: 468px">
-<img src="images/13----04.png" style="width: 100%"
-alt="Audio Clip Loop Mode" />
-<figcaption aria-hidden="true">Audio Clip Loop Mode</figcaption>
-</figure>
+
+![](images/13----04.png)
+
+*Audio Clip Loop Mode*
 
 To repeat the clip, drag the right trim handle and roll out as many
 repeats as you want. You will see a white repeat divider at the start of
@@ -3942,11 +3736,10 @@ click *Loop this Clip* in Properties. From there you can select the
 number of times to loop. This is an alternative to dragging the right
 trim handle to roll out repetitions.
 
-<figure class="image" style="width: 100px">
-<img src="images/13----05.png" style="width: 100%"
-alt="*Loop this Clip* in Properties" />
-<figcaption><em>Loop this Clip</em> in Properties</figcaption>
-</figure>
+
+![](images/13----05.png)
+
+**Loop this Clip* in Properties*
 
 The nice thing about looping is it doesn't take up any additional space
 in the project. You can loop just about any clip. You could take a four
@@ -3961,11 +3754,10 @@ Another way to repeat a clip is to duplicate it. To do so, select a clip
 and press D. Duplicate is the equivalent of copy followed by paste. The
 duplicate clip is placed immediately after the selected clip.
 
-<figure class="image" style="width: 468px">
-<img src="images/13----06.png" style="width: 100%"
-alt="Duplicating a Clip" />
-<figcaption aria-hidden="true">Duplicating a Clip</figcaption>
-</figure>
+
+![](images/13----06.png)
+
+*Duplicating a Clip*
 
 This is the best approach if you plan to edit the audio in a unique way
 for that section of the song.
@@ -3979,12 +3771,10 @@ how the Audio clip will respond to tempo, pitch, and time stretching.
 Here is a description of the most essential properties on the Loop
 Properties tab:
 
-<figure class="image" style="width: 468px">
-<img src="images/13----07.png" style="width: 100%"
-alt="Loop Properties Tab in Properties" />
-<figcaption aria-hidden="true">Loop Properties Tab in
-Properties</figcaption>
-</figure>
+
+![](images/13----07.png)
+
+*Loop Properties Tab in Properties*
 
 Auto-Pitch
 :   With *Auto-Pitch* enabled, Waveform will change the pitch of the
@@ -4088,12 +3878,10 @@ The Keyboard Shortcuts page on the Settings tab shows all of the
 key-mappings. You can easily change those to your liking or match them
 to a DAW you are already comfortable with.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Keyboard Shortcuts Page on the Settings Tab" />
-<figcaption aria-hidden="true">Keyboard Shortcuts Page on the Settings
-Tab</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Keyboard Shortcuts Page on the Settings Tab*
 
 Waveform allows you to have more than one shortcut tied to a single
 action. This is really helpful if you want to have a way to do something
@@ -4102,12 +3890,10 @@ you're working on a desktop computer.
 
 ### Setting a Keyboard Shortcut
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Map Record to the Asterisk on the Keypad" />
-<figcaption aria-hidden="true">Map Record to the Asterisk on the
-Keypad</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Map Record to the Asterisk on the Keypad*
 
 Let's take a look at an example. To start recording you click the
 *Record* button in the transport or press keyboard shortcut R. When
@@ -4115,11 +3901,10 @@ working on a computer that has a full size keyboard, you may prefer to
 start recording by hitting the asterisk (\*) key on the keypad. To do
 so:
 
-<figure class="image" style="width: 467px">
-<img src="images/14----02.png" style="width: 100%"
-alt="Setting a Keyboard Shortcut" />
-<figcaption aria-hidden="true">Setting a Keyboard Shortcut</figcaption>
-</figure>
+
+![](images/14----02.png)
+
+*Setting a Keyboard Shortcut*
 
 1.  To the far right of each action there's a plus icon. To create or
     add a keyboard shortcut to an action, click the corresponding plus
@@ -4145,12 +3930,10 @@ far right of the action. Choose between *Change this key-mapping* and
 key-mapping disappears. If you choose the *Change* option the *New
 key-mapping* dialog appears and you can enter a new assignment.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Click to Change or Remove a Key-mapping" />
-<figcaption aria-hidden="true">Click to Change or Remove a
-Key-mapping</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Click to Change or Remove a Key-mapping*
 
 ### Saving Keyboard Shortcuts to a File
 
@@ -4159,22 +3942,20 @@ save the entire key-mapping to a file, a very good idea. If you run
 Waveform on a different computer, you can simply import the file, and
 will then have all your familiar assignments ready to go.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="*Save Key-Mappings* Button" />
-<figcaption><em>Save Key-Mappings</em> Button</figcaption>
-</figure>
+
+![](images/missing.png)
+
+**Save Key-Mappings* Button*
 
 To save your shortcuts setup, click *Save Key-Mappings* and Waveform
 presents a dialogue box requesting a file name and path. You can store
 the key-mapping file anywhere you like. Waveform key-mapping files have
 the `.Tracktionkeys` extension.
 
-<figure class="image" style="width: 282px">
-<img src="images/14----05.png" style="width: 100%"
-alt="*Save Key-Mappings Dialog* Box" />
-<figcaption><em>Save Key-Mappings Dialog</em> Box</figcaption>
-</figure>
+
+![](images/14----05.png)
+
+**Save Key-Mappings Dialog* Box*
 
 **Tip:** You could create a 'settings' folder under your main Waveform
 folder to hold such files, naming the key-mapping files with a version
@@ -4189,11 +3970,10 @@ can load your custom key-mapping file. Go to the Keyboard Shortcuts page
 on the Settings tab and click *Load Key-Mappings*. Find your exported
 key-mapping file then click *Open*. All your key-mappings are restored.
 
-<figure class="image" style="width: 468px">
-<img src="images/14----06.png" style="width: 100%"
-alt="*Load Key-Mappings* Button" />
-<figcaption><em>Load Key-Mappings</em> Button</figcaption>
-</figure>
+
+![](images/14----06.png)
+
+**Load Key-Mappings* Button*
 
 ### Printing a List of Keyboard Shortcuts
 
@@ -4203,18 +3983,15 @@ loads a nicely formatted, searchable view of all the current
 key-mappings into your browser. From there you can search it or print it
 using normal web browser features.
 
-<figure class="image" style="width: 468px">
-<img src="images/14----07.png" style="width: 100%"
-alt="*View as HTML* Button" />
-<figcaption><em>View as HTML</em> Button</figcaption>
-</figure>
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="HTML View of the Keyboard Shortcuts List" />
-<figcaption aria-hidden="true">HTML View of the Keyboard Shortcuts
-List</figcaption>
-</figure>
+![](images/14----07.png)
+
+**View as HTML* Button*
+
+
+![](images/missing.png)
+
+*HTML View of the Keyboard Shortcuts List*
 
 ### Moving On
 
@@ -4262,41 +4039,35 @@ At the far left of every track, you will find the input section. Each
 track has an input object that looks like a rectangular arrow pointing
 right.
 
-<figure class="image" style="width: 74px">
-<img src="images/15----01.png" style="width: 100%"
-alt="Track Input Object" />
-<figcaption aria-hidden="true">Track Input Object</figcaption>
-</figure>
+
+![](images/15----01.png)
+
+*Track Input Object*
 
 **Tip:** If you don't see the input objects, click the *Show/Hide
 Inputs* (Shift + F12) button at the top right corner of the Edit tab.
 
-<figure class="image" style="width: 339px">
-<img src="images/15----02.png" style="width: 100%"
-alt="Show/Hide Inputs Button" />
-<figcaption aria-hidden="true">Show/Hide Inputs Button</figcaption>
-</figure>
+
+![](images/15----02.png)
+
+*Show/Hide Inputs Button*
 
 Click on an input object to see a menu of options. From the menu, select
 which hardware input to use for recording to this track. You can set it
 to *No input* or select any input from your audio interface. In this
 case it's set to *Input 1.*
 
-<figure class="image" style="width: 198px">
-<img src="images/15----03.png" style="width: 100%" alt="Input Menu" />
-<figcaption aria-hidden="true">Input Menu</figcaption>
-</figure>
+
+![](images/15----03.png) *Input Menu*
 
 When you select an input, the input object shows the input name, a
 real-time input meter, and the record arm "R" button. Also, a full set
 of input properties appears in Properties.
 
-<figure class="image" style="width: 468px">
-<img src="images/15----04.png" style="width: 100%"
-alt="Input Controls &amp; Properties" />
-<figcaption aria-hidden="true">Input Controls &amp;
-Properties</figcaption>
-</figure>
+
+![](images/15----04.png)
+
+*Input Controls & Properties*
 
 ### Customizing Input Names Globally
 
@@ -4315,12 +4086,10 @@ section. Change this to customize the input name for that particular
 song. As an example, you could use this to indicate the microphone used
 in the session.
 
-<figure class="image" style="width: 333px">
-<img src="images/15----05.png" style="width: 100%"
-alt="Customized Input Names Using the Alias Property" />
-<figcaption aria-hidden="true">Customized Input Names Using the Alias
-Property</figcaption>
-</figure>
+
+![](images/15----05.png)
+
+*Customized Input Names Using the Alias Property*
 
 ### About MIDI Inputs
 
@@ -4329,12 +4098,10 @@ There's really no difference between an audio and a MIDI track. A track
 can contain Audio clips or MIDI clips. You just need to set the input
 appropriately and insert the correct kind of plugins.
 
-<figure class="image" style="width: 152px">
-<img src="images/15----06.png" style="width: 100%"
-alt="MIDI Devices on the Inputs Menu" />
-<figcaption aria-hidden="true">MIDI Devices on the Inputs
-Menu</figcaption>
-</figure>
+
+![](images/15----06.png)
+
+*MIDI Devices on the Inputs Menu*
 
 In essence a track behaves like an audio track if you set an audio
 input; it works like a MIDI track if you set a MIDI input and insert a
@@ -4348,23 +4115,20 @@ exactly what the name says, allowing you to quickly set up for
 multi-track recording. This is great if you're setting up to record a
 live performance through a digital mixer with a lot of inputs.
 
-<figure class="image" style="width: 198px">
-<img src="images/15----07.png" style="width: 100%"
-alt="*Assign All Inputs* from the Input Menu" />
-<figcaption><em>Assign All Inputs</em> from the Input Menu</figcaption>
-</figure>
+
+![](images/15----07.png)
+
+**Assign All Inputs* from the Input Menu*
 
 ### Number of Inputs
 
 This feature is something uniquely Waveform. You can set up more than
 one input on a single track, up to four inputs assigned to a track.
 
-<figure class="image" style="width: 468px">
-<img src="images/15----08.png" style="width: 100%"
-alt="Assign up to Four Inputs to One Track!" />
-<figcaption aria-hidden="true">Assign up to Four Inputs to One
-Track!</figcaption>
-</figure>
+
+![](images/15----08.png)
+
+*Assign up to Four Inputs to One Track!*
 
 Now, if you record with more than one input armed, you will get a
 separate clip for each. This results in stack of audio clips.
@@ -4381,11 +4145,10 @@ To enable (arm) a track for recording, click the *R* symbol on the input
 object. The R illuminates to indicate that the track has been armed for
 recording.
 
-<figure class="image" style="width: 109px">
-<img src="images/15----09.png" style="width: 100%"
-alt="Input Armed for Recording" />
-<figcaption aria-hidden="true">Input Armed for Recording</figcaption>
-</figure>
+
+![](images/15----09.png)
+
+*Input Armed for Recording*
 
 Test the input signal. If you're using a microphone or a guitar, play a
 note or have the singer sing something. You should see the meter moving
@@ -4420,12 +4183,10 @@ Click on an input to select it. Notice the large meter along the bottom
 edge of the Properties section. This gives you a good reference for
 setting up the input level.
 
-<figure class="image" style="width: 468px">
-<img src="images/15----10.png" style="width: 100%"
-alt="Large Input Meter at the Bottom of Properties" />
-<figcaption aria-hidden="true">Large Input Meter at the Bottom of
-Properties</figcaption>
-</figure>
+
+![](images/15----10.png)
+
+*Large Input Meter at the Bottom of Properties*
 
 **Tip:** As a rule of thumb, you want to set input level to hover around
 the middle of the range shown on this meter. The input level is adjusted
@@ -4435,11 +4196,10 @@ If you're doing multi-track recording and you want to see large meters
 for all the tracks at once, press F12. Waveform will go into "big
 meters" mode. This superimposes a very large meter onto each track.
 
-<figure class="image" style="width: 468px">
-<img src="images/15----11.png" style="width: 100%"
-alt="Big Meters Mode" />
-<figcaption aria-hidden="true">Big Meters Mode</figcaption>
-</figure>
+
+![](images/15----11.png)
+
+*Big Meters Mode*
 
 **Note:** The big meters obscure your view of clips on the tracks, so
 you will want to toggle it off (F12) when not recording.
@@ -4452,12 +4212,10 @@ track one, and now you want to record something else using the same
 microphone onto track two. Simply, grab the input object and drag it
 from track one to track two. The set up is done instantly.
 
-<figure class="image" style="width: 108px">
-<img src="images/15----12.png" style="width: 100%"
-alt="Dragging and Input to other Track" />
-<figcaption aria-hidden="true">Dragging and Input to other
-Track</figcaption>
-</figure>
+
+![](images/15----12.png)
+
+*Dragging and Input to other Track*
 
 **Note:** Dragging the input track to track is a really useful function
 in Waveform. Once you start using this feature you will miss it when you
@@ -4501,12 +4259,10 @@ waveform start to draw on the Audio clip.
 press *Abort* or *Abort & Restart* on the transport. These options only
 appear during recording.
 
-<figure class="image" style="width: 190px">
-<img src="images/15----13.png" style="width: 100%"
-alt="*Abort* and *Abort &amp; Restart* During Recording" />
-<figcaption><em>Abort</em> and <em>Abort &amp; Restart</em> During
-Recording</figcaption>
-</figure>
+
+![](images/15----13.png)
+
+**Abort* and *Abort & Restart* During Recording*
 
 ### Working with the Click
 
@@ -4520,11 +4276,10 @@ To enable the metronome click, turn on *Click* (C) in the Master
 section. That turns it on but the setup is in the *Click Track* Menu.
 Here are explanations for the options:
 
-<figure class="image" style="width: 205px">
-<img src="images/15----14.png" style="width: 100%"
-alt="Click Settings" />
-<figcaption aria-hidden="true">Click Settings</figcaption>
-</figure>
+
+![](images/15----14.png)
+
+*Click Settings*
 
 Enable Click
 :   Another way to enable or disable click is to open the *Click Track*
@@ -4553,11 +4308,10 @@ cursor is at the beginning of the Edit, you will hear the count-in then
 the cursor will start moving. If the cursor is not at the start, it will
 actually jump back by the count-in length and play from there.
 
-<figure class="image" style="width: 325px">
-<img src="images/15----15.png" style="width: 100%"
-alt="Count-in Options" />
-<figcaption aria-hidden="true">Count-in Options</figcaption>
-</figure>
+
+![](images/15----15.png)
+
+*Count-in Options*
 
 Click During Playback
 :   If you want to hear the click during playback, make sure to leave
@@ -4576,11 +4330,10 @@ Click Sound
     beats. If you leave the *File* properties blank, you will get the
     default sounds.
 
-<figure class="image" style="width: 368px">
-<img src="images/15----16.png" style="width: 100%"
-alt="Configuring the Click Sound" />
-<figcaption aria-hidden="true">Configuring the Click Sound</figcaption>
-</figure>
+
+![](images/15----16.png)
+
+*Configuring the Click Sound*
 
 Not too many people still do this, but it's possible to use an external
 MIDI sound module for your click sound. If you are inclined to do that,
@@ -4609,11 +4362,10 @@ the playback from previous tracks. You use the mixer on the audio
 interface to balance the live input sound with the sound being played
 back by Waveform.
 
-<figure class="image" style="width: 216px">
-<img src="images/15----22.jpg" style="width: 100%"
-alt="Audio Interface Mix Knob" />
-<figcaption aria-hidden="true">Audio Interface Mix Knob</figcaption>
-</figure>
+
+![](images/15----22.jpg)
+
+*Audio Interface Mix Knob*
 
 Simple audio interfaces have a mix knob that allows you to mix between
 the inputs (your mic) and playback (previously recorded tracks). For
@@ -4678,11 +4430,10 @@ you've recorded select the Audio clip and press Delete or Backspace.
 Rewind and try again! You can alternatively press *Undo* (Cmd + Z /
 Ctrl + Z) to undo the last recording take.
 
-<figure class="image" style="width: 463px">
-<img src="images/15----17.png" style="width: 100%"
-alt="Recording in Process" />
-<figcaption aria-hidden="true">Recording in Process</figcaption>
-</figure>
+
+![](images/15----17.png)
+
+*Recording in Process*
 
 ### Abort Record and Delete the Take
 
@@ -4692,12 +4443,10 @@ keystroke you cancel the take, throw it out, rewind to the beginning,
 and get set to try again. The *Abort* button on the transport does the
 same thing.
 
-<figure class="image" style="width: 192px">
-<img src="images/15----18.png" style="width: 100%"
-alt="Abort Buttons on the Transport During Recording" />
-<figcaption aria-hidden="true">Abort Buttons on the Transport During
-Recording</figcaption>
-</figure>
+
+![](images/15----18.png)
+
+*Abort Buttons on the Transport During Recording*
 
 There is a variation on this feature: *Abort recording, delete take, and
 restart*. That does the same thing, but then drops right back into
@@ -4716,20 +4465,18 @@ over in the Edit when you select inputs for a track. The pairs are
 always created with the odd numbered input on the left and the even
 numbered input on the right.
 
-<figure class="image" style="width: 243px">
-<img src="images/15----19.png" style="width: 100%"
-alt="Treat as Stereo Pair" />
-<figcaption aria-hidden="true">Treat as Stereo Pair</figcaption>
-</figure>
+
+![](images/15----19.png)
+
+*Treat as Stereo Pair*
 
 When you record from a stereo input, you'll wind up with a stereo clip
 showing both the left and the right waveforms.
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 ![Stereo Waveform](images/15/23.png)</code></pre>
 
-</figure>
 
 ### Retrospective Record
 
@@ -4743,12 +4490,10 @@ record and select the buffer size. We find that the 30-second buffer is
 usually enough to safe-guard against chopped off picks or endings. For
 live shows or recording speeches, set it to 10 minutes.
 
-<figure class="image" style="width: 417px">
-<img src="images/15----24.png" style="width: 100%"
-alt="Enabling Retrospective Record" />
-<figcaption aria-hidden="true">Enabling Retrospective
-Record</figcaption>
-</figure>
+
+![](images/15----24.png)
+
+*Enabling Retrospective Record*
 
 To recover lost audio, simply click the retrospective record icon in the
 upper right corner of the Waveform window. The buffered audio will be
@@ -4758,12 +4503,10 @@ timeline. If you click the icon with the transport stopped, the audio
 will be placed at the cursor. In that case you will need to manually
 align the clip to the track.
 
-<figure class="image" style="width: 178px">
-<img src="images/15----25.png" style="width: 100%"
-alt="Click Retrospective Record Icon" />
-<figcaption aria-hidden="true">Click Retrospective Record
-Icon</figcaption>
-</figure>
+
+![](images/15----25.png)
+
+*Click Retrospective Record Icon*
 
 Retrospective record doesn't consume much CPU and is a great safeguard
 against losing important audio or a killer take.
@@ -4774,11 +4517,10 @@ When recording shows, doing long recordings, or if you ever need to
 leave your computer unattended while it's recording, consider enabling
 Safe-Record (*Options \> Safe-Record mode*).
 
-<figure class="image" style="width: 202px">
-<img src="images/15----20.png" style="width: 100%"
-alt="Safe Record Mode" />
-<figcaption aria-hidden="true">Safe Record Mode</figcaption>
-</figure>
+
+![](images/15----20.png)
+
+*Safe Record Mode*
 
 In safe-record mode, you starting recording in the normal way. However,
 as soon as recording starts, Waveform shows a the Safe Record modal
@@ -4789,11 +4531,10 @@ Here is how to get out of safe-record mode:
 
 OS X: Shift + Opt + Cmd + R Windows: Shift + Alt + Ctrl + R
 
-<figure class="image" style="width: 292px">
-<img src="images/15----21.png" style="width: 100%"
-alt="How to Exit Safe Recording" />
-<figcaption aria-hidden="true">How to Exit Safe Recording</figcaption>
-</figure>
+
+![](images/15----21.png)
+
+*How to Exit Safe Recording*
 
 Those are the defaults, but you can change those to any other crazy key
 combination you want.
@@ -4833,21 +4574,19 @@ Here are the tracks we will have by the end of the chapter:
     the Master section. Then click on the *BPM* value in Properties and
     type in the tempo.
 
-<figure class="image" style="width: 93px">
-<img src="images/16----01.png" style="width: 100%"
-alt="Click BPM to Edit Tempo" />
-<figcaption aria-hidden="true">Click BPM to Edit Tempo</figcaption>
-</figure>
+
+![](images/16----01.png)
+
+*Click BPM to Edit Tempo*
 
 1.  Drag in a loop from the Browser, for example a two bar loop. This
     will create an Audio clip. The example shown uses Track 1 for the
     loop, which has been renamed to "DrumLoop."
 
-<figure class="image" style="width: 179px">
-<img src="images/16----02.png" style="width: 100%"
-alt="Start With a 2-Bar Drum Loop" />
-<figcaption aria-hidden="true">Start With a 2-Bar Drum Loop</figcaption>
-</figure>
+
+![](images/16----02.png)
+
+*Start With a 2-Bar Drum Loop*
 
 **Tip:** If the loop doesn't align to the bars correctly, hold Opt / Alt
 and drag the right trim arrow until it does.
@@ -4856,12 +4595,10 @@ and drag the right trim arrow until it does.
     Now drag the right trim handle to roll out as many copies of the
     loop as you want.
 
-<figure class="image" style="width: 413px">
-<img src="images/16----03.png" style="width: 100%"
-alt="Roll Out Repeats of the Drum Loop" />
-<figcaption aria-hidden="true">Roll Out Repeats of the Drum
-Loop</figcaption>
-</figure>
+
+![](images/16----03.png)
+
+*Roll Out Repeats of the Drum Loop*
 
 ### Get Ready to Record
 
@@ -4870,11 +4607,10 @@ Loop</figcaption>
     guitar rhythm part. We have selected *Input 1* where the mic is
     connected.
 
-<figure class="image" style="width: 223px">
-<img src="images/16----04.png" style="width: 100%"
-alt="Configure the Input" />
-<figcaption aria-hidden="true">Configure the Input</figcaption>
-</figure>
+
+![](images/16----04.png)
+
+*Configure the Input*
 
 1.  We won't use loop recording, so make sure the *Loop* button is
     turned off in the Transport section.
@@ -4899,11 +4635,10 @@ alt="Configure the Input" />
 5.  Press *Record* (R) on the Transport to start recording. Now record a
     take of your song. At the end hit Spacebar to stop recording.
 
-<figure class="image" style="width: 300px">
-<img src="images/16----05.png" style="width: 100%"
-alt="Recording the Guitar Part" />
-<figcaption aria-hidden="true">Recording the Guitar Part</figcaption>
-</figure>
+
+![](images/16----05.png)
+
+*Recording the Guitar Part*
 
 **Tip:** If recording doesn't go as planned, delete the Audio clip and
 try again. We went over several ways to do this in Chapter 15.
@@ -4928,24 +4663,20 @@ mic.
 
 1.  Rewind then click *Record* in the Transport.
 
-<figure class="image" style="width: 318px">
-<img src="images/16----06.png" style="width: 100%"
-alt="Recording the Second Guitar Part" />
-<figcaption aria-hidden="true">Recording the Second Guitar
-Part</figcaption>
-</figure>
+
+![](images/16----06.png)
+
+*Recording the Second Guitar Part*
 
 1.  After recording, play back and balance the new recording with the
     original guitar track. To get a wide stereo effect from the doubled
     part, pan the tracks to opposite sides using the *Pan* slider from
     the Volume & Pan plugin.
 
-<figure class="image" style="width: 304px">
-<img src="images/16----07.png" style="width: 100%"
-alt="Panning Guitar Parts Left and Right" />
-<figcaption aria-hidden="true">Panning Guitar Parts Left and
-Right</figcaption>
-</figure>
+
+![](images/16----07.png)
+
+*Panning Guitar Parts Left and Right*
 
 ### Overdub a Bassline
 
@@ -4961,12 +4692,10 @@ better if you have the hi-z mode enabled.
 1.  Connect your bass to the interface using a normal 1/4" to 1/4"
     guitar cord.
 
-<figure class="image" style="width: 216px">
-<img src="images/16----08.jpg" style="width: 100%"
-alt="Engage High Impedance Mode on Your Audio Interface" />
-<figcaption aria-hidden="true">Engage High Impedance Mode on Your Audio
-Interface</figcaption>
-</figure>
+
+![](images/16----08.jpg)
+
+*Engage High Impedance Mode on Your Audio Interface*
 
 1.  From this point, recording works exactly the same as with a mic.
     Select the correct input and adjust the input level. Make sure the
@@ -4978,11 +4707,10 @@ Interface</figcaption>
 3.  Rewind and hit *Record*. If if the take doesn't go well, stop, press
     *Undo* and try again.
 
-<figure class="image" style="width: 442px">
-<img src="images/16----09.png" style="width: 100%"
-alt="Overedubbed Bass Line" />
-<figcaption aria-hidden="true">Overedubbed Bass Line</figcaption>
-</figure>
+
+![](images/16----09.png)
+
+*Overedubbed Bass Line*
 
 **Tip:** If you get a good take but think you can do better, don't
 delete the clip. You can drag the input to another track and try again.
@@ -4996,11 +4724,10 @@ As you record overdubs, it's good idea to stay organized. One key is to
 name the tracks appropriately. Click directly on the track name then
 edit the *Name* property.
 
-<figure class="image" style="width: 147px">
-<img src="images/16----10.png" style="width: 100%"
-alt="Renaming a Track" />
-<figcaption aria-hidden="true">Renaming a Track</figcaption>
-</figure>
+
+![](images/16----10.png)
+
+*Renaming a Track*
 
 **Tip:** It can get annoying when renaming several tracks. You keep
 mousing between the track and the Properties section. To avoid all the
@@ -5020,12 +4747,10 @@ project, you can easily add tracks. There are several ways to do that.
     track.* using the Tracks menu. Or, select *Tracks \> Create several
     new tracks* to add up to sixteen new tracks in one go.
 
-<figure class="image" style="width: 330px">
-<img src="images/16----11.png" style="width: 100%"
-alt="Create Tracks from the Tracks Menu" />
-<figcaption aria-hidden="true">Create Tracks from the Tracks
-Menu</figcaption>
-</figure>
+
+![](images/16----11.png)
+
+*Create Tracks from the Tracks Menu*
 
 **Tip:** Like most things in Waveform, you can undo creating tracks
 using the *Undo* button (Cmd + Z / Ctrl + Z). To remove a track from
@@ -5046,11 +4771,10 @@ continue to record and overdub vocals, keyboards, or other instruments.
 As you add more tracks, you will need to reduce the level of each to
 avoid overloading the master level.
 
-<figure class="image" style="width: 157px">
-<img src="images/16----12.png" style="width: 100%"
-alt="Adjust the Mix" />
-<figcaption aria-hidden="true">Adjust the Mix</figcaption>
-</figure>
+
+![](images/16----12.png)
+
+*Adjust the Mix*
 
 **Tip:** If you temporarily overload the master meter, you can reset the
 overload indicators using the backslash key ( \\ ).
@@ -5086,11 +4810,10 @@ recording takes. Trim the beginning to keep the track silent until the
 part actually comes in. Then trim the end to silence any extra noise
 that happens after the song is done.
 
-<figure class="image" style="width: 219px">
-<img src="images/17----01.png" style="width: 100%"
-alt="Trimming an Audio Clip" />
-<figcaption aria-hidden="true">Trimming an Audio Clip</figcaption>
-</figure>
+
+![](images/17----01.png)
+
+*Trimming an Audio Clip*
 
 To use the trim handle just grab and drag. If you leave *Snap* on,
 trimming will snap to the grid. With *Snap* turned off, you can trim
@@ -5105,11 +4828,10 @@ using the trim handles on any of the select clips.
 
 ### Correcting Small Timing Problems
 
-<figure class="image" style="width: 467px">
-<img src="images/17----02.png" style="width: 100%"
-alt="Bass Note Timing is Early" />
-<figcaption aria-hidden="true">Bass Note Timing is Early</figcaption>
-</figure>
+
+![](images/17----02.png)
+
+*Bass Note Timing is Early*
 
 Look at this example baseline compared to the drum loop. One of the bass
 notes is early. Ideally, you would re-record this part. If that's not an
@@ -5122,48 +4844,41 @@ slightly.
 3.  Position the cursor just at the beginning of the note that needs
     fixing and press slash ( / ) to split the clip.
 
-<figure class="image" style="width: 345px">
-<img src="images/17----03.png" style="width: 100%"
-alt="Split the Beginning of the Note" />
-<figcaption aria-hidden="true">Split the Beginning of the
-Note</figcaption>
-</figure>
+
+![](images/17----03.png)
+
+*Split the Beginning of the Note*
 
 1.  Position the cursor just after the note and press slash ( / ) again.
     The bad note is now separated to its own Audio clip.
 
-<figure class="image" style="width: 311px">
-<img src="images/17----04.png" style="width: 100%"
-alt="Split After the Note" />
-<figcaption aria-hidden="true">Split After the Note</figcaption>
-</figure>
+
+![](images/17----04.png)
+
+*Split After the Note*
 
 1.  Click to select the single note. Trim the clip to shorten it a bit.
 
-<figure class="image" style="width: 278px">
-<img src="images/17----05.png" style="width: 100%"
-alt="Trim the Clip" />
-<figcaption aria-hidden="true">Trim the Clip</figcaption>
-</figure>
+
+![](images/17----05.png)
+
+*Trim the Clip*
 
 1.  Zoom in enough so you can see the alignment between the note and the
     drums. Grab the note and slide it to line up with the correct drum
     hit.
 
-<figure class="image" style="width: 466px">
-<img src="images/17----06.png" style="width: 100%"
-alt="Drag the Clip to the Correct Time" />
-<figcaption aria-hidden="true">Drag the Clip to the Correct
-Time</figcaption>
-</figure>
+
+![](images/17----06.png)
+
+*Drag the Clip to the Correct Time*
 
 1.  Complete the edit by trimming and crossfading into the other notes.
 
-<figure class="image" style="width: 348px">
-<img src="images/17----07.png" style="width: 100%"
-alt="The Completed Correction" />
-<figcaption aria-hidden="true">The Completed Correction</figcaption>
-</figure>
+
+![](images/17----07.png)
+
+*The Completed Correction*
 
 **Splitting & Selecting**. Right after you split a clip, you'll notice
 that the two resulting clips are both selected. If you trim, slip or
@@ -5184,51 +4899,43 @@ you want to the note to start.
 3.  Position the cursor at the exact spot you wish the note had started
     and press slash ( / ) to split the clip.
 
-<figure class="image" style="width: 413px">
-<img src="images/17----08.png" style="width: 100%"
-alt="Split the Clip Where the Note Should Start" />
-<figcaption aria-hidden="true">Split the Clip Where the Note Should
-Start</figcaption>
-</figure>
+
+![](images/17----08.png)
+
+*Split the Clip Where the Note Should Start*
 
 1.  If the note was early, trim back the previous clip to get rid of the
     extra bit.
 
-<figure class="image" style="width: 375px">
-<img src="images/17----09.png" style="width: 100%"
-alt="Trim Back the Extra Bit From the Previous Clip" />
-<figcaption aria-hidden="true">Trim Back the Extra Bit From the Previous
-Clip</figcaption>
-</figure>
+
+![](images/17----09.png)
+
+*Trim Back the Extra Bit From the Previous Clip*
 
 1.  Position the cursor at the end of the note and press slash to split
     it again. The bad note will will have a separate Audio clip.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Split After the Note" />
-<figcaption aria-hidden="true">Split After the Note</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Split After the Note*
 
 1.  Select only the note you want to adjust. Grab and drag the slip
     handle (solid box). The waveform will slip within the window of the
     Audio clip. Align the waveform so it starts just after the leading
     edge of the clip.
 
-<figure class="image" style="width: 369px">
-<img src="images/17----11.png" style="width: 100%"
-alt="Drag the Slip Edit Handle to Adjust Timing Within the Clip" />
-<figcaption aria-hidden="true">Drag the Slip Edit Handle to Adjust
-Timing Within the Clip</figcaption>
-</figure>
+
+![](images/17----11.png)
+
+*Drag the Slip Edit Handle to Adjust Timing Within the Clip*
 
 1.  Clean up the edges with trimming and crossfading.
 
-<figure class="image" style="width: 315px">
-<img src="images/17----12.png" style="width: 100%"
-alt="The Completed Edit" />
-<figcaption aria-hidden="true">The Completed Edit</figcaption>
-</figure>
+
+![](images/17----12.png)
+
+*The Completed Edit*
 
 **Note:** If you have automatic crossfade turned on then as you move one
 clip to overlap another, a crossfade will be created automatically. See
@@ -5240,21 +4947,18 @@ You can also adjust the fade-outs at the end of takes simply by using
 the fade handle and dragging it to the left for each track
 appropriately.
 
-<figure class="image" style="width: 226px">
-<img src="images/17----13.png" style="width: 100%"
-alt="Adjusting Fade-outs" />
-<figcaption aria-hidden="true">Adjusting Fade-outs</figcaption>
-</figure>
+
+![](images/17----13.png)
+
+*Adjusting Fade-outs*
 
 Remember, you can adjust the shape of the fade-out by selecting one of
 the four preset shapes in the Properties section.
 
-<figure class="image" style="width: 219px">
-<img src="images/17----14.png" style="width: 100%"
-alt="Fade-out Shapes in Properties" />
-<figcaption aria-hidden="true">Fade-out Shapes in
-Properties</figcaption>
-</figure>
+
+![](images/17----14.png)
+
+*Fade-out Shapes in Properties*
 
 ### Stretch an Ending Note
 
@@ -5268,12 +4972,10 @@ lengthen an ending note.
 2.  Hold Opt /Alt and drag the right trim handle to extend the note to
     the desired length.
 
-<figure class="image" style="width: 378px">
-<img src="images/17----16.png" style="width: 100%"
-alt="Hold Opt / Alt While Trimming to Stretch a Clip" />
-<figcaption aria-hidden="true">Hold Opt / Alt While Trimming to Stretch
-a Clip</figcaption>
-</figure>
+
+![](images/17----16.png)
+
+*Hold Opt / Alt While Trimming to Stretch a Clip*
 
 1.  Audition the playback to make sure that it sounds clean. The more
     you stretch it the more chance you have to degrade the audio
@@ -5294,31 +4996,27 @@ the beginning or ending of a clip. This occurs when you split across a
 waveform that's actually got some energy present. You can easily correct
 those by putting a very tiny fade at the beginning of the clip.
 
-<figure class="image" style="width: 349px">
-<img src="images/17----17.png" style="width: 100%"
-alt="Example of and Edge Fade" />
-<figcaption aria-hidden="true">Example of and Edge Fade</figcaption>
-</figure>
+
+![](images/17----17.png)
+
+*Example of and Edge Fade*
 
 You could zoom way in and add tiny fades to the beginning and ending of
 each clip. The easier way is to select the clip and click *Apply Edge
 Fade* in Properties. This instantly puts 7 ms fades at the beginning and
 ending of all selected clips.
 
-<figure class="image" style="width: 217px">
-<img src="images/17----18.png" style="width: 100%"
-alt="*Apply Edge Fade* in Properties" />
-<figcaption><em>Apply Edge Fade</em> in Properties</figcaption>
-</figure>
+
+![](images/17----18.png)
+
+**Apply Edge Fade* in Properties*
 
 ### Rendering to a Single Audio Clip
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Chopped Up Audio Clip Following Editing" />
-<figcaption aria-hidden="true">Chopped Up Audio Clip Following
-Editing</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Chopped Up Audio Clip Following Editing*
 
 If clean-up editing leaves your track looking like a shredded mess, you
 can quickly render all the clips back to a singled clip. To do so:
@@ -5327,29 +5025,24 @@ can quickly render all the clips back to a singled clip. To do so:
     that is to click the first clip, hold down Shift, then click on the
     last one.
 
-<figure class="image" style="width: 468px">
-<img src="images/17----20.png" style="width: 100%"
-alt="Selected Clips before Rendering" />
-<figcaption aria-hidden="true">Selected Clips before
-Rendering</figcaption>
-</figure>
+
+![](images/17----20.png)
+
+*Selected Clips before Rendering*
 
 1.  In Properties select *Render Clips \> Merge the selected clips*. In
     Waveform 6, merging is a single command, which is a great
     enhancement to the workflow.
 
-<figure class="image" style="width: 319px">
-<img src="images/17----21.png" style="width: 100%"
-alt="*Render Clips &gt; Merge the selected clips*" />
-<figcaption><em>Render Clips &gt; Merge the selected
-clips</em></figcaption>
-</figure>
 
-<figure class="image" style="width: 468px">
-<img src="images/17----22.png" style="width: 100%"
-alt="Audio Clip After Rendering" />
-<figcaption aria-hidden="true">Audio Clip After Rendering</figcaption>
-</figure>
+![](images/17----21.png)
+
+**Render Clips &gt; Merge the selected clips**
+
+
+![](images/17----22.png)
+
+*Audio Clip After Rendering*
 
 ### Moving On
 
@@ -5386,23 +5079,20 @@ Here is how to switch into the Warp Time mode:
 2.  In Properties, go to the Loop Properties tab
 3.  Enable the *Warp Time* option
 
-<figure class="image" style="width: 194px">
-<img src="images/18----01.png" style="width: 100%"
-alt="Enable Warp Time Mode" />
-<figcaption aria-hidden="true">Enable Warp Time Mode</figcaption>
-</figure>
+
+![](images/18----01.png)
+
+*Enable Warp Time Mode*
 
 The waveform view on the Loop Properties tab switches to the zoomable
 Warp Time editor.
 
 ### The Warp Time Editor
 
-<figure class="image" style="width: 468px">
-<img src="images/18----02.png" style="width: 100%"
-alt="Warp Time Editor on the Loop Properties Tab" />
-<figcaption aria-hidden="true">Warp Time Editor on the Loop Properties
-Tab</figcaption>
-</figure>
+
+![](images/18----02.png)
+
+*Warp Time Editor on the Loop Properties Tab*
 
 The Warp Time Editor is working on the underlying audio in the clip so
 there might be much more audio shown than you see on the Audio clip.
@@ -5430,21 +5120,18 @@ Warp Points
 click on the timeline, hold and start dragging. The waveform will
 stretch until you stop dragging.
 
-<figure class="image" style="width: 238px">
-<img src="images/18----03.png" style="width: 100%" alt="Warp Point" />
-<figcaption aria-hidden="true">Warp Point</figcaption>
-</figure>
+
+![](images/18----03.png) *Warp Point*
 
 Removing Warp Points
 :   Shift-click any existing Warp Point to remove it. Right-click any
     existing Warp point for options to rename it or remove all Warp
     points.
 
-<figure class="image" style="width: 280px">
-<img src="images/18----04.png" style="width: 100%"
-alt="Warp Point Right Click Menu" />
-<figcaption aria-hidden="true">Warp Point Right Click Menu</figcaption>
-</figure>
+
+![](images/18----04.png)
+
+*Warp Point Right Click Menu*
 
 ### Working with Warp Points
 
@@ -5452,25 +5139,20 @@ By default, the Warp Time editor will always have starting and ending
 Warp points. If you add a Warp point and move it, the audio will be
 stretched between the beginning and ending of the wave.
 
-<figure class="image" style="width: 350px">
-<img src="images/18----10.png" style="width: 100%"
-alt="Before Warping" />
-<figcaption aria-hidden="true">Before Warping</figcaption>
-</figure>
 
-<figure class="image" style="width: 344px">
-<img src="images/18----05.png" style="width: 100%"
-alt="Dragging a Warp Point to the Left" />
-<figcaption aria-hidden="true">Dragging a Warp Point to the
-Left</figcaption>
-</figure>
+![](images/18----10.png)
 
-<figure class="image" style="width: 409px">
-<img src="images/18----06.png" style="width: 100%"
-alt="Dragging a Warp Point to the Right" />
-<figcaption aria-hidden="true">Dragging a Warp Point to the
-Right</figcaption>
-</figure>
+*Before Warping*
+
+
+![](images/18----05.png)
+
+*Dragging a Warp Point to the Left*
+
+
+![](images/18----06.png)
+
+*Dragging a Warp Point to the Right*
 
 To correct audio timing over a constrained area, you can think about a
 three point technique. You typically want to add Warp points just before
@@ -5508,21 +5190,19 @@ By default Warp Time uses Elastique Pro but you can switch it use any of
 the other modes as well. There is little benefit in selecting other
 modes, since Waveform does the actual stretching offline.
 
-<figure class="image" style="width: 180px">
-<img src="images/18----08.png" style="width: 100%"
-alt="Stretch Property Options" />
-<figcaption aria-hidden="true">Stretch Property Options</figcaption>
-</figure>
+
+![](images/18----08.png)
+
+*Stretch Property Options*
 
 Most of the time, Elastique Pro will give you the best results. If you
 have specialized needs, you can experiment with the other Elastique
 options under the spanner icon.
 
-<figure class="image" style="width: 280px">
-<img src="images/18----09.png" style="width: 100%"
-alt="Elastique Options" />
-<figcaption aria-hidden="true">Elastique Options</figcaption>
-</figure>
+
+![](images/18----09.png)
+
+*Elastique Options*
 
 **Note:** If the *Stretch* property is set to "Melodyne" or "No
 Time-Stretching," Waveform still uses the Elastique Pro algorithm for
@@ -5562,11 +5242,10 @@ between the In-marker and Out-marker. The transport will "loop" between
 the In-marker and Out-marker allowing you to automatically record take
 after take, until you hit *Stop*.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Turn on *Loop* for loop recording mode" />
-<figcaption>Turn on <em>Loop</em> for loop recording mode</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Turn on *Loop* for loop recording mode*
 
 ### Loop Recording Step-by-Step
 
@@ -5575,12 +5254,10 @@ alt="Turn on *Loop* for loop recording mode" />
     cursor and press I. To set the Out-marker, position the cursor at
     the end of the loop and press O.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Set the In-marker &amp; Out-marker" />
-<figcaption aria-hidden="true">Set the In-marker &amp;
-Out-marker</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Set the In-marker & Out-marker*
 
 **Note:** The *Click* count-in works for loop recording. If you want a
 running start for each take, set *Click Track \> Pre-record count-in
@@ -5589,12 +5266,10 @@ length* to one or two bars.
 1.  Configure the input and check your levels just like we did for
     standard recording.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Configure the Input for Recording" />
-<figcaption aria-hidden="true">Configure the Input for
-Recording</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Configure the Input for Recording*
 
 1.  Click *Record* (R) on the transport to start recording.
 
@@ -5612,11 +5287,10 @@ of the clip. You will see a list of all takes there. Pick the one you
 want to promote to the active take. You can audition all the takes and
 make your favorite one the active take.
 
-<figure class="image" style="width: 283px">
-<img src="images/19----04.png" style="width: 100%"
-alt="Choosing the Active Take" />
-<figcaption aria-hidden="true">Choosing the Active Take</figcaption>
-</figure>
+
+![](images/19----04.png)
+
+*Choosing the Active Take*
 
 **Tip:** With your takes recorded this way, it is perfectly set up for
 comping, which we will cover in the [next chapter].
@@ -5627,11 +5301,10 @@ If you want to work with your loop recorded takes as separate audio
 tracks, it is easy to unpack the takes to tracks. To do so, click the
 plus (+) sign and then select *Unpack to new tracks.*
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Unpack Takes to Tracks" />
-<figcaption aria-hidden="true">Unpack Takes to Tracks</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Unpack Takes to Tracks*
 
 That instantly coverts an Audio clip full of takes to a series of tracks
 containing separate Audio clips. Now you can use normal audio editing to
@@ -5697,34 +5370,29 @@ the process.
 
 1.  Select the Audio clip that contains the takes you want to comp.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Show the Takes Following Loop Recording" />
-<figcaption aria-hidden="true">Show the Takes Following Loop
-Recording</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Show the Takes Following Loop Recording*
 
 1.  Click on the plus (+) icon in the lower right corner of the clip and
     select *Show takes.* That expands the clip to show all of the
     individual takes. If you play back over this section of the Edit,
     you will hear the very last take you did during loop recording.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Takes in the Expanded View" />
-<figcaption aria-hidden="true">Takes in the Expanded View</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Takes in the Expanded View*
 
 1.  To build a composite take, click and drag a range over a phrase from
     any take. That phrase is instantly promoted to the active take. This
     drag-to-select action is called "swiping."
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Swipe a Phrase to Add it to the Active Take" />
-<figcaption aria-hidden="true">Swipe a Phrase to Add it to the Active
-Take</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Swipe a Phrase to Add it to the Active Take*
 
 **Tip:** While comping, sometimes it's helpful to have the cursor return
 where you started playback whenever you stop playback. Do so by enabling
@@ -5736,21 +5404,18 @@ reposition the cursor.
     want to switch a selected phrase to a different take, just click
     another take. The selection instantly moves to that take.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Building the Composite Take" />
-<figcaption aria-hidden="true">Building the Composite Take</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Building the Composite Take*
 
 1.  If the swipe selection doesn't fully enclose a phrase, adjust either
     edge of the selection by simply dragging the edge to trim it.
 
-<figure class="image" style="width: 202px">
-<img src="images/20----05.png" style="width: 100%"
-alt="Trim the Edges of a Selection" />
-<figcaption aria-hidden="true">Trim the Edges of a
-Selection</figcaption>
-</figure>
+
+![](images/20----05.png)
+
+*Trim the Edges of a Selection*
 
 **Note:** While comping sometimes you'll use a little bit from every
 take. Other times you'll predominantly use one take and just fix a
@@ -5759,10 +5424,8 @@ couple of bad phrases.
 Once you have finished, click the plus (+) icon and select *Hide takes*.
 At that point, you're finished comping!
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%" alt="Hide Takes" />
-<figcaption aria-hidden="true">Hide Takes</figcaption>
-</figure>
+
+![](images/missing.png) *Hide Takes*
 
 **Tip:** After comping, it is a great time to create another copy of the
 Edit and add a note that this was saved after comping. This gives you
@@ -5775,11 +5438,10 @@ click the plus (+) icon on the clip and select *Flatten current comp*.
 This gives you the option to delete the source files. Keep in mind that
 this operation is permanent.
 
-<figure class="image" style="width: 238px">
-<img src="images/20----07.png" style="width: 100%"
-alt="Flatten Current Comp" />
-<figcaption aria-hidden="true">Flatten Current Comp</figcaption>
-</figure>
+
+![](images/20----07.png)
+
+*Flatten Current Comp*
 
 **Tip:** Don't flatten the comp without first saving a copy of the Edit.
 Also, we do not recommend selecting the option to delete the source
@@ -5797,11 +5459,10 @@ Select Tracks to Comp
     typically recorded as various takes of a lead vocal or solo
     instrument. However you can use any collection of tracks you want.
 
-<figure class="image" style="width: 468px">
-<img src="images/20----08.png" style="width: 100%"
-alt="Select the Tracks to Comp" />
-<figcaption aria-hidden="true">Select the Tracks to Comp</figcaption>
-</figure>
+
+![](images/20----08.png)
+
+*Select the Tracks to Comp*
 
 Create a Comp Group
 :   In Properties, open the *Comp Group* menu and select *Add group.*
@@ -5809,11 +5470,10 @@ Create a Comp Group
     to *Comp Group 1* which is fine. You can change it to something more
     descriptive if you want. Click *OK*.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Creating a Comp Group" />
-<figcaption aria-hidden="true">Creating a Comp Group</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Creating a Comp Group*
 
 Add a Track to a Comp Group
 :   Any tracks pre-selected at the time you created *Comp Group 1* are
@@ -5821,11 +5481,10 @@ Add a Track to a Comp Group
     track to *Comp Group 1*, select the track, open the *Comp Group*
     menu and select *Comp Group 1*.
 
-<figure class="image" style="width: 226px">
-<img src="images/20----10.png" style="width: 100%"
-alt="Adding Another Track to *Comp Group 1*" />
-<figcaption>Adding Another Track to <em>Comp Group 1</em></figcaption>
-</figure>
+
+![](images/20----10.png)
+
+*Adding Another Track to *Comp Group 1**
 
 Removing a Track from a Comp Group
 :   To take a track out of a comp group, first, select the track. In the
@@ -5838,21 +5497,18 @@ With some tracks added to a Comp Group, it is easy to start comping.
 1.  Select one of the tracks then in the *Comp Group* menu select *Show
     Editor \> Edit track comps*. This puts the tracks in to comp mode.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Enable Comp Mode" />
-<figcaption aria-hidden="true">Enable Comp Mode</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Enable Comp Mode*
 
 1.  Now you can start swiping to select phrases from any of the tracks.
     On playback only the selected phrases are played back.
 
-<figure class="image" style="width: 442px">
-<img src="images/20----12.png" style="width: 100%"
-alt="Swiping Phrases to Create a Composite" />
-<figcaption aria-hidden="true">Swiping Phrases to Create a
-Composite</figcaption>
-</figure>
+
+![](images/20----12.png)
+
+*Swiping Phrases to Create a Composite*
 
 1.  You can adjust the window of your selection by dragging either edge
     of range. This works very similarly to comping takes which we
@@ -5874,11 +5530,10 @@ Show Track Comps
     comp selections but leave *Edit comp groups* turned off so you don't
     accidentally change them.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Show Track Comps" />
-<figcaption aria-hidden="true">Show Track Comps</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Show Track Comps*
 
 Render Comp
 :   When you have the composite complete, you can render the result to
@@ -5888,23 +5543,19 @@ Render Comp
     leaves the existing tracks in place and adds a new track with the
     composite.
 
-<figure class="image" style="width: 468px">
-<img src="images/20----14.png" style="width: 100%"
-alt="Rendering a Comp to a New Track" />
-<figcaption aria-hidden="true">Rendering a Comp to a New
-Track</figcaption>
-</figure>
+
+![](images/20----14.png)
+
+*Rendering a Comp to a New Track*
 
 Add, Rename, Remove
 :   These options on the *Comp Group* menu give you all the features
     need to manage your comp groups.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Comp Group Management Features" />
-<figcaption aria-hidden="true">Comp Group Management
-Features</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Comp Group Management Features*
 
 One interesting thing about comp groups is that you can have as many of
 them active in the Edit as you want. There are many uses beside typical
@@ -5932,12 +5583,10 @@ these, there is a great sounding free amp sim plugin from Voxengo called
 Boogex, used as an example for this chapter. You can download it from
 [Voxengo.com](http://www.voxengo.com/product/boogex/).
 
-<figure class="image" style="width: 305px">
-<img src="images/21----01.png" style="width: 100%"
-alt="Free Boogex Amp Simulator from Voxengo" />
-<figcaption aria-hidden="true">Free Boogex Amp Simulator from
-Voxengo</figcaption>
-</figure>
+
+![](images/21----01.png)
+
+*Free Boogex Amp Simulator from Voxengo*
 
 ### Setting Up the Track
 
@@ -5947,51 +5596,43 @@ Here is the setup:
     interface as described in [Chapter 16]. If your interface
     doesn't have a guitar input then use a suitable preamp.
 
-<figure class="image" style="width: 216px">
-<img src="images/21----02.jpg" style="width: 100%"
-alt="Connect Your Guitar to your Interface" />
-<figcaption aria-hidden="true">Connect Your Guitar to your
-Interface</figcaption>
-</figure>
+
+![](images/21----02.jpg)
+
+*Connect Your Guitar to your Interface*
 
 1.  Create a new track, select the input, and arm it for recording.
 
-<figure class="image" style="width: 165px">
-<img src="images/21----03.png" style="width: 100%"
-alt="Select the Input and Arm It" />
-<figcaption aria-hidden="true">Select the Input and Arm It</figcaption>
-</figure>
+
+![](images/21----03.png)
+
+*Select the Input and Arm It*
 
 1.  Make sure that direct monitoring of your signal though the audio
     interface is turned all the way down or disabled. To make this work
     you need to monitor 100% of your guitar signal through Waveform.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Turn off Any Input Monitoring on Your Interface" />
-<figcaption aria-hidden="true">Turn off Any Input Monitoring on Your
-Interface</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Turn off Any Input Monitoring on Your Interface*
 
 1.  Select the input and turn on *Live Input Monitoring*. At this point
     you should be able to hear your dry unprocessed guitar signal.
 
-<figure class="image" style="width: 250px">
-<img src="images/21----05.png" style="width: 100%"
-alt="Enable *Live Input Monitoring*" />
-<figcaption>Enable <em>Live Input Monitoring</em></figcaption>
-</figure>
+
+![](images/21----05.png)
+
+*Enable *Live Input Monitoring**
 
 1.  Open the Browser and go to the Search tab, and type in a few
     characters of the name of your amp simulator plugin. Drag the plugin
     to the mixer section.
 
-<figure class="image" style="width: 467px">
-<img src="images/21----06.png" style="width: 100%"
-alt="Drag the Amp Sim Plugin to the Mixer" />
-<figcaption aria-hidden="true">Drag the Amp Sim Plugin to the
-Mixer</figcaption>
-</figure>
+
+![](images/21----06.png)
+
+*Drag the Amp Sim Plugin to the Mixer*
 
 1.  If the UI window for the plugin didn't open, double click it. If you
     have *Live Input Monitoring* enabled you should hear sound through
@@ -6004,12 +5645,10 @@ press F. You can also enable or disable it using the *Enabled* control
 in Properties. The shortcut F will enable or disable any selected
 plugins.
 
-<figure class="image" style="width: 168px">
-<img src="images/21----07.png" style="width: 100%"
-alt="Amp Sim Plugin Shown Disabled" />
-<figcaption aria-hidden="true">Amp Sim Plugin Shown
-Disabled</figcaption>
-</figure>
+
+![](images/21----07.png)
+
+*Amp Sim Plugin Shown Disabled*
 
 ### Recording with the Amp Sim
 
@@ -6022,11 +5661,10 @@ At this point, recording works the same as before.
 3.  Once you have actually recorded the part, you can still tweak the
     sound.
 
-<figure class="image" style="width: 468px">
-<img src="images/21----09.png" style="width: 100%"
-alt="Recording with the Amp Sim" />
-<figcaption aria-hidden="true">Recording with the Amp Sim</figcaption>
-</figure>
+
+![](images/21----09.png)
+
+*Recording with the Amp Sim*
 
 A big advantage of recording this way is the ability to tweak the sound
 after the fact. You can also record using an endless variety of guitar
@@ -6131,12 +5769,10 @@ and easy way to tune up.
 part the the MFreeEffectsBundle from [Melda
 Production](http://www.meldaproduction.com/plugins/product.php?id=MFreeEffectsBundle).
 
-<figure class="image" style="width: 369px">
-<img src="images/21----08.png" style="width: 100%"
-alt="Tuning with the MTuner Plugin" />
-<figcaption aria-hidden="true">Tuning with the MTuner
-Plugin</figcaption>
-</figure>
+
+![](images/21----08.png)
+
+*Tuning with the MTuner Plugin*
 
 Assuming you have a tuner plugin available, here is how to get it going:
 
@@ -6200,12 +5836,10 @@ available MIDI inputs and outputs that are connected to your system. In
 this example I have four of them. To enable the MIDI inputs and outputs,
 click to toggle between *Enabled* and *Disabled* next to each entry.
 
-<figure class="image" style="width: 336px">
-<img src="images/22----01.png" style="width: 100%"
-alt="Click to Enable/Disable MIDI Inputs and Outputs" />
-<figcaption aria-hidden="true">Click to Enable/Disable MIDI Inputs and
-Outputs</figcaption>
-</figure>
+
+![](images/22----01.png)
+
+*Click to Enable/Disable MIDI Inputs and Outputs*
 
 **Tip:** If you don't see your devices listed, make sure the controller
 is connected and has power. If that checks out, then make sure the
@@ -6233,11 +5867,10 @@ support USB. If you don't plan to use the hardware MIDI in and out
 connections, you can leave them disabled. In this example we have
 disabled.
 
-<figure class="image" style="width: 397px">
-<img src="images/22----02.png" style="width: 100%"
-alt="Disable Unused MIDI I/O" />
-<figcaption aria-hidden="true">Disable Unused MIDI I/O</figcaption>
-</figure>
+
+![](images/22----02.png)
+
+*Disable Unused MIDI I/O*
 
 This hides those from the selection list when setting up a track.
 
@@ -6248,29 +5881,26 @@ Back in your Edit, choose a blank track or create a new one.
 1.  Click on an input and select the MIDI input that matches the
     controller you just configured.
 
-<figure class="image" style="width: 82px">
-<img src="images/22----03.png" style="width: 100%"
-alt="Select the MIDI Input Device" />
-<figcaption aria-hidden="true">Select the MIDI Input Device</figcaption>
-</figure>
+
+![](images/22----03.png)
+
+*Select the MIDI Input Device*
 
 1.  Play some notes on your keyboard. You will see the meter registering
     the MIDI activity on that track.
 
-<figure class="image" style="width: 107px">
-<img src="images/22----04.png" style="width: 100%"
-alt="Input Meter Activity" />
-<figcaption aria-hidden="true">Input Meter Activity</figcaption>
-</figure>
+
+![](images/22----04.png)
+
+*Input Meter Activity*
 
 1.  With the input selected look in Properties. Turn on *Enable Input
     Monitoring* if it isn't already on.
 
-<figure class="image" style="width: 400px">
-<img src="images/22----05.png" style="width: 100%"
-alt="Enable MIDI Input Monitoring" />
-<figcaption aria-hidden="true">Enable MIDI Input Monitoring</figcaption>
-</figure>
+
+![](images/22----05.png)
+
+*Enable MIDI Input Monitoring*
 
 With this done, MIDI events come into the track from your keyboard and
 the pass through to the virtual instrument that we're going to setup
@@ -6282,21 +5912,19 @@ To hear what you play, you will need to insert a virtual instrument. Use
 the *Browser Search* tab to locate a synth plugin. In this example we
 are using the Waveform FM Synth.
 
-<figure class="image" style="width: 154px">
-<img src="images/22----06.png" style="width: 100%"
-alt="Search for a Synth Plugin" />
-<figcaption aria-hidden="true">Search for a Synth Plugin</figcaption>
-</figure>
+
+![](images/22----06.png)
+
+*Search for a Synth Plugin*
 
 1.  Insert your synth plugin ahead of the *Volume & Pan* plugin. By
     ahead, we mean ahead in the signal path. So in this example, we have
     dropped *FM Synth* to the left of *Volume & Pan*.
 
-<figure class="image" style="width: 181px">
-<img src="images/22----07.png" style="width: 100%"
-alt="*FM Synth* Installed in the Mixer" />
-<figcaption><em>FM Synth</em> Installed in the Mixer</figcaption>
-</figure>
+
+![](images/22----07.png)
+
+**FM Synth* Installed in the Mixer*
 
 1.  Play some notes on your keyboard and at this point you should hear
     synth notes.
@@ -6315,31 +5943,26 @@ qwerty keyboard to play notes. Here is how to set it up:
 1.  Go to the Settings tab, MIDI Devices page
 2.  Click *Create New Virtual MIDI Input*
 
-<figure class="image" style="width: 327px">
-<img src="images/22----08.png" style="width: 100%"
-alt="Create New Virtual MIDI Input" />
-<figcaption aria-hidden="true">Create New Virtual MIDI
-Input</figcaption>
-</figure>
+
+![](images/22----08.png)
+
+*Create New Virtual MIDI Input*
 
 1.  Enter a name such as 'Qwerty Piano' into the *Virtual MIDI device*
     dialog box
 
-<figure class="image" style="width: 233px">
-<img src="images/22----09.png" style="width: 100%"
-alt="Name the Virtual MIDI Device" />
-<figcaption aria-hidden="true">Name the Virtual MIDI Device</figcaption>
-</figure>
+
+![](images/22----09.png)
+
+*Name the Virtual MIDI Device*
 
 1.  Back in your Edit create a track
 2.  Choose *Qwerty Piano* as the input
 
-<figure class="image" style="width: 307px">
-<img src="images/22----10.png" style="width: 100%"
-alt="Select the Virtual Device as the Input" />
-<figcaption aria-hidden="true">Select the Virtual Device as the
-Input</figcaption>
-</figure>
+
+![](images/22----10.png)
+
+*Select the Virtual Device as the Input*
 
 1.  Notice the piano keyboard along the bottom of the screen. To play
     the keyboard first click on any key with the mouse then use keys
@@ -6353,12 +5976,10 @@ when attempting to record, it helps to start recording using a keyboard
 shortcut. If you click record, the qwerty piano loses focus until you
 click a key on the virtual keyboard.
 
-<figure class="image" style="width: 199px">
-<img src="images/22----11.png" style="width: 100%"
-alt="Lock the Input Properties While Playing the Virtual" />
-<figcaption aria-hidden="true">Lock the Input Properties While Playing
-the Virtual</figcaption>
-</figure>
+
+![](images/22----11.png)
+
+*Lock the Input Properties While Playing the Virtual*
 
 **Note:** When you are finished using the virtual keyboard, unlock
 Properties by clicking on the lock icon again. It will stay stuck on the
@@ -6394,12 +6015,10 @@ track or create a new track. On the track, set up the input by selecting
 your MIDI controller. Play a few notes on your MIDI controller to see if
 you have MIDI activity.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="A Track Set Up for MIDI Recording" />
-<figcaption aria-hidden="true">A Track Set Up for MIDI
-Recording</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*A Track Set Up for MIDI Recording*
 
 To hear any sound, you'll need to insert a virtual instrument. Do so by
 dragging the plugin object to the mixer section, or search for the synth
@@ -6420,28 +6039,25 @@ Recording MIDI is very much like recording audio:
 1.  Enable the track for recording by clicking the red R on the track
     input
 
-<figure class="image" style="width: 46px">
-<img src="images/23----02.png" style="width: 100%"
-alt="Enable Recording" />
-<figcaption aria-hidden="true">Enable Recording</figcaption>
-</figure>
+
+![](images/23----02.png)
+
+*Enable Recording*
 
 1.  In the Transport, click the red *Record* button to start recording.
     You can also do this using the keyboard shortcut R.
 
-<figure class="image" style="width: 291px">
-<img src="images/23----03.png" style="width: 100%"
-alt="Start Recording" />
-<figcaption aria-hidden="true">Start Recording</figcaption>
-</figure>
+
+![](images/23----03.png)
+
+*Start Recording*
 
 1.  Record your MIDI performance
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="MIDI Recording in Process" />
-<figcaption aria-hidden="true">MIDI Recording in Process</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*MIDI Recording in Process*
 
 1.  To stop, either press R again or just hit the space bar.
 
@@ -6457,12 +6073,10 @@ the MIDI clip will, at one point, flip to the MIDI editor mode. In this
 mode, you can edit MIDI notes, which we cover in [Chapter 25 - MIDI
 Editing].
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="MIDI Clip Following Recording" />
-<figcaption aria-hidden="true">MIDI Clip Following
-Recording</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*MIDI Clip Following Recording*
 
 Position the cursor before the newly recorded MIDI clip, the press the
 spacebar again to playback. You should be able to hear the exact
@@ -6479,12 +6093,10 @@ Waveform MIDI editor is what is commonly called a piano roll view (PRV).
 In this view, you can clearly see the notes along with a vertical piano
 graphic located along the left.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Track Expanded to the MIDI Editor" />
-<figcaption aria-hidden="true">Track Expanded to the MIDI
-Editor</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Track Expanded to the MIDI Editor*
 
 **Note:** The PRV in Waveform allows you to see the timing of notes as
 they relate to the timeline, and the pitch of notes as they relate to a
@@ -6501,11 +6113,10 @@ details later when we go deeper into [MIDI editing].
 Select a MIDI input and look in Properties at the item labeled *Action*.
 The drop down menu for *Action* gives you a variety of record modes.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="MIDI Record Modes" />
-<figcaption aria-hidden="true">MIDI Record Modes</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*MIDI Record Modes*
 
 #### Merge Mode
 
@@ -6558,11 +6169,10 @@ eighth note, you don't select *1/8 beat* from this list, you select *1/2
 beat*, because an eighth note is half of a quarter note (when working in
 4/4 time).
 
-<figure class="image" style="width: 163px">
-<img src="images/23----08.png" style="width: 100%"
-alt="Input Quantize Options" />
-<figcaption aria-hidden="true">Input Quantize Options</figcaption>
-</figure>
+
+![](images/23----08.png)
+
+*Input Quantize Options*
 
 As you record, you're going to hear the notes however you play them, but
 on playback all of your notes will be snapped to the value you set in
@@ -6611,40 +6221,35 @@ steps again:
     then in Properties set *Action* to *Merge newly recorded MIDI into
     any existing clip*.
 
-<figure class="image" style="width: 291px">
-<img src="images/24----01.png" style="width: 100%"
-alt="MIDI Merge Mode" />
-<figcaption aria-hidden="true">MIDI Merge Mode</figcaption>
-</figure>
+
+![](images/24----01.png)
+
+*MIDI Merge Mode*
 
 1.  To prepare for loop recording, set the In-marker and the Out-marker
     over the area you want to loop.
 
-<figure class="image" style="width: 257px">
-<img src="images/24----02.png" style="width: 100%"
-alt="Set the In-marker &amp; Out-marker" />
-<figcaption aria-hidden="true">Set the In-marker &amp;
-Out-marker</figcaption>
-</figure>
+
+![](images/24----02.png)
+
+*Set the In-marker & Out-marker*
 
 1.  Toggle the *Loop* button to until it's enabled.
 
-<figure class="image" style="width: 109px">
-<img src="images/24----03.png" style="width: 100%"
-alt="Enable *Loop*" />
-<figcaption>Enable <em>Loop</em></figcaption>
-</figure>
+
+![](images/24----03.png)
+
+*Enable *Loop**
 
 1.  As Waveform cycles through the loop, you'll immediately hear the
     results of what you played in previous passes. Keep adding passes
     until you're happy with the part.
 2.  To stop recording, either click *Record* again or hit Spacebar.
 
-<figure class="image" style="width: 225px">
-<img src="images/24----04.png" style="width: 100%"
-alt="MIDI Clip After Recording" />
-<figcaption aria-hidden="true">MIDI Clip After Recording</figcaption>
-</figure>
+
+![](images/24----04.png)
+
+*MIDI Clip After Recording*
 
 Following loop recording, you'll have a single MIDI clip containing the
 part you built up over successive recording passes.
@@ -6664,11 +6269,10 @@ To prepare to comp with a MIDI recording, leave everything set up the
 same way as for merge mode, but change the *Action* parameter to
 *Overlay new clips containing newly recorded MIDI*.
 
-<figure class="image" style="width: 296px">
-<img src="images/24----05.png" style="width: 100%"
-alt="Enable Overlay Mode" />
-<figcaption aria-hidden="true">Enable Overlay Mode</figcaption>
-</figure>
+
+![](images/24----05.png)
+
+*Enable Overlay Mode*
 
 Set the In-marker and Out-marker and turn *Loop* on. Hit *Record* and
 record a performance during each cycle through the loop.
@@ -6682,31 +6286,27 @@ To see the takes, click the plus icon in the lower right corner of the
 MIDI clip; You'll see a list of all your takes. From here, you can
 choose the best take from the list and that will make it active.
 
-<figure class="image" style="width: 257px">
-<img src="images/24----06.png" style="width: 100%"
-alt="Takes Following Loop Recording" />
-<figcaption aria-hidden="true">Takes Following Loop
-Recording</figcaption>
-</figure>
+
+![](images/24----06.png)
+
+*Takes Following Loop Recording*
 
 You can also expand the view to show all the takes below the track.
 Click the plus icon and select, *Show takes*.
 
-<figure class="image" style="width: 232px">
-<img src="images/24----07.png" style="width: 100%"
-alt="View following *Show takes*" />
-<figcaption>View following <em>Show takes</em></figcaption>
-</figure>
+
+![](images/24----07.png)
+
+*View following *Show takes**
 
 Not only does this show the takes, but it puts you in comping mode.
 Swipe over the phrases you want to keep and build a composite from the
 best parts of each take.
 
-<figure class="image" style="width: 148px">
-<img src="images/24----08.png" style="width: 100%"
-alt="Comping the Takes" />
-<figcaption aria-hidden="true">Comping the Takes</figcaption>
-</figure>
+
+![](images/24----08.png)
+
+*Comping the Takes*
 
 ### Flattening the Composite to a Single Clip
 
@@ -6715,23 +6315,20 @@ MIDI clip. Click the plus icon and select *Flatten current comp*. You
 will need to press *Delete* on the *Delete Unused Takes* dialog box to
 proceed.
 
-<figure class="image" style="width: 141px">
-<img src="images/24----09.png" style="width: 100%"
-alt="Flattening the MIDI Composite" />
-<figcaption aria-hidden="true">Flattening the MIDI
-Composite</figcaption>
-</figure>
+
+![](images/24----09.png)
+
+*Flattening the MIDI Composite*
 
 **Note:** When you select *Flatten current comp* Waveform asks if you
 want to delete the unused takes. If you want to flatten the takes to a
 single MIDI clip, you need to accept this. Note that you can use *Undo*
 following this action.
 
-<figure class="image" style="width: 323px">
-<img src="images/24----10.png" style="width: 100%"
-alt="Delete Clips Warning Message" />
-<figcaption aria-hidden="true">Delete Clips Warning Message</figcaption>
-</figure>
+
+![](images/24----10.png)
+
+*Delete Clips Warning Message*
 
 ### Moving On
 
@@ -6762,12 +6359,10 @@ To trim a MIDI clip, drag one of the trim handles left or right. The
 trim handles are the hollow arrows at the left and right of the MIDI
 clip header.
 
-<figure class="image" style="width: 318px">
-<img src="images/25----01.png" style="width: 100%"
-alt="Trim MIDI Clips by Dragging a Trim Handle" />
-<figcaption aria-hidden="true">Trim MIDI Clips by Dragging a Trim
-Handle</figcaption>
-</figure>
+
+![](images/25----01.png)
+
+*Trim MIDI Clips by Dragging a Trim Handle*
 
 **Note:** One difference between Audio clips and MIDI clips is that the
 MIDI clips don't have fade handles.
@@ -6778,11 +6373,10 @@ To move a MIDI clip forward or backward in time, drag from the header
 area. Don't drag starting from any of the icons, but instead drag from
 the blank space in the header area.
 
-<figure class="image" style="width: 354px">
-<img src="images/25----02.png" style="width: 100%"
-alt="Moving a MIDI Clip" />
-<figcaption aria-hidden="true">Moving a MIDI Clip</figcaption>
-</figure>
+
+![](images/25----02.png)
+
+*Moving a MIDI Clip*
 
 ### Moving a MIDI Clip Track-to-Track
 
@@ -6797,11 +6391,10 @@ right arrow, and the box. The essential tool for slip editing is the
 solid box in the center of the header. Grab the solid box and drag, in
 order to slip edit the notes within the frame of the window.
 
-<figure class="image" style="width: 168px">
-<img src="images/25----03.png" style="width: 100%"
-alt="MIDI Clip Slip Handles" />
-<figcaption aria-hidden="true">MIDI Clip Slip Handles</figcaption>
-</figure>
+
+![](images/25----03.png)
+
+*MIDI Clip Slip Handles*
 
 Use the left solid arrow to slip the notes later in time, while leaving
 the ending of the clip anchored. The right solid arrow works the
@@ -6820,22 +6413,18 @@ To split a MIDI clip, select it then position the cursor at the time you
 want to make the split. Press the slash key (/). This is the exact same
 workflow you use for splitting Audio clips.
 
-<figure class="image" style="width: 133px">
-<img src="images/25----04.png" style="width: 100%"
-alt="Split MIDI Clips Using the Slash Key" />
-<figcaption aria-hidden="true">Split MIDI Clips Using the Slash
-Key</figcaption>
-</figure>
+
+![](images/25----04.png)
+
+*Split MIDI Clips Using the Slash Key*
 
 You can also split using the *Split Clips* actions at the right side of
 Properties. The various actions give you more control over splitting.
 
-<figure class="image" style="width: 247px">
-<img src="images/25----05.png" style="width: 100%"
-alt="Split Actions Button in Properties" />
-<figcaption aria-hidden="true">Split Actions Button in
-Properties</figcaption>
-</figure>
+
+![](images/25----05.png)
+
+*Split Actions Button in Properties*
 
 **Note:** As you split MIDI clips, any notes that are sustained across
 the split area are separated into two notes.
@@ -6851,11 +6440,10 @@ editor. This gives you a comprehensive view of the notes contained
 within the MIDI clip. This type of view is commonly called a piano roll
 view (PRV).
 
-<figure class="image" style="width: 463px">
-<img src="images/25----06.png" style="width: 100%"
-alt="The MIDI Note Editor" />
-<figcaption aria-hidden="true">The MIDI Note Editor</figcaption>
-</figure>
+
+![](images/25----06.png)
+
+*The MIDI Note Editor*
 
 Another way to see the MIDI note editor is to double-click on the MIDI
 clip header to toggle track height.
@@ -6873,22 +6461,18 @@ You can adjust how many octaves you see on the MIDI editor in the
 scale* is set to *2 octaves*, a reasonable starting point. If you want
 you can set this to show more or fewer octaves.
 
-<figure class="image" style="width: 385px">
-<img src="images/25----07.png" style="width: 100%"
-alt="Default MIDI Editor Vertical Scale Setting" />
-<figcaption aria-hidden="true">Default MIDI Editor Vertical Scale
-Setting</figcaption>
-</figure>
+
+![](images/25----07.png)
+
+*Default MIDI Editor Vertical Scale Setting*
 
 To fine tune the vertical size of MIDI notes, drag the arrows above and
 below the piano graphic.
 
-<figure class="image" style="width: 372px">
-<img src="images/25----08.png" style="width: 100%"
-alt="Use Arrows to Adjust Vertical Size" />
-<figcaption aria-hidden="true">Use Arrows to Adjust Vertical
-Size</figcaption>
-</figure>
+
+![](images/25----08.png)
+
+*Use Arrows to Adjust Vertical Size*
 
 ### Mouse Wheel Options for MIDI Editing
 
@@ -6896,12 +6480,10 @@ You can use your mouse wheel to scroll vertically within the MIDI
 editor. During mixing you may prefer to disable this function, in order
 to prevent scrolling within the MIDI clips unintentionally.
 
-<figure class="image" style="width: 468px">
-<img src="images/25----09.png" style="width: 100%"
-alt="Mouse Wheel MIDI Scrolling Setting" />
-<figcaption aria-hidden="true">Mouse Wheel MIDI Scrolling
-Setting</figcaption>
-</figure>
+
+![](images/25----09.png)
+
+*Mouse Wheel MIDI Scrolling Setting*
 
 You may find it's generally helpful to have MIDI scrolling on during
 MIDI editing. You'll find this setting in the menu under *Options \>
@@ -6912,12 +6494,10 @@ Mouse wheel action \> Mouse wheel scrolls MIDI grid.*
 Next, let's look at the tools for editing the actual MIDI notes. In
 general, editing works by selecting notes and then doing an action.
 
-<figure class="image" style="width: 228px">
-<img src="images/25----10.png" style="width: 100%"
-alt="Select a Note and Drag Up or Down to Change Pitch" />
-<figcaption aria-hidden="true">Select a Note and Drag Up or Down to
-Change Pitch</figcaption>
-</figure>
+
+![](images/25----10.png)
+
+*Select a Note and Drag Up or Down to Change Pitch*
 
 The most basic edit? Click a note to select it. Drag it up or down to
 change the pitch.
@@ -6927,21 +6507,18 @@ change the pitch.
 As you start to drag MIDI notes around, you will immediately see the
 per-note controller editing area appear above or below selected notes.
 
-<figure class="image" style="width: 228px">
-<img src="images/25----11.png" style="width: 100%"
-alt="Drawing Per Note Automation" />
-<figcaption aria-hidden="true">Drawing Per Note Automation</figcaption>
-</figure>
+
+![](images/25----11.png)
+
+*Drawing Per Note Automation*
 
 If you don't see the per-note automation editing area, you can turn it
 on and off in Properties.
 
-<figure class="image" style="width: 197px">
-<img src="images/25----17.png" style="width: 100%"
-alt="Turn Per Note Automation Editing On or Off" />
-<figcaption aria-hidden="true">Turn Per Note Automation Editing On or
-Off</figcaption>
-</figure>
+
+![](images/25----17.png)
+
+*Turn Per Note Automation Editing On or Off*
 
 To begin, select any single note. The automation editing area will
 appear for the full length of the note. By default you will be editing
@@ -6955,12 +6532,10 @@ The curve will appear as steps based on the current snap resolution. The
 snap resolution is set by the zoom level; To draw in a more detailed
 curve, zoom in more.
 
-<figure class="image" style="width: 332px">
-<img src="images/25----12.png" style="width: 100%"
-alt="Selecting the Controller Type for Per Note Automation" />
-<figcaption aria-hidden="true">Selecting the Controller Type for Per
-Note Automation</figcaption>
-</figure>
+
+![](images/25----12.png)
+
+*Selecting the Controller Type for Per Note Automation*
 
 You can select any other control by clicking the *Type* button on the
 MIDI editor toolbar. This type of editing gives you detailed control
@@ -6984,11 +6559,10 @@ there's no chance of altering the timing of the note.
 You can trim the length of a note by grabbing the right edge and
 dragging it left or right.
 
-<figure class="image" style="width: 169px">
-<img src="images/25----13.png" style="width: 100%"
-alt="Trimming a MIDI Note" />
-<figcaption aria-hidden="true">Trimming a MIDI Note</figcaption>
-</figure>
+
+![](images/25----13.png)
+
+*Trimming a MIDI Note*
 
 ### Snapping During Note Editing
 
@@ -6996,11 +6570,10 @@ Many of these editing operations will snap to the grid as long as you
 have *Snap* enabled. To edit freely, disable *Snap*. The keyboard
 shortcut Q enables or disables snapping.
 
-<figure class="image" style="width: 126px">
-<img src="images/25----14.png" style="width: 100%"
-alt="Note Editing Will Snap if *Snap* is On" />
-<figcaption>Note Editing Will Snap if <em>Snap</em> is On</figcaption>
-</figure>
+
+![](images/25----14.png)
+
+*Note Editing Will Snap if *Snap* is On*
 
 ### Copying and Duplicating Notes
 
@@ -7009,11 +6582,10 @@ Another way to do this is with the *Duplicate* keyboard shortcut. First
 select the note that you would like to copy, make sure the cursor is
 where you'd like the copy placed and then hit the keyboard shortcut D.
 
-<figure class="image" style="width: 235px">
-<img src="images/25----15.png" style="width: 100%"
-alt="Copying a Note" />
-<figcaption aria-hidden="true">Copying a Note</figcaption>
-</figure>
+
+![](images/25----15.png)
+
+*Copying a Note*
 
 ### Adjusting Pitch and Velocity in Properties
 
@@ -7021,12 +6593,10 @@ Another way to adjust pitch and velocity is to select the note and then
 edit the values directly in Properties. Both *Pitch* and *Velocity* can
 easily be edited this way.
 
-<figure class="image" style="width: 285px">
-<img src="images/25----16.png" style="width: 100%"
-alt="Adjust Pitch and Velocity in Properties" />
-<figcaption aria-hidden="true">Adjust Pitch and Velocity in
-Properties</figcaption>
-</figure>
+
+![](images/25----16.png)
+
+*Adjust Pitch and Velocity in Properties*
 
 ### Note Start, Length, & End
 
@@ -7034,12 +6604,10 @@ You can also make very precise adjustments to the *Length*, *Start
 Time*, and *End Time* by editing the values directly in Properties for
 the selected note.
 
-<figure class="image" style="width: 177px">
-<img src="images/25----18.png" style="width: 100%"
-alt="Start, Length, &amp; End Settings in Properties" />
-<figcaption aria-hidden="true">Start, Length, &amp; End Settings in
-Properties</figcaption>
-</figure>
+
+![](images/25----18.png)
+
+*Start, Length, & End Settings in Properties*
 
 ### The Pencil Tool
 
@@ -7047,23 +6615,20 @@ The pencil tool is used to draw in notes. Simply select the pencil tool
 and then start painting in notes where you'd like them to appear on the
 piano roll.
 
-<figure class="image" style="width: 243px">
-<img src="images/25----19.png" style="width: 100%"
-alt="Draw in New Notes with the Pencil Tool" />
-<figcaption aria-hidden="true">Draw in New Notes with the Pencil
-Tool</figcaption>
-</figure>
+
+![](images/25----19.png)
+
+*Draw in New Notes with the Pencil Tool*
 
 ### The Eraser Tool
 
 Use the eraser tool to swipe over any series of notes that you would
 like to erase.
 
-<figure class="image" style="width: 357px">
-<img src="images/25----20.png" style="width: 100%"
-alt="The Eraser Tool" />
-<figcaption aria-hidden="true">The Eraser Tool</figcaption>
-</figure>
+
+![](images/25----20.png)
+
+*The Eraser Tool*
 
 ### The Line Tool
 
@@ -7071,12 +6636,10 @@ There's also a line tool. We usually recommend using this for drawing in
 controllers, but it is also possible to use it for notes as well. Draw a
 line to create a stepped series of notes.
 
-<figure class="image" style="width: 343px">
-<img src="images/25----21.png" style="width: 100%"
-alt="Draw a Series of Notes with the Line Tool" />
-<figcaption aria-hidden="true">Draw a Series of Notes with the Line
-Tool</figcaption>
-</figure>
+
+![](images/25----21.png)
+
+*Draw a Series of Notes with the Line Tool*
 
 ### Note Colors
 
@@ -7087,21 +6650,18 @@ playback, but it gives you a way to visually organize a sequence. For
 example, when programming drums you could make snares, hi-hats, and kick
 drum all different colors.
 
-<figure class="image" style="width: 253px">
-<img src="images/25----22.png" style="width: 100%" alt="Note Colors" />
-<figcaption aria-hidden="true">Note Colors</figcaption>
-</figure>
+
+![](images/25----22.png) *Note Colors*
 
 ### Selecting Multiple Notes
 
 Selecting multiple notes is easy. Use the arrow tool and drag a
 selection around any group of notes that you'd like to select together.
 
-<figure class="image" style="width: 191px">
-<img src="images/25----23.png" style="width: 100%"
-alt="Note Multiple Selection" />
-<figcaption aria-hidden="true">Note Multiple Selection</figcaption>
-</figure>
+
+![](images/25----23.png)
+
+*Note Multiple Selection*
 
 You can also add or remove notes from a multiple selection by holding
 down Shift (or Cmd / Ctrl) then clicking additional notes you'd like to
@@ -7111,12 +6671,10 @@ To select an entire row of notes that are the same pitch, hold down Cmd
 / Ctrl and click on the PRV keyboard key corresponding to that row of
 notes; doing so selects the full row of notes.
 
-<figure class="image" style="width: 285px">
-<img src="images/25----24.png" style="width: 100%"
-alt="Selecting a Row of Notes with Cmd / Ctrl" />
-<figcaption aria-hidden="true">Selecting a Row of Notes with Cmd /
-Ctrl</figcaption>
-</figure>
+
+![](images/25----24.png)
+
+*Selecting a Row of Notes with Cmd / Ctrl*
 
 Once you have a multiple selection, move all the notes in time or by
 pitch by dragging with the arrow tool. Alternatively, you can change
@@ -7130,20 +6688,18 @@ To quickly change the velocity of a note, select the note and then
 select a value from the *Velocity* drop down menu. This gives you a
 variety of preset values at popular levels.
 
-<figure class="image" style="width: 118px">
-<img src="images/25----30.png" style="width: 100%"
-alt="Quickly Set Note Velocity" />
-<figcaption aria-hidden="true">Quickly Set Note Velocity</figcaption>
-</figure>
+
+![](images/25----30.png)
+
+*Quickly Set Note Velocity*
 
 If you choose *Other*, from the velocity drop down, you can type in
 whatever value you want from 0 to 127.
 
-<figure class="image" style="width: 209px">
-<img src="images/25----25.png" style="width: 100%"
-alt="You&#39;ll See this if you Select *Other*" />
-<figcaption>You’ll See this if you Select <em>Other</em></figcaption>
-</figure>
+
+![](images/25----25.png)
+
+*You&#39;ll See this if you Select *Other**
 
 **Tip:** Here's another trick way to adjust velocity. Select a note then
 hold Shift as you drag up and down over the note. Notice the *Velocity*
@@ -7157,11 +6713,10 @@ the cursor position. Then, the cursor will advance to the next step
 based on the Snap grid resolution. You can adjust that based on the
 level of zoom.
 
-<figure class="image" style="width: 334px">
-<img src="images/25----26.png" style="width: 100%"
-alt="Step Entry Mode" />
-<figcaption aria-hidden="true">Step Entry Mode</figcaption>
-</figure>
+
+![](images/25----26.png)
+
+*Step Entry Mode*
 
 ### Hearing Notes While Editing
 
@@ -7169,12 +6724,10 @@ You have the option to trigger notes that are being moved so you can
 hear the pitch. You can enable or disable this using the speaker icon at
 the far right at the top of the MIDI editor tool bar.
 
-<figure class="image" style="width: 198px">
-<img src="images/25----27.png" style="width: 100%"
-alt="Enable Speaker Button to Trigger Notes During Editing" />
-<figcaption aria-hidden="true">Enable Speaker Button to Trigger Notes
-During Editing</figcaption>
-</figure>
+
+![](images/25----27.png)
+
+*Enable Speaker Button to Trigger Notes During Editing*
 
 ### The Velocity Editor
 
@@ -7184,11 +6737,10 @@ expose the velocity editor. For the selected note, grab the stalk which
 represents the velocity and drag it up or down. You will notice the
 *Velocity* parameter moving in Properties for that note as you drag.
 
-<figure class="image" style="width: 210px">
-<img src="images/25----28.png" style="width: 100%"
-alt="The Velocity Editor" />
-<figcaption aria-hidden="true">The Velocity Editor</figcaption>
-</figure>
+
+![](images/25----28.png)
+
+*The Velocity Editor*
 
 You can also edit multiple velocities together by first selecting
 several velocities. Say we want to edit the velocity of all the C4s.
@@ -7201,12 +6753,10 @@ You can use a view similar to the velocity editor with any kind of
 controller. Click the *Control* button and then click *Type* to choose
 which controller to edit.
 
-<figure class="image" style="width: 181px">
-<img src="images/25----29.png" style="width: 100%"
-alt="Editing Other Controller Data" />
-<figcaption aria-hidden="true">Editing Other Controller
-Data</figcaption>
-</figure>
+
+![](images/25----29.png)
+
+*Editing Other Controller Data*
 
 Example editing aftertouch: In the MIDI editor click *Control \> Type \>
 Channel Pressure*. Now the channel pressure data will appear in the same
@@ -7243,11 +6793,10 @@ want to quantize all of them, you can use select all (Cmd + A / Ctrl +
 A). The quantize actions are available by clicking *Quantize* in
 Properties.
 
-<figure class="image" style="width: 340px">
-<img src="images/26----01.png" style="width: 100%"
-alt="MIDI Quantize Actions" />
-<figcaption aria-hidden="true">MIDI Quantize Actions</figcaption>
-</figure>
+
+![](images/26----01.png)
+
+*MIDI Quantize Actions*
 
 There are four different quantize actions available, as shown above. The
 most common option is the first one - *Quantize note start times*. To
@@ -7260,18 +6809,15 @@ select *To nearest 1/2.* One half of one beat would be an eighth note.
 If you want to quantize to sixteenth notes, then select *To nearest 1/4
 beat* from this menu.
 
-<figure class="image" style="width: 297px">
-<img src="images/26----02.png" style="width: 100%"
-alt="MIDI Notes Before Quantizing" />
-<figcaption aria-hidden="true">MIDI Notes Before Quantizing</figcaption>
-</figure>
 
-<figure class="image" style="width: 296px">
-<img src="images/26----03.png" style="width: 100%"
-alt="MIDI Notes After Quantizing Note Starts to Nearest 1/2 Beat" />
-<figcaption aria-hidden="true">MIDI Notes After Quantizing Note Starts
-to Nearest 1/2 Beat</figcaption>
-</figure>
+![](images/26----02.png)
+
+*MIDI Notes Before Quantizing*
+
+
+![](images/26----03.png)
+
+*MIDI Notes After Quantizing Note Starts to Nearest 1/2 Beat*
 
 You'll will notice right away that quantizing perfectly tightens up up
 the performance. It will snap the notes to the nearest increment of the
@@ -7292,12 +6838,10 @@ timing errors, you can always edit timing note-by-note manually with
 If you choose the option to quantize the note lengths you'll see that
 the notes become the full length of that particular note value.
 
-<figure class="image" style="width: 297px">
-<img src="images/26----04.png" style="width: 100%"
-alt="Note Lengths Quantized to 1/2 beat" />
-<figcaption aria-hidden="true">Note Lengths Quantized to 1/2
-beat</figcaption>
-</figure>
+
+![](images/26----04.png)
+
+*Note Lengths Quantized to 1/2 beat*
 
 With something like a piano part, this can lead to a choppy, unnatural
 feel. You could try quantizing the note lengths to 1/4 beat (sixteenth
@@ -7319,21 +6863,18 @@ First lets look at the basics:
 
 Select the notes to quantize and click *Apply Groove* in Properties.
 
-<figure class="image" style="width: 114px">
-<img src="images/26----18.png" style="width: 100%"
-alt="Apply Groove in Properties" />
-<figcaption aria-hidden="true">Apply Groove in Properties</figcaption>
-</figure>
+
+![](images/26----18.png)
+
+*Apply Groove in Properties*
 
 You will then get a large menu of groove presets. These are custom
 templates that allow you to apply fine adjustments to the timing.
 
-<figure class="image" style="width: 240px">
-<img src="images/26----05.png" style="width: 100%"
-alt="Apply Groove Presets in Options" />
-<figcaption aria-hidden="true">Apply Groove Presets in
-Options</figcaption>
-</figure>
+
+![](images/26----05.png)
+
+*Apply Groove Presets in Options*
 
 The most common scenario is to apply swing: Delaying the eighth notes
 that follow the four primary beats in a bar. To locate the groove
@@ -7341,28 +6882,25 @@ templates for standard swing, look at those starting with *Swing 1/2.*
 Swing 1/2 as in half beat. In normal musical terms, that's eighth note
 swing. To apply a nice groovy swing, try *Swing 1/2 60%*.
 
-<figure class="image" style="width: 116px">
-<img src="images/26----06.png" style="width: 100%"
-alt="Groove Presets for Swing" />
-<figcaption aria-hidden="true">Groove Presets for Swing</figcaption>
-</figure>
+
+![](images/26----06.png)
+
+*Groove Presets for Swing*
 
 **Note:** In 4/4 music, eighth note timing is counted 1 & 2 & 3 & 4 &.
 In swing timing, the "&" beats are delayed. The swing presets in
 Waveform let you pick how much delay as a percentage from subtle (10%)
 to dramatic (90%).
 
-<figure class="image" style="width: 355px">
-<img src="images/26----07.png" style="width: 100%"
-alt="Before Applying Groove" />
-<figcaption aria-hidden="true">Before Applying Groove</figcaption>
-</figure>
 
-<figure class="image" style="width: 355px">
-<img src="images/26----08.png" style="width: 100%"
-alt="After Applying Groove - *Swing 1/2 60*%" />
-<figcaption>After Applying Groove - <em>Swing 1/2 60</em>%</figcaption>
-</figure>
+![](images/26----07.png)
+
+*Before Applying Groove*
+
+
+![](images/26----08.png)
+
+*After Applying Groove - *Swing 1/2 60*%*
 
 After you apply swing, you'll see it lays back all of the "and" notes to
 be a little late; groovy! Waveform will also adjust the note lengths
@@ -7375,20 +6913,18 @@ definition using the Groove Template Editor. At the bottom of the *Apply
 Groove* menu, you'll find *Edit groove templates*. This is also
 available in the Menu section under *Snapping \> Edit Groove Templates*.
 
-<figure class="image" style="width: 197px">
-<img src="images/26----09.png" style="width: 100%"
-alt="*Snapping &gt; Edit groove templates*" />
-<figcaption><em>Snapping &gt; Edit groove templates</em></figcaption>
-</figure>
+
+![](images/26----09.png)
+
+**Snapping &gt; Edit groove templates**
 
 Select this to open the groove template editor. Click on any of the
 presets to see how the logic works.
 
-<figure class="image" style="width: 372px">
-<img src="images/26----10.png" style="width: 100%"
-alt="Groove Template Editor" />
-<figcaption aria-hidden="true">Groove Template Editor</figcaption>
-</figure>
+
+![](images/26----10.png)
+
+*Groove Template Editor*
 
 In the image above, we have selected the *Swing 1/4 60*% template we
 used for the examples in this chapter. A groove template consists of a
@@ -7396,11 +6932,10 @@ pattern length, note subdivision, and the timing for each note. For each
 step of the pattern, you choose the amount that that note falls 'early'
 or 'late' relative to perfect timing.
 
-<figure class="image" style="width: 173px">
-<img src="images/26----11.png" style="width: 100%"
-alt="*Swing 1/2 60*% Template Example" />
-<figcaption><em>Swing 1/2 60</em>% Template Example</figcaption>
-</figure>
+
+![](images/26----11.png)
+
+**Swing 1/2 60*% Template Example*
 
 The example in the figure shown above is the setup for a basic swing
 beat, with each 'and' eighth-note delayed. You can adjust the intensity
@@ -7413,32 +6948,28 @@ you can dial in exactly the feel you want. For example if you want to
 vary the swing within the bar of music, you could create a template with
 eight notes with each swing element slightly different.
 
-<figure class="image" style="width: 348px">
-<img src="images/26----12.png" style="width: 100%"
-alt="Groove Template with Variable Swing" />
-<figcaption aria-hidden="true">Groove Template with Variable
-Swing</figcaption>
-</figure>
+
+![](images/26----12.png)
+
+*Groove Template with Variable Swing*
 
 Alternatively, you can create a groove that pushes the timing over two
 bars, which will give excitement and tension like the FastSlow2 preset.
 
-<figure class="image" style="width: 348px">
-<img src="images/26----13.png" style="width: 100%"
-alt="FastSlow2 Groove Template" />
-<figcaption aria-hidden="true">FastSlow2 Groove Template</figcaption>
-</figure>
+
+![](images/26----13.png)
+
+*FastSlow2 Groove Template*
 
 **Tip:** It can also be useful to create a 'No Groove' template to help
 you remove the effect of groove. This is particularly useful when
 applying groove templates to Step clips; more on that in the next
 chapter!
 
-<figure class="image" style="width: 350px">
-<img src="images/26----14.png" style="width: 100%"
-alt="Creating a &#39;No Groove&#39; Template" />
-<figcaption>Creating a ‘No Groove’ Template</figcaption>
-</figure>
+
+![](images/26----14.png)
+
+*Creating a &#39;No Groove&#39; Template*
 
 ### Managing Groove Templates
 
@@ -7447,31 +6978,27 @@ templates, rename them, and import and export them. Exported templates
 have the `.trkgroove` file extension. This allows you to share them with
 other Waveform users or installations.
 
-<figure class="image" style="width: 203px">
-<img src="images/26----15.png" style="width: 100%"
-alt="Create, Rename, Import, or Export Groove Templates" />
-<figcaption aria-hidden="true">Create, Rename, Import, or Export Groove
-Templates</figcaption>
-</figure>
+
+![](images/26----15.png)
+
+*Create, Rename, Import, or Export Groove Templates*
 
 While editing a groove template, you may reset it. This removes the
 late/early timing for the pattern, but doesn't change the length or note
 division settings.
 
-<figure class="image" style="width: 222px">
-<img src="images/26----16.png" style="width: 100%"
-alt="Resetting a Groove Template" />
-<figcaption aria-hidden="true">Resetting a Groove Template</figcaption>
-</figure>
+
+![](images/26----16.png)
+
+*Resetting a Groove Template*
 
 Any groove template that you don't need, you can delete using *Delete
 Template*.
 
-<figure class="image" style="width: 223px">
-<img src="images/26----17.png" style="width: 100%"
-alt="Deleting a Groove Template" />
-<figcaption aria-hidden="true">Deleting a Groove Template</figcaption>
-</figure>
+
+![](images/26----17.png)
+
+*Deleting a Groove Template*
 
 ### Moving On
 
@@ -7509,11 +7036,10 @@ a good starting point.
 Here is a breakdown of the key concepts you need to work with Step
 clips:
 
-<figure class="image" style="width: 468px">
-<img src="images/27----01.png" style="width: 100%"
-alt="Parts of a Step Clip" />
-<figcaption aria-hidden="true">Parts of a Step Clip</figcaption>
-</figure>
+
+![](images/27----01.png)
+
+*Parts of a Step Clip*
 
 Step Clip
 :   Step clips are similar to MIDI clips. You can add, delete, and copy
@@ -7565,12 +7091,10 @@ Variation Number
 :   Variations are numbered within each Step clip. The variation number
     appears on the footer for each pattern section.
 
-<figure class="image" style="width: 379px">
-<img src="images/27----02.png" style="width: 100%"
-alt="A Step Clip with Four Pattern Sections" />
-<figcaption aria-hidden="true">A Step Clip with Four Pattern
-Sections</figcaption>
-</figure>
+
+![](images/27----02.png)
+
+*A Step Clip with Four Pattern Sections*
 
 **Tip:** You can think about Step clips as follows: Step clips are a
 sequence of pattern sections. Each pattern section is assigned to a
@@ -7588,12 +7112,10 @@ Insert Using the Clip Object
 :   Like all the other kinds of clips, you can drag the Clip object to a
     track and then choose *Insert Step Clip* from the menu.
 
-<figure class="image" style="width: 232px">
-<img src="images/27----03.png" style="width: 100%"
-alt="Insert by Dragging the Clip Object" />
-<figcaption aria-hidden="true">Insert by Dragging the Clip
-Object</figcaption>
-</figure>
+
+![](images/27----03.png)
+
+*Insert by Dragging the Clip Object*
 
 Insert with Right-click Menu
 :   Right-click at the point on a track where you want to put it and
@@ -7604,21 +7126,19 @@ Insert from the Track Header
     go, position the cursor where you'd like it to start, then
     right-click on the track header and select "Insert Step Clip".
 
-<figure class="image" style="width: 302px">
-<img src="images/27----04.png" style="width: 100%"
-alt="Right-click Track Header" />
-<figcaption aria-hidden="true">Right-click Track Header</figcaption>
-</figure>
+
+![](images/27----04.png)
+
+*Right-click Track Header*
 
 Insert from Track Actions
 :   Select a track by clicking on the track name. In Actions, click
     "Insert New Clip \> Insert New Step Clip."
 
-<figure class="image" style="width: 264px">
-<img src="images/27----05.png" style="width: 100%"
-alt="Insert from Track Actions" />
-<figcaption aria-hidden="true">Insert from Track Actions</figcaption>
-</figure>
+
+![](images/27----05.png)
+
+*Insert from Track Actions*
 
 Inserting a Step Clip Preset
 :   Since you can save Step clip setups as presets, a great way to get a
@@ -7626,12 +7146,10 @@ Inserting a Step Clip Preset
     Step clip presets in the Browser Presets tab. Filter or search by
     "Step clip".
 
-<figure class="image" style="width: 426px">
-<img src="images/27----06.png" style="width: 100%"
-alt="Use a Step Clip Preset from the Browser" />
-<figcaption aria-hidden="true">Use a Step Clip Preset from the
-Browser</figcaption>
-</figure>
+
+![](images/27----06.png)
+
+*Use a Step Clip Preset from the Browser*
 
 Waveform includes a wide variety of Step clip presets to get you
 started.
@@ -7647,11 +7165,10 @@ Drum Sampler, or Multi Sampler. Add the instrument first and load a
 preset drum kit. Next, insert a blank Step clip. The row names will
 match the pad names of the preset!
 
-<figure class="image" style="width: 467px">
-<img src="images/27----07.png" style="width: 100%"
-alt="Default Step Clip" />
-<figcaption aria-hidden="true">Default Step Clip</figcaption>
-</figure>
+
+![](images/27----07.png)
+
+*Default Step Clip*
 
 Here are the basic steps to programming a drum beat using a Step clip:
 
@@ -7661,11 +7178,10 @@ Here are the basic steps to programming a drum beat using a Step clip:
 4.  Start playback, and turn notes on and off by clicking on the
     individual note cells.
 
-<figure class="image" style="width: 468px">
-<img src="images/27----08.png" style="width: 100%"
-alt="Programming a Step Clip" />
-<figcaption aria-hidden="true">Programming a Step Clip</figcaption>
-</figure>
+
+![](images/27----08.png)
+
+*Programming a Step Clip*
 
 As you toggle notes you will hear the result. You are are now
 programming a variation!
@@ -7684,12 +7200,10 @@ clips. Click the header to reveal all the actions and settings in
 Actions. The following things are the most important when working with
 Step clips:
 
-<figure class="image" style="width: 238px">
-<img src="images/27----09.png" style="width: 100%"
-alt="Click the Header for Step Clip Actions" />
-<figcaption aria-hidden="true">Click the Header for Step Clip
-Actions</figcaption>
-</figure>
+
+![](images/27----09.png)
+
+*Click the Header for Step Clip Actions*
 
 Name
 :   Give your Step clip a descriptive *Name*. This will be particularly
@@ -7751,12 +7265,10 @@ Step Clip Header Context Menu
 :   Right-click the Step clip header and the most essential actions are
     available from the context menu.
 
-<figure class="image" style="width: 234px">
-<img src="images/27----09b.png" style="width: 100%"
-alt="Step-click Context Menu (Right-click)" />
-<figcaption aria-hidden="true">Step-click Context Menu
-(Right-click)</figcaption>
-</figure>
+
+![](images/27----09b.png)
+
+*Step-click Context Menu (Right-click)*
 
 ### The Step Clip Footer
 
@@ -7765,23 +7277,20 @@ and its variation. The active variation number is indicated on the
 footer. Click the footer to see the most important actions in a popup
 context menu.
 
-<figure class="image" style="width: 352px">
-<img src="images/27----11.png" style="width: 100%"
-alt="Section Footer Context Menu" />
-<figcaption aria-hidden="true">Section Footer Context Menu</figcaption>
-</figure>
+
+![](images/27----11.png)
+
+*Section Footer Context Menu*
 
 If you have more than one pattern section in a Step clip, you select a
 specific section by clicking its footer. Right-click a footer (or click
 the footer if the clip's already selected) to pop up the context menu.
 All of the actions also appear in Actions and Properties.
 
-<figure class="image" style="width: 236px">
-<img src="images/27----10.png" style="width: 100%"
-alt="Step Clip Footer Shows Variation &amp; Pattern Section Options" />
-<figcaption aria-hidden="true">Step Clip Footer Shows Variation &amp;
-Pattern Section Options</figcaption>
-</figure>
+
+![](images/27----10.png)
+
+*Step Clip Footer Shows Variation & Pattern Section Options*
 
 **Note:** The pattern section and variation numbers are shown in the
 title line of Properties when a footer is selected. For example,
@@ -7789,11 +7298,10 @@ title line of Properties when a footer is selected. For example,
 
 ### Variation Options
 
-<figure class="image" style="width: 248px">
-<img src="images/27----12.png" style="width: 100%"
-alt="Variation Options in Actions" />
-<figcaption aria-hidden="true">Variation Options in Actions</figcaption>
-</figure>
+
+![](images/27----12.png)
+
+*Variation Options in Actions*
 
 Use (Set Active Pattern)
 :   "Use" sets which variation to use for this pattern section. You can
@@ -7819,19 +7327,17 @@ Select a Common Setup
 :   "Select a common setup" gives you preset combinations of *Step
     Length* and *Number of Steps* to create one or two bar variations.
 
-<figure class="image" style="width: 427px">
-<img src="images/27----29.png" style="width: 100%"
-alt="*Select a Common Setup* in Actions" />
-<figcaption><em>Select a Common Setup</em> in Actions</figcaption>
-</figure>
+
+![](images/27----29.png)
+
+**Select a Common Setup* in Actions*
 
 ### Step Clip Variation Actions
 
-<figure class="image" style="width: 100px">
-<img src="images/27----13.png" style="width: 100%"
-alt="Variation Actions" />
-<figcaption aria-hidden="true">Variation Actions</figcaption>
-</figure>
+
+![](images/27----13.png)
+
+*Variation Actions*
 
 Clear All Steps
 :   *Clear All Steps* clears all steps of any notes that have been
@@ -7873,11 +7379,10 @@ Apply Common Groove Amount
 These options are available from the Actions for Step clip footers. Some
 are available directly from the footer context menu as well.
 
-<figure class="image" style="width: 150px">
-<img src="images/27----14.png" style="width: 100%"
-alt="Step Clip Section Actions" />
-<figcaption aria-hidden="true">Step Clip Section Actions</figcaption>
-</figure>
+
+![](images/27----14.png)
+
+*Step Clip Section Actions*
 
 Add Pattern Section Here
 :   Puts in a new pattern section along with a copy of the variation and
@@ -7890,12 +7395,10 @@ Add Pattern Section at End
 **Tip:** Keep in mind that you choose which variation to sue for each
 pattern section. Click the footer and select a variation.
 
-<figure class="image" style="width: 155px">
-<img src="images/27----16.png" style="width: 100%"
-alt="Choosing a Variation for a Pattern Section" />
-<figcaption aria-hidden="true">Choosing a Variation for a Pattern
-Section</figcaption>
-</figure>
+
+![](images/27----16.png)
+
+*Choosing a Variation for a Pattern Section*
 
 Remove this Pattern Section
 :   Select a pattern section by clicking its footer. Choose "Remove the
@@ -7911,11 +7414,10 @@ Individual rows can be set to separate MIDI channels or even routed to
 different virtual instruments using the "Set Destination" option. We'll
 be covering that shortly.
 
-<figure class="image" style="width: 467px">
-<img src="images/27----17.png" style="width: 100%"
-alt="Step Clip Row Properties" />
-<figcaption aria-hidden="true">Step Clip Row Properties</figcaption>
-</figure>
+
+![](images/27----17.png)
+
+*Step Clip Row Properties*
 
 Here are the things you can do with Step clip rows:
 
@@ -7968,11 +7470,10 @@ These actions are available from Actions or Properties when a Step clip
 row is selected. Key actions are also available from the row header
 context menu.
 
-<figure class="image" style="width: 148px">
-<img src="images/27----18.png" style="width: 100%"
-alt="Step Clip Row Actions" />
-<figcaption aria-hidden="true">Step Clip Row Actions</figcaption>
-</figure>
+
+![](images/27----18.png)
+
+*Step Clip Row Actions*
 
 Insert Row
 :   Select a row and click *Insert Row*. This inserts a new row right
@@ -8015,11 +7516,10 @@ Select any row in your Step clip, click *Delete Row* to remove that
 entire row. All the following row numbers are then re-sequenced to keep
 them in numerical order.
 
-<figure class="image" style="width: 79px">
-<img src="images/27----19.png" style="width: 100%"
-alt="Delete Row in Properties" />
-<figcaption aria-hidden="true">Delete Row in Properties</figcaption>
-</figure>
+
+![](images/27----19.png)
+
+*Delete Row in Properties*
 
 **Tip:** When programming Step clips, there's really no reason to have
 all eight default rows taking up space on your screen if you are not
@@ -8033,12 +7533,10 @@ Gate editor. When you click *V/G* in the upper left corner of any Step
 clip, the V/G view appears below the patterns. This give you a quick
 graphical view of the velocity per note for the selected row.
 
-<figure class="image" style="width: 304px">
-<img src="images/27----20.png" style="width: 100%"
-alt="Step Clip Velocity Gate Editor" />
-<figcaption aria-hidden="true">Step Clip Velocity Gate
-Editor</figcaption>
-</figure>
+
+![](images/27----20.png)
+
+*Step Clip Velocity Gate Editor*
 
 Here is how to use it:
 
@@ -8049,12 +7547,10 @@ Here is how to use it:
     editor shows the velocity of each note in a bar graph format. Click
     or drag within one of the velocity bars to adjust its percentage.
 
-<figure class="image" style="width: 468px">
-<img src="images/27----21.png" style="width: 100%"
-alt="Adjusting a Velocity Bar in the V/G Editor" />
-<figcaption aria-hidden="true">Adjusting a Velocity Bar in the V/G
-Editor</figcaption>
-</figure>
+
+![](images/27----21.png)
+
+*Adjusting a Velocity Bar in the V/G Editor*
 
 **Note:** The V/G setting is a percentage of the velocity value set in
 Actions or Properties for the row. By default it starts at 100%. If you
@@ -8066,23 +7562,19 @@ adjust the V/G percentage to taste.
     entire sequence of notes. This is really useful for rows with lots
     of notes like high-hats or snares.
 
-<figure class="image" style="width: 244px">
-<img src="images/27----22.png" style="width: 100%"
-alt="Adjusting a Series of Velocities with Shift Drag" />
-<figcaption aria-hidden="true">Adjusting a Series of Velocities with
-Shift Drag</figcaption>
-</figure>
+
+![](images/27----22.png)
+
+*Adjusting a Series of Velocities with Shift Drag*
 
 1.  You can also gate the length of notes by dragging the right side of
     any velocity bar to narrow it. This gives you freedom to get gated,
     glitchy notes if you want, or just to tighten up the hits.
 
-<figure class="image" style="width: 311px">
-<img src="images/27----23.png" style="width: 100%"
-alt="Adjusting Note Gating in the V/G Editor" />
-<figcaption aria-hidden="true">Adjusting Note Gating in the V/G
-Editor</figcaption>
-</figure>
+
+![](images/27----23.png)
+
+*Adjusting Note Gating in the V/G Editor*
 
 **Video Clip:** [Step Clip
 Velocity/Gate](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
@@ -8094,20 +7586,18 @@ to loop it over part or all over you song. By contrast, MIDI Clips and
 Audio clips have a loop mode that allows you to roll out repetitions by
 dragging the right trim handle.
 
-<figure class="image" style="width: 312px">
-<img src="images/27----27.png" style="width: 100%"
-alt="Looping a Step Clip" />
-<figcaption aria-hidden="true">Looping a Step Clip</figcaption>
-</figure>
+
+![](images/27----27.png)
+
+*Looping a Step Clip*
 
 If your Step clip loops only the last pattern section, enable *Repeat
 Whole Sequence* in Actions or Properties.
 
-<figure class="image" style="width: 146px">
-<img src="images/27----28.png" style="width: 100%"
-alt="Enable *Repeat Whole Sequence*" />
-<figcaption>Enable <em>Repeat Whole Sequence</em></figcaption>
-</figure>
+
+![](images/27----28.png)
+
+*Enable *Repeat Whole Sequence**
 
 ### Render a Step Clip to MIDI
 
@@ -8116,12 +7606,10 @@ your Step clip sequence, convert it to a MIDI clip and use the MIDI
 editor. To do this, right-click the Step clip header and choose *Convert
 to MIDI clip*. A MIDI clip is created, replacing the Step clip.
 
-<figure class="image" style="width: 144px">
-<img src="images/27----26.png" style="width: 100%"
-alt="Convert a Step Clip to a MIDI Clip" />
-<figcaption aria-hidden="true">Convert a Step Clip to a MIDI
-Clip</figcaption>
-</figure>
+
+![](images/27----26.png)
+
+*Convert a Step Clip to a MIDI Clip*
 
 ### Step Clip Presets
 
@@ -8131,24 +7619,20 @@ productions. You may want to create presets and use them as templates,
 holding your preferred starting points for Step clip channel assignments
 and names.
 
-<figure class="image" style="width: 228px">
-<img src="images/27----25.png" style="width: 100%"
-alt="Always use *Create Preset &gt; Include patterns*" />
-<figcaption>Always use <em>Create Preset &gt; Include
-patterns</em></figcaption>
-</figure>
+
+![](images/27----25.png)
+
+*Always use *Create Preset &gt; Include patterns**
 
 To save a preset, select the Step clip by clicking the header. Then
 click *Create Preset \> Include patterns* in Actions. You can name and
 tag your preset. To find it later choose Load Preset. Alternatively use
 the Browser Presets tab and filter by *Step Clips*.
 
-<figure class="image" style="width: 209px">
-<img src="images/27----24.png" style="width: 100%"
-alt="Preset Details Dialog Box for a Step Clip" />
-<figcaption aria-hidden="true">Preset Details Dialog Box for a Step
-Clip</figcaption>
-</figure>
+
+![](images/27----24.png)
+
+*Preset Details Dialog Box for a Step Clip*
 
 **Tip:** I suggest you always use *Create Preset \> Include patterns.*
 *Create Preset \> Exclude Patterns* is also available, but that will
@@ -8201,35 +7685,29 @@ completes the left-to-right signal flow on each track. You can open and
 close the Mixer using the open/close icon at the upper right, or also
 using keyboard shortcut M.
 
-<figure class="image" style="width: 280px">
-<img src="images/29----01.png" style="width: 100%"
-alt="Button to Open Close the In-line mixer (M)" />
-<figcaption aria-hidden="true">Button to Open Close the In-line mixer
-(M)</figcaption>
-</figure>
+
+![](images/29----01.png)
+
+*Button to Open Close the In-line mixer (M)*
 
 Whenever you create a new track, it will automatically have a *Volume &
 Pan* plugin and a *Level Meter* plugin inserted. These behave just like
 any other plugin. You can change the order, remove them, or even add
 additional instances of them on the same track.
 
-<figure class="image" style="width: 468px">
-<img src="images/29----02.png" style="width: 100%"
-alt="Default Plugins *Volume &amp; Pan* and *Level Meter*" />
-<figcaption>Default Plugins <em>Volume &amp; Pan</em> and <em>Level
-Meter</em></figcaption>
-</figure>
+
+![](images/29----02.png)
+
+*Default Plugins *Volume & Pan* and *Level Meter**
 
 For example, you might want a level meter before and after a compressor.
 Of course, you can add other plugins, both built-in and third party to
 the Mixer section.
 
-<figure class="image" style="width: 195px">
-<img src="images/29----03.png" style="width: 100%"
-alt="Level Meter Before and After a 3rd Party Compressor" />
-<figcaption aria-hidden="true">Level Meter Before and After a 3rd Party
-Compressor</figcaption>
-</figure>
+
+![](images/29----03.png)
+
+*Level Meter Before and After a 3rd Party Compressor*
 
 **Tip:** Each Mixer channel is stereo. If the track contains mono clips,
 you will still typically want to choose stereo versions of plugins for
@@ -8241,11 +7719,10 @@ Try moving the mouse pointer from the arrangement slowly to the Mixer
 section. As your pointer crosses over from the arrangement to the Mixer,
 notice the vertical highlight line.
 
-<figure class="image" style="width: 392px">
-<img src="images/29----05.png" style="width: 100%"
-alt="Resizing the Mixer" />
-<figcaption aria-hidden="true">Resizing the Mixer</figcaption>
-</figure>
+
+![](images/29----05.png)
+
+*Resizing the Mixer*
 
 Drag the highlight line to the left to expand the Mixer section. If you
 drag it right, then you can make the Mixer section smaller. All of the
@@ -8269,12 +7746,10 @@ Inserting Plugins
     the Plugin Object to a track and then select the plugin that you
     would like from the list.
 
-<figure class="image" style="width: 150px">
-<img src="images/29----15.png" style="width: 100%"
-alt="Drag the Plugin Object to Insert a Plugin" />
-<figcaption aria-hidden="true">Drag the Plugin Object to Insert a
-Plugin</figcaption>
-</figure>
+
+![](images/29----15.png)
+
+*Drag the Plugin Object to Insert a Plugin*
 
 For third-party plugins, the UI window will pop up. Apart from the core
 built-in plugins, each has its own graphical user interface.
@@ -8292,24 +7767,20 @@ Plugin Properties
     wide variety of settings and actions related to that plugin. Most of
     the built-in plugins have the entire user interface in Properties.
 
-<figure class="image" style="width: 424px">
-<img src="images/29----04.png" style="width: 100%"
-alt="Select a Plugin to See its Properties" />
-<figcaption aria-hidden="true">Select a Plugin to See its
-Properties</figcaption>
-</figure>
+
+![](images/29----04.png)
+
+*Select a Plugin to See its Properties*
 
 Duplicating Plugins
 :   To duplicate a plugin, select it and press D. This gives you a new
     instance of the plugin to drag to a different position or to another
     track.
 
-<figure class="image" style="width: 321px">
-<img src="images/29----16.png" style="width: 100%"
-alt="Duplicate Plugins by Pressing D" />
-<figcaption aria-hidden="true">Duplicate Plugins by Pressing
-D</figcaption>
-</figure>
+
+![](images/29----16.png)
+
+*Duplicate Plugins by Pressing D*
 
 Deleting Plugins
 :   To delete a plugin, simply select the plugin and hit Delete or
@@ -8322,11 +7793,10 @@ Moving Plugins
     different track. As you drag, a red insert illumination will appear
     showing where the plugin will be after you drop it.
 
-<figure class="image" style="width: 193px">
-<img src="images/29----17.png" style="width: 100%"
-alt="Moving a Plugin" />
-<figcaption aria-hidden="true">Moving a Plugin</figcaption>
-</figure>
+
+![](images/29----17.png)
+
+*Moving a Plugin*
 
 Copying Plugins
 :   To copy a plugin, hold down Opt / Alt and drag it to where you want
@@ -8339,11 +7809,10 @@ Bypassing a Plugin
     shortcut F. A bypassed plugin appears with a red X through it on the
     Mixer.
 
-<figure class="image" style="width: 240px">
-<img src="images/29----18.png" style="width: 100%"
-alt="A Bypassed Plugin" />
-<figcaption aria-hidden="true">A Bypassed Plugin</figcaption>
-</figure>
+
+![](images/29----18.png)
+
+*A Bypassed Plugin*
 
 **Tip:** You can bypass several plugins at once, by first selecting them
 and then pressing F.
@@ -8355,22 +7824,18 @@ This allows you immediate access to tweak one parameter without mousing
 back to Properties or opening the UI for the plugin. For example, I
 often set the mix control for delay plugins as quick control.
 
-<figure class="image" style="width: 390px">
-<img src="images/29----06.png" style="width: 100%"
-alt="Delay Mix Set as a Quick Control Parameter" />
-<figcaption aria-hidden="true">Delay Mix Set as a Quick Control
-Parameter</figcaption>
-</figure>
+
+![](images/29----06.png)
+
+*Delay Mix Set as a Quick Control Parameter*
 
 To set up a quick control parameter, right-click the plugin and choose
 *Select quick control parameter.* Next, choose which parameter to use.
 
-<figure class="image" style="width: 330px">
-<img src="images/29----07.png" style="width: 100%"
-alt="Right-click to Set the Quick Control Parameter" />
-<figcaption aria-hidden="true">Right-click to Set the Quick Control
-Parameter</figcaption>
-</figure>
+
+![](images/29----07.png)
+
+*Right-click to Set the Quick Control Parameter*
 
 Waveform Delay has only two parameters, but many third-party have many
 more to to choose from.
@@ -8381,12 +7846,10 @@ Third-party plugins are inserted in the same way as built-in plugins.
 One difference is that the UI (user interface) does not appear in
 Properties. Each plugin has its own UI window.
 
-<figure class="image" style="width: 468px">
-<img src="images/29----08.png" style="width: 100%"
-alt="Sonimus SonEQ, an Example 3rd Party Plugin" />
-<figcaption aria-hidden="true">Sonimus SonEQ, an Example 3rd Party
-Plugin</figcaption>
-</figure>
+
+![](images/29----08.png)
+
+*Sonimus SonEQ, an Example 3rd Party Plugin*
 
 To open the UI for a third-party plugin, double-click the plugin in the
 Mixer.
@@ -8394,12 +7857,10 @@ Mixer.
 **Note:** You can change to a single-click to open plugin windows the
 Settings Tab, Plugins page. The parameter is *Opening Plugin Windows.*
 
-<figure class="image" style="width: 319px">
-<img src="images/29----09.png" style="width: 100%"
-alt="Setting to Open Plugins with a Single-click" />
-<figcaption aria-hidden="true">Setting to Open Plugins with a
-Single-click</figcaption>
-</figure>
+
+![](images/29----09.png)
+
+*Setting to Open Plugins with a Single-click*
 
 ### Searching for Plugins
 
@@ -8412,12 +7873,10 @@ Here are the steps:
 3.  From the search results, drag the plugin from the Browser to the
     Mixer.
 
-<figure class="image" style="width: 279px">
-<img src="images/29----10.png" style="width: 100%"
-alt="Searching for Plugins Using the Browser, Search tab" />
-<figcaption aria-hidden="true">Searching for Plugins Using the Browser,
-Search tab</figcaption>
-</figure>
+
+![](images/29----10.png)
+
+*Searching for Plugins Using the Browser, Search tab*
 
 The search uses an index that includes plugin names, tags, and
 manufacturer. We covered how to set tags in the previous chapter.
@@ -8426,45 +7885,39 @@ manufacturer. We covered how to set tags in the previous chapter.
 when searching for a specific plugin. This gives you more targeted
 results.
 
-<figure class="image" style="width: 104px">
-<img src="images/29----11.png" style="width: 100%"
-alt="Limiting Search Filters to Plugins" />
-<figcaption aria-hidden="true">Limiting Search Filters to
-Plugins</figcaption>
-</figure>
+
+![](images/29----11.png)
+
+*Limiting Search Filters to Plugins*
 
 ### Using Master Plugins
 
 To apply processing to the full stereo mix, add plugins to the Master
 section. The drop target says *Drop Master Plugins Here.*
 
-<figure class="image" style="width: 167px">
-<img src="images/29----12.png" style="width: 100%"
-alt="Master Section Plugins Area" />
-<figcaption aria-hidden="true">Master Section Plugins Area</figcaption>
-</figure>
+
+![](images/29----12.png)
+
+*Master Section Plugins Area*
 
 Typically, you may put a bus compressor, a limiter, and maybe an EQ on
 the master. Another great option is Waveform's own Final Mix plugin,
 which combines all of those functions in to one package expressly
 designed for use on a full mix.
 
-<figure class="image" style="width: 468px">
-<img src="images/29----13.png" style="width: 100%"
-alt="Master Mix inserted in the Master Section" />
-<figcaption aria-hidden="true">Master Mix inserted in the Master
-Section</figcaption>
-</figure>
+
+![](images/29----13.png)
+
+*Master Mix inserted in the Master Section*
 
 **Tip:** You can right click the *Drop Master Plugins Here* area then
 choose *Add new plugin* to open the plugin selector menu. You may find
 this a bit faster than dragging the plugin object down there!
 
-<figure class="image" style="width: 179px">
-<img src="images/29----14.png" style="width: 100%"
-alt="Right-click to *Add new plugin*" />
-<figcaption>Right-click to <em>Add new plugin</em></figcaption>
-</figure>
+
+![](images/29----14.png)
+
+*Right-click to *Add new plugin**
 
 
 
@@ -8483,12 +7936,10 @@ effect here, we will go over the essential ones. Let's get started.
 Drag the plugin object to the mixer and select *Waveform Plugins.*
 You'll see the list of built-in effects.
 
-<figure class="image" style="width: 213px">
-<img src="images/30----01.png" style="width: 100%"
-alt="Built-in Plugin Effects in Waveform" />
-<figcaption aria-hidden="true">Built-in Plugin Effects in
-Waveform</figcaption>
-</figure>
+
+![](images/30----01.png)
+
+*Built-in Plugin Effects in Waveform*
 
 In this chapter, we will go into more detail about the plugins
 hightailed in the image above. The other effects provide specialized
@@ -8510,23 +7961,19 @@ Adjusting Volume
     markings for fine level adjustment. The numeric value for *Volume*
     setting appears in Properties.
 
-<figure class="image" style="width: 234px">
-<img src="images/30----02.png" style="width: 100%"
-alt="Volume &amp; Pan Plugin, Adjusting Volume" />
-<figcaption aria-hidden="true">Volume &amp; Pan Plugin, Adjusting
-Volume</figcaption>
-</figure>
+
+![](images/30----02.png)
+
+*Volume & Pan Plugin, Adjusting Volume*
 
 Adjusting Panning
 :   The pan adjustment works similarly. Click the panner graphic then
     drag left or right to adjust left to right stereo positioning.
 
-<figure class="image" style="width: 280px">
-<img src="images/30----03.png" style="width: 100%"
-alt="Volume &amp; Pan Plugin, Adjusting Panning" />
-<figcaption aria-hidden="true">Volume &amp; Pan Plugin, Adjusting
-Panning</figcaption>
-</figure>
+
+![](images/30----03.png)
+
+*Volume & Pan Plugin, Adjusting Panning*
 
 Resetting Controls
 :   To reset either *Volume* or *Pan* to their default position, hold
@@ -8536,11 +7983,10 @@ Properties
 :   With a *Volume & Pan* plugin selected its values and actions appear
     in Properties.
 
-<figure class="image" style="width: 467px">
-<img src="images/30----04.png" style="width: 100%"
-alt="*Volume &amp; Pan* Plugin Properties" />
-<figcaption><em>Volume &amp; Pan</em> Plugin Properties</figcaption>
-</figure>
+
+![](images/30----04.png)
+
+**Volume & Pan* Plugin Properties*
 
 The *Volume* slider is repeated in Properties along with buttons for
 *Reset* and *Mute*. *Pan* is repeated in Properties along with a *Centre
@@ -8567,20 +8013,18 @@ The *Level Meter* plugin is also at the right end of the mixer for every
 track by default. *Level Meter* is stereo and shows what the left and
 right levels are doing.
 
-<figure class="image" style="width: 142px">
-<img src="images/30----05.png" style="width: 100%"
-alt="Level Meter Plugin" />
-<figcaption aria-hidden="true">Level Meter Plugin</figcaption>
-</figure>
+
+![](images/30----05.png)
+
+*Level Meter Plugin*
 
 When you select a *Level Meter*, Properties displays a large horizontal
 version of the meter, that also includes dB markings.
 
-<figure class="image" style="width: 440px">
-<img src="images/30----07.png" style="width: 100%"
-alt="Large Meter in Properties" />
-<figcaption aria-hidden="true">Large Meter in Properties</figcaption>
-</figure>
+
+![](images/30----07.png)
+
+*Large Meter in Properties*
 
 The meter indicates signal overload with a red indicator at the top of
 the meter. You can reset the meter by clicking the red overload
@@ -8593,11 +8037,10 @@ By default the *Level Meter* is set to peak mode. This is typical of the
 metering in most DAWs. You may change the meter mode in Properties or
 from the right-click menu. Here is an explanation of each of the modes:
 
-<figure class="image" style="width: 169px">
-<img src="images/30----06.png" style="width: 100%"
-alt="Meter Modes for the *Level Meter* Plugin" />
-<figcaption>Meter Modes for the <em>Level Meter</em> Plugin</figcaption>
-</figure>
+
+![](images/30----06.png)
+
+*Meter Modes for the *Level Meter* Plugin*
 
 Peak Mode
 :   Peak mode shows the digital peak. This is the normal mode for
@@ -8627,11 +8070,10 @@ mono signal.
 *Show MIDI activity* in Properties. This can be a very useful diagnostic
 if you ever wonder why a virtual instrument is not triggering.
 
-<figure class="image" style="width: 255px">
-<img src="images/30----08.png" style="width: 100%"
-alt="Level Meter, *Show MIDI activity*" />
-<figcaption>Level Meter, <em>Show MIDI activity</em></figcaption>
-</figure>
+
+![](images/30----08.png)
+
+*Level Meter, *Show MIDI activity**
 
 ### The 4-Band Equalizer
 
@@ -8641,11 +8083,10 @@ correspond to four movable nodes on the frequency response plot. The
 high band and the low band are shelving filters, the middle two bands
 are peaking filters.
 
-<figure class="image" style="width: 443px">
-<img src="images/30----11.png" style="width: 100%"
-alt="The 4-Band Equalizer" />
-<figcaption aria-hidden="true">The 4-Band Equalizer</figcaption>
-</figure>
+
+![](images/30----11.png)
+
+*The 4-Band Equalizer*
 
 To adjust the gain of any of the bands, grab the node directly in the
 middle by the small square and drag up or down. To set the frequency of
@@ -8675,11 +8116,10 @@ just a few simple sliders. It is however a very effective, low-CPU tool
 to add some depth to a track, and may be all you need to get a nice
 variety of reverb sounds.
 
-<figure class="image" style="width: 195px">
-<img src="images/30----12.png" style="width: 100%"
-alt="Traction *Reverb*" />
-<figcaption>Traction <em>Reverb</em></figcaption>
-</figure>
+
+![](images/30----12.png)
+
+*Traction *Reverb**
 
 **Tip:** You may find it speeds up mixing to assign *Wet Mix* (Wet
 Level) as the quick control parameter when using *Reverb.* Mixing with a
@@ -8688,12 +8128,10 @@ addition to level and panning. More reverb pushes the track further
 back, less reverb sounds closer. Combine that with left and right
 placement from panning for more spacious mixes.
 
-<figure class="image" style="width: 245px">
-<img src="images/30----13.png" style="width: 100%"
-alt="Reverb, Wet Level as the Quick Control Parameter" />
-<figcaption aria-hidden="true">Reverb, Wet Level as the Quick Control
-Parameter</figcaption>
-</figure>
+
+![](images/30----13.png)
+
+*Reverb, Wet Level as the Quick Control Parameter*
 
 ### Delay
 
@@ -8710,11 +8148,10 @@ The *Delay* plugins also has a *Tempo* parameter. It is not really a
 host sync, but rather just helps you calculate delay times based on
 musical divisions of the beat at the current tempo.
 
-<figure class="image" style="width: 149px">
-<img src="images/30----15.png" style="width: 100%"
-alt="Waveform Delay *Tempo* Selection" />
-<figcaption>Waveform Delay <em>Tempo</em> Selection</figcaption>
-</figure>
+
+![](images/30----15.png)
+
+*Waveform Delay *Tempo* Selection*
 
 For example, if you want to get an eighth note delay, click *Tempo* and
 select *Set delay length to 1/2 beat* and it calculates that delay time
@@ -8728,11 +8165,10 @@ a type of doubling effect but it provides a shimmery, smooth quality. It
 can be used on just about any source, but is common on guitars, pads,
 electric pianos, bass, and vocals.
 
-<figure class="image" style="width: 277px">
-<img src="images/30----16.png" style="width: 100%"
-alt="The *Chorus* Plugin Parameters" />
-<figcaption>The <em>Chorus</em> Plugin Parameters</figcaption>
-</figure>
+
+![](images/30----16.png)
+
+*The *Chorus* Plugin Parameters*
 
 To get the classic chorus effect, the plugin modulates the delay time;
 the delay time is gradually changing, getting longer and shorter. The
@@ -8750,11 +8186,10 @@ Phase shifter pedals became popular in the late '60's and during the
 recognize. While a phaser is most commonly used as a guitar effect, it
 is also frequently used on synths or any track that needs some movement.
 
-<figure class="image" style="width: 266px">
-<img src="images/30----17.png" style="width: 100%"
-alt="The *Phaser* Plugin" />
-<figcaption>The <em>Phaser</em> Plugin</figcaption>
-</figure>
+
+![](images/30----17.png)
+
+*The *Phaser* Plugin*
 
 The *Speed* parameter controls the speed of the LFO that modulates the
 phase shifting effect. *Depth* controls the number of octaves the phase
@@ -8775,11 +8210,10 @@ includes most of the common parameters you expect to find in a
 compressor: *Threshold*, *Ratio*, *Attack*, *Release*, and make-up gain
 (*Output*).
 
-<figure class="image" style="width: 322px">
-<img src="images/30----18.png" style="width: 100%"
-alt="The *Compressor/Limiter* Plugin" />
-<figcaption>The <em>Compressor/Limiter</em> Plugin</figcaption>
-</figure>
+
+![](images/30----18.png)
+
+*The *Compressor/Limiter* Plugin*
 
 As the signal goes above the *Threshold*, the compressor reduces the
 output signal by the amount set by *Ratio.* So, if you set *Ratio* to
@@ -8794,12 +8228,10 @@ nodes on the frequency response transfer plot.
 the maximum of 20:1. When used as a limiter you also want to set a very
 fast attack time. In this mode it really clamps down on transients.
 
-<figure class="image" style="width: 322px">
-<img src="images/30----19.png" style="width: 100%"
-alt="Compressor/Limiter Configured as a Limiter" />
-<figcaption aria-hidden="true">Compressor/Limiter Configured as a
-Limiter</figcaption>
-</figure>
+
+![](images/30----19.png)
+
+*Compressor/Limiter Configured as a Limiter*
 
 **Note:** The built-in *Compressor/Limiter* lacks metering, but you can
 insert a *Level Meter* before and after the compressor and look at the
@@ -8811,22 +8243,19 @@ The *Pitch Shifter* plugin uses DSP processing to change the pitch of
 the signal in real time. For audio tracks, this uses the *Elastique Pro*
 algorithm, or whichever algorithm you select in the *Type* parameter.
 
-<figure class="image" style="width: 339px">
-<img src="images/30----20.png" style="width: 100%"
-alt="The Waveform Pitch Shifter Plugin" />
-<figcaption aria-hidden="true">The Waveform Pitch Shifter
-Plugin</figcaption>
-</figure>
+
+![](images/30----20.png)
+
+*The Waveform Pitch Shifter Plugin*
 
 *Pitch Shifter* is set in semi-tones; if you want to go up an octave,
 set *Pitch* to 12. If you want to go down one octave set it to -12. To
 reset back to the original pitch, select *Pitch* and type in zero.
 
-<figure class="image" style="width: 98px">
-<img src="images/30----21.png" style="width: 100%"
-alt="*Pitch Shifter, Set Pitch*" />
-<figcaption><em>Pitch Shifter, Set Pitch</em></figcaption>
-</figure>
+
+![](images/30----21.png)
+
+**Pitch Shifter, Set Pitch**
 
 **Tip:** You nay find it's usually a lot easier to control the *Pitch*
 value by typing in the digits than it is to use the slider.
@@ -8841,12 +8270,10 @@ You may use this plugin frequently because of its simplicity. Drag the
 *Low/High-Pass Filter* to any track; in Properties choose if you want it
 to be *Low-pass* or *High-pass.*
 
-<figure class="image" style="width: 281px">
-<img src="images/30----10.png" style="width: 100%"
-alt="High/Low-Pass Filter Properties" />
-<figcaption aria-hidden="true">High/Low-Pass Filter
-Properties</figcaption>
-</figure>
+
+![](images/30----10.png)
+
+*High/Low-Pass Filter Properties*
 
 Once you've made that selection, drag the *Frequency* slider or type in
 the frequency. For example, if you want to just create a common rumble
@@ -8865,11 +8292,10 @@ The text plugin is a convenient tool to keep your Edit organized as you
 record, edit, and mix. Drag *Text* it to a track, give it a *Name* and
 then type in a *Description*.
 
-<figure class="image" style="width: 405px">
-<img src="images/30----09.png" style="width: 100%"
-alt="Text Plugin Example" />
-<figcaption aria-hidden="true">Text Plugin Example</figcaption>
-</figure>
+
+![](images/30----09.png)
+
+*Text Plugin Example*
 
 You can type in as much text as you'd like describing how the recording
 was made, the kind of microphones used, the artist name, and really
@@ -8887,12 +8313,10 @@ Most of the built-in plugins allow you to load, save, and delete
 presets. Once you have your favorite presets saved, you can search for
 presets on the Presets tab or the Search tab of the Browser.
 
-<figure class="image" style="width: 223px">
-<img src="images/30----22.png" style="width: 100%"
-alt="Load, Save, or Delete Presets" />
-<figcaption aria-hidden="true">Load, Save, or Delete
-Presets</figcaption>
-</figure>
+
+![](images/30----22.png)
+
+*Load, Save, or Delete Presets*
 
 As you create presets you can also add tags to make it quick to filter
 to exactly what you are looking for; Vocal EQ, Guitar Focus, Bass Boost
@@ -8935,32 +8359,29 @@ Next, click on the track name, and rename the track by editing *Name* in
 Properties. In this example you can use a reverb effect and name it
 "Master Reverb."
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="New, Blank Track" />
-<figcaption aria-hidden="true">New, Blank Track</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*New, Blank Track*
 
 ### Adding the Effect Plugin
 
 The next step is to insert an effect plugin on the bus track. In this
 example we're using Waveform *Reverb*.
 
-<figure class="image" style="width: 467px">
-<img src="images/31----02.png" style="width: 100%"
-alt="Insert the Reverb Plugin" />
-<figcaption aria-hidden="true">Insert the Reverb Plugin</figcaption>
-</figure>
+
+![](images/31----02.png)
+
+*Insert the Reverb Plugin*
 
 Check that the *Dry Mix* fader is turned all the way down. You want only
 the wet signal to go through *Reverb*. You can tweak the other
 parameters later, after you get some sound going through it.
 
-<figure class="image" style="width: 164px">
-<img src="images/31----03.png" style="width: 100%"
-alt="Set the Mix to 100% Wet" />
-<figcaption aria-hidden="true">Set the Mix to 100% Wet</figcaption>
-</figure>
+
+![](images/31----03.png)
+
+*Set the Mix to 100% Wet*
 
 **Tip:** If the plugin you're using has a mix control, make sure it's
 turned to the 100 % wet position. The critical thing here is you don't
@@ -8976,41 +8397,36 @@ plugin for just this purpose.
 
 Insert the Waveform *Aux Return* plugin to the left of *Reverb.*
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Insert the *Aux Return* Plugin" />
-<figcaption>Insert the <em>Aux Return</em> Plugin</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Insert the *Aux Return* Plugin*
 
 Notice that it is labeled *Aux Return #1* in Properties. Also, you can
 see it is automatically assigned to the next available bus: in this case
 \*Bus #1.
 
-<figure class="image" style="width: 115px">
-<img src="images/31----05.png" style="width: 100%"
-alt="Automatic Bus Assignment for *Aux Return*" />
-<figcaption>Automatic Bus Assignment for <em>Aux
-Return</em></figcaption>
-</figure>
+
+![](images/31----05.png)
+
+*Automatic Bus Assignment for *Aux Return**
 
 It's optional but you can type in something descriptive for the *Bus
 Name* property. In this case *Verb 1*.
 
-<figure class="image" style="width: 190px">
-<img src="images/31----06.png" style="width: 100%"
-alt="Adding a Descriptive *Bus Name*" />
-<figcaption>Adding a Descriptive <em>Bus Name</em></figcaption>
-</figure>
+
+![](images/31----06.png)
+
+*Adding a Descriptive *Bus Name**
 
 The descriptive name appears right on the plugin thumbnail in the mixer,
 making things much clearer. This will help even more when you have
 several effects buses configured.
 
-<figure class="image" style="width: 149px">
-<img src="images/31----07.png" style="width: 100%"
-alt="How the *Bus Name* Appears in the Mixer" />
-<figcaption>How the <em>Bus Name</em> Appears in the Mixer</figcaption>
-</figure>
+
+![](images/31----07.png)
+
+*How the *Bus Name* Appears in the Mixer*
 
 ### Adding Aux Sends to the Channels
 
@@ -9018,11 +8434,10 @@ Now that your effects bus track is set up, all you need to do is insert
 an *Aux Send* plugin on each track where you would like to apply this
 effect.
 
-<figure class="image" style="width: 439px">
-<img src="images/31----08.png" style="width: 100%"
-alt="Insert *Aux Send* on a Track" />
-<figcaption>Insert <em>Aux Send</em> on a Track</figcaption>
-</figure>
+
+![](images/31----08.png)
+
+*Insert *Aux Send* on a Track*
 
 This is important. Insert *Aux Send* after the *Volume & Pan* plugin.
 This way as you adjust the track volume, you're also adjusting the
@@ -9042,11 +8457,10 @@ Now that it's all set up, as you play back, adjust the send level by
 clicking on the *Aux Send* plugin, and adjusting the *Send level* slider
 that pops up.
 
-<figure class="image" style="width: 243px">
-<img src="images/31----09.png" style="width: 100%"
-alt="Adjust the *Aux Send* Level" />
-<figcaption>Adjust the <em>Aux Send</em> Level</figcaption>
-</figure>
+
+![](images/31----09.png)
+
+*Adjust the *Aux Send* Level*
 
 Alternatively, you can just click on the *Aux Send* plugin and adjust
 *Send* in the Properties section. The more you turn it up the more
@@ -9062,31 +8476,26 @@ additional buses are the same as outlined above. You just need to make
 sure your *Aux Sends* and *Aux Returns* are assigned to the correct bus
 numbers.
 
-<figure class="image" style="width: 438px">
-<img src="images/31----10.png" style="width: 100%"
-alt="Setup with Three Bus Effects Tracks" />
-<figcaption aria-hidden="true">Setup with Three Bus Effects
-Tracks</figcaption>
-</figure>
+
+![](images/31----10.png)
+
+*Setup with Three Bus Effects Tracks*
 
 When we set up Verb 1, we used *Bus #1.* For DLY1 WE HAVE used *Bus #2*
 and gave it a unique name.
 
-<figure class="image" style="width: 112px">
-<img src="images/31----11.png" style="width: 100%"
-alt="Assigning Buses to the *Aux Returns*" />
-<figcaption>Assigning Buses to the <em>Aux Returns</em></figcaption>
-</figure>
+
+![](images/31----11.png)
+
+*Assigning Buses to the *Aux Returns**
 
 As you insert the *Aux Send* plugin onto each track, select which effect
 you want to use by choosing the correct bus.
 
-<figure class="image" style="width: 68px">
-<img src="images/31----12.png" style="width: 100%"
-alt="Selecting the Effects Bus for Aux Send" />
-<figcaption aria-hidden="true">Selecting the Effects Bus for Aux
-Send</figcaption>
-</figure>
+
+![](images/31----12.png)
+
+*Selecting the Effects Bus for Aux Send*
 
 **Tip:** Feel free to assign more than one *Aux Send* to the same track.
 
@@ -9100,12 +8509,10 @@ There's a special solo mode that you will likely to want to use on bus
 tracks, called *Solo isolate*. To do so, right-click the *Solo* button
 on one of your bus tracks and choose the option *Solo isolate*.
 
-<figure class="image" style="width: 172px">
-<img src="images/31----13.png" style="width: 100%"
-alt="Enable Solo Isolate on Your Effects Tracks" />
-<figcaption aria-hidden="true">Enable Solo Isolate on Your Effects
-Tracks</figcaption>
-</figure>
+
+![](images/31----13.png)
+
+*Enable Solo Isolate on Your Effects Tracks*
 
 Notice how that the *Solo* button changes from "S" to "SI." With *Solo
 isolate* enabled, if you solo any track, this track will also be soloed.
@@ -9127,23 +8534,20 @@ presets for your bus tracks, and then recall them for your next project.
 To do so, right-click the track name and select *Save preset \> whole
 track*.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Saving an Effects Track Preset" />
-<figcaption aria-hidden="true">Saving an Effects Track
-Preset</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Saving an Effects Track Preset*
 
 In the *Preset Details* dialogue box, put in an appropriate name for
 your preset such as "Master Reverb." In the tags area, the tag *Track*
 will automatically be entered. You can also add another tag such as
 *Effects Bus*.
 
-<figure class="image" style="width: 207px">
-<img src="images/31----15.png" style="width: 100%"
-alt="Preset Details Dialog Box" />
-<figcaption aria-hidden="true">Preset Details Dialog Box</figcaption>
-</figure>
+
+![](images/31----15.png)
+
+*Preset Details Dialog Box*
 
 Remember to separate tags with a comma. Click *OK*, then the next time
 you want to create a very similar effects bus track, go to the Presets
@@ -9182,11 +8586,10 @@ the plugin thumbnail appears in the lower right corner of the clip. You
 can add as many plugins as you'd like to create a chain of effects, all
 operating on that one clip.
 
-<figure class="image" style="width: 142px">
-<img src="images/32----01.png" style="width: 100%"
-alt="Plugins Using Clip Effects" />
-<figcaption aria-hidden="true">Plugins Using Clip Effects</figcaption>
-</figure>
+
+![](images/32----01.png)
+
+*Plugins Using Clip Effects*
 
 **Note:** Clip effects work with Audio clips, but not MIDI clips or Step
 clips.
@@ -9268,11 +8671,10 @@ To create a Folder Track, right-click the track name for any existing
 track and select *Create a new Folder Track*. The Folder Track appears
 below the original track.
 
-<figure class="image" style="width: 255px">
-<img src="images/33----01.png" style="width: 100%"
-alt="New Empty Folder Track" />
-<figcaption aria-hidden="true">New Empty Folder Track</figcaption>
-</figure>
+
+![](images/33----01.png)
+
+*New Empty Folder Track*
 
 Alternatively, right click on the background of the Track section and
 choose *Create a new Folder Track*.
@@ -9289,12 +8691,10 @@ Putting Tracks into a Folder Track
     it, the Folder Track will glow, usually with a red color, indicating
     it's ready to receive your track.
 
-<figure class="image" style="width: 265px">
-<img src="images/33----02.png" style="width: 100%"
-alt="Folder Track after Dropping in One Track" />
-<figcaption aria-hidden="true">Folder Track after Dropping in One
-Track</figcaption>
-</figure>
+
+![](images/33----02.png)
+
+*Folder Track after Dropping in One Track*
 
 If you already have some tracks in the folder you can drag it over the
 folder and then downward; You'll notice a red glowing insertion point,
@@ -9307,11 +8707,10 @@ Naming a Folder Track
     in Properties. By default, it will have a name similar to *Folder 1*
     or *Folder 2*.
 
-<figure class="image" style="width: 264px">
-<img src="images/33----03.png" style="width: 100%"
-alt="Naming a Folder Track" />
-<figcaption aria-hidden="true">Naming a Folder Track</figcaption>
-</figure>
+
+![](images/33----03.png)
+
+*Naming a Folder Track*
 
 **Tip:** One of the most common uses of Folder Tracks is to organize all
 of your drum parts into a single folder. In this case, you might want to
@@ -9324,12 +8723,10 @@ Reorder Tracks within a Folder Track
     drag a track directly onto the Folder Track and drop it, that track
     goes to the topmost position.
 
-<figure class="image" style="width: 252px">
-<img src="images/33----04.png" style="width: 100%"
-alt="Reordering Tracks within a Folder" />
-<figcaption aria-hidden="true">Reordering Tracks within a
-Folder</figcaption>
-</figure>
+
+![](images/33----04.png)
+
+*Reordering Tracks within a Folder*
 
 Collapsing and Expanding a Folder Track
 :   Click the small triangle to the left of the Folder Track name to
@@ -9337,12 +8734,10 @@ Collapsing and Expanding a Folder Track
     doesn't affect playback. All the tracks that are contained within
     the folder still play and respond as normal.
 
-<figure class="image" style="width: 249px">
-<img src="images/33----05.png" style="width: 100%"
-alt="Expand/Collapse a Folder by Clicking the Triangle" />
-<figcaption aria-hidden="true">Expand/Collapse a Folder by Clicking the
-Triangle</figcaption>
-</figure>
+
+![](images/33----05.png)
+
+*Expand/Collapse a Folder by Clicking the Triangle*
 
 Soloing/Muting a Folder Track
 :   Folder Tracks have *Solo* and *Mute* buttons, just like any other
@@ -9351,11 +8746,10 @@ Soloing/Muting a Folder Track
     and you click *Solo*, you will solo all of your drum tracks.
     Likewise, *Mute* mutes all the tracks with in the folder
 
-<figure class="image" style="width: 275px">
-<img src="images/33----06.png" style="width: 100%"
-alt="Folder Track Solo" />
-<figcaption aria-hidden="true">Folder Track Solo</figcaption>
-</figure>
+
+![](images/33----06.png)
+
+*Folder Track Solo*
 
 **Note:** When you solo a Folder Track, the tracks contained in it are
 soloed with a blinking *Solo* button. This indicates that the track is
@@ -9375,11 +8769,10 @@ automated mixing consoles. In essence, the VCA on the Folder Track
 remotely controls the level of all the included tracks proportionally.
 This gives you level control for the everything in the folder.
 
-<figure class="image" style="width: 468px">
-<img src="images/33----07.png" style="width: 100%"
-alt="Folder Track VCA" />
-<figcaption aria-hidden="true">Folder Track VCA</figcaption>
-</figure>
+
+![](images/33----07.png)
+
+*Folder Track VCA*
 
 Keep in mind that no audio passes through the Folder Track itself. The
 VCA acts as a remote control, proportionally controlling the volume of
@@ -9397,12 +8790,10 @@ With multi-track drums, you often have 10 tracks or more that you need
 to put into a Folder Track. Rather than drag each track individually,
 there is a quick way to pack all of them into a Folder Track at once:
 
-<figure class="image" style="width: 210px">
-<img src="images/33----08.png" style="width: 100%"
-alt="Create a Folder Track Contain Existing Tracks" />
-<figcaption aria-hidden="true">Create a Folder Track Contain Existing
-Tracks</figcaption>
-</figure>
+
+![](images/33----08.png)
+
+*Create a Folder Track Contain Existing Tracks*
 
 1.  Select the first track by clicking on the track name. Hold down
     Shift and click on the last track. All of the drum tracks will then
@@ -9427,12 +8818,10 @@ Splitting Contained Clips
     selecting the Folder Track clip, position the cursor, then press
     Slash.
 
-<figure class="image" style="width: 402px">
-<img src="images/33----09.png" style="width: 100%"
-alt="Split All Clips Within a Folder Track" />
-<figcaption aria-hidden="true">Split All Clips Within a Folder
-Track</figcaption>
-</figure>
+
+![](images/33----09.png)
+
+*Split All Clips Within a Folder Track*
 
 Rearranging
 :   After splitting the Folder Track clip, you can rearrange everything
@@ -9441,23 +8830,19 @@ Rearranging
     If you put all your tracks in to a Folder Track you can use this for
     block arranging of the song.
 
-<figure class="image" style="width: 406px">
-<img src="images/33----10.png" style="width: 100%"
-alt="Rearranging Clips within a Folder Track" />
-<figcaption aria-hidden="true">Rearranging Clips within a Folder
-Track</figcaption>
-</figure>
+
+![](images/33----10.png)
+
+*Rearranging Clips within a Folder Track*
 
 Trimming
 :   The beginnings and the endings of the Folder Track clips have trim
     handles. Drag to trim all the included clips.
 
-<figure class="image" style="width: 250px">
-<img src="images/33----11.png" style="width: 100%"
-alt="Trimming Using the Folder Track Clip" />
-<figcaption aria-hidden="true">Trimming Using the Folder Track
-Clip</figcaption>
-</figure>
+
+![](images/33----11.png)
+
+*Trimming Using the Folder Track Clip*
 
 Deleting
 :   In addition to moving and splitting clips, you can delete entire
@@ -9474,22 +8859,18 @@ but here is a step by step recipe for creating fade-outs:
     Drag it and drop it on the VCA fader. A red line appears on the
     Folder Track. That is the automation curve for the VCA fader.
 
-<figure class="image" style="width: 341px">
-<img src="images/33----12.png" style="width: 100%"
-alt="Activate Automation for the VCA" />
-<figcaption aria-hidden="true">Activate Automation for the
-VCA</figcaption>
-</figure>
+
+![](images/33----12.png)
+
+*Activate Automation for the VCA*
 
 1.  Double-click on automation curve add points. Add two points: one
     before and one after the section you would like to fade.
 
-<figure class="image" style="width: 425px">
-<img src="images/33----13.png" style="width: 100%"
-alt="Add Automation Points to the VCA Curve" />
-<figcaption aria-hidden="true">Add Automation Points to the VCA
-Curve</figcaption>
-</figure>
+
+![](images/33----13.png)
+
+*Add Automation Points to the VCA Curve*
 
 1.  Drag the last point all the way down to the bottom of the clip to
     draw in your fade-out.
@@ -9497,11 +8878,10 @@ Curve</figcaption>
     automatically added. This is a curvature point. Drag the curvature
     point to adjust the shape of the fade.
 
-<figure class="image" style="width: 317px">
-<img src="images/33----14.png" style="width: 100%"
-alt="Customizing the Fade with *Curvature*" />
-<figcaption>Customizing the Fade with <em>Curvature</em></figcaption>
-</figure>
+
+![](images/33----14.png)
+
+*Customizing the Fade with *Curvature**
 
 You can further adjust the speed of the fade by dragging all these
 points until it sounds like what you want. The automation points snap to
@@ -9541,21 +8921,19 @@ Creating a Submix Track in Waveform is super easy:
 
 1.  First, select all the tracks you want to include.
 
-<figure class="image" style="width: 214px">
-<img src="images/34----01.png" style="width: 100%"
-alt="Creating a Submix Track" />
-<figcaption aria-hidden="true">Creating a Submix Track</figcaption>
-</figure>
+
+![](images/34----01.png)
+
+*Creating a Submix Track*
 
 1.  Right-click any of the tracks and choose *Create submix track
     containing*. The same action is also available in Properties as
     *Create Submix Containing.*
 
-<figure class="image" style="width: 438px">
-<img src="images/34----02.png" style="width: 100%"
-alt="A Submix Track" />
-<figcaption aria-hidden="true">A Submix Track</figcaption>
-</figure>
+
+![](images/34----02.png)
+
+*A Submix Track*
 
 The result looks very similar to a Folder Track. It differs in that the
 audio actually passes through the Submix Track. You can use the *Volume
@@ -9600,12 +8978,10 @@ Projects that used this method.
 
 1.  Create a track in the normal way.
 
-<figure class="image" style="width: 336px">
-<img src="images/34----03.png" style="width: 100%"
-alt="Creating an Old School Submix Track" />
-<figcaption aria-hidden="true">Creating an Old School Submix
-Track</figcaption>
-</figure>
+
+![](images/34----03.png)
+
+*Creating an Old School Submix Track*
 
 1.  Name the track appropriately. In this example, we have named it
     *Drums Submix*.
@@ -9614,12 +8990,10 @@ Track</figcaption>
     Submix* track. This effectively routes the output of each selected
     track through to the drum submix track.
 
-<figure class="image" style="width: 153px">
-<img src="images/34----04.png" style="width: 100%"
-alt="Set the Track Destination on the Source Tracks" />
-<figcaption aria-hidden="true">Set the Track Destination on the Source
-Tracks</figcaption>
-</figure>
+
+![](images/34----04.png)
+
+*Set the Track Destination on the Source Tracks*
 
 Now, you can use the *Volume & Pan* control on your *Drum Submix* track
 to control the volume of all the tracks that you have just routed to it.
@@ -9627,12 +9001,10 @@ You can also add any plugins you want to the new Submix Track. In this
 example, we have inserted a tape simulator and a third party bus
 compressor.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Submix Using Third Party Plugins" />
-<figcaption aria-hidden="true">Submix Using Third Party
-Plugins</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Submix Using Third Party Plugins*
 
 Of course, you can use any processing that you like. That depends
 largely on which kind of tracks and the style of music.
@@ -9667,23 +9039,19 @@ other plugins.
 The keys to automation are the A icon and the 'plus' icon that reside at
 the far right of each track.
 
-<figure class="image" style="width: 241px">
-<img src="images/35----01.png" style="width: 100%"
-alt="The A and Plus Automation Icons" />
-<figcaption aria-hidden="true">The A and Plus Automation
-Icons</figcaption>
-</figure>
+
+![](images/35----01.png)
+
+*The A and Plus Automation Icons*
 
 The first step is to click the plus sign, to add an Automation Track.
 You'll instantly see the Automation Track appear below your original
 track. The Automation Track will have minus, A, and plus icons.
 
-<figure class="image" style="width: 439px">
-<img src="images/35----02.png" style="width: 100%"
-alt="Track with One Automation Track" />
-<figcaption aria-hidden="true">Track with One Automation
-Track</figcaption>
-</figure>
+
+![](images/35----02.png)
+
+*Track with One Automation Track*
 
 The minus icon will remove the Automation Track, the A icon allows you
 to set up the track, and the plus icon will add yet another Automation
@@ -9695,12 +9063,10 @@ For this example, we're going to automate volume on the track. To do
 that, click the A icon. Then select the menu item, *Automatable
 parameters for this track \> Volume & Pan Plugin \> Volume*.
 
-<figure class="image" style="width: 429px">
-<img src="images/35----03.png" style="width: 100%"
-alt="Select the Parameter to Automate" />
-<figcaption aria-hidden="true">Select the Parameter to
-Automate</figcaption>
-</figure>
+
+![](images/35----03.png)
+
+*Select the Parameter to Automate*
 
 You'll see an automation line appear. The line is labelled with the name
 of the parameter, and the value of the parameter is listed over on the
@@ -9708,21 +9074,19 @@ right. This line is the "automation curve." There's no literal curve to
 it yet, because it's just a line. As you will see shortly, it's easy to
 draw curves, steps, and ramps.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="The Automation Curve Line" />
-<figcaption aria-hidden="true">The Automation Curve Line</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*The Automation Curve Line*
 
 Click the curve to select it, then check out its Properties. You can
 change the *Name* or choose from several actions. Those make more sense
 once you have some automation points on the curve.
 
-<figure class="image" style="width: 361px">
-<img src="images/35----05.png" style="width: 100%"
-alt="Automation Curve Properties" />
-<figcaption aria-hidden="true">Automation Curve Properties</figcaption>
-</figure>
+
+![](images/35----05.png)
+
+*Automation Curve Properties*
 
 **Tip:** A fast way to set the automation parameter for the track is to
 grab the A icon and just drop it on the thing you would like to
@@ -9741,11 +9105,10 @@ Creating a Ramp
     This adjust the steepness of the ramp. Drag the points left or right
     to adjust the start and ending of the ramp.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Drawing an Automation Ramp" />
-<figcaption aria-hidden="true">Drawing an Automation Ramp</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Drawing an Automation Ramp*
 
 Shaping with Curvature
 :   To shape the line segment between points you can use the *Curvature*
@@ -9753,22 +9116,19 @@ Shaping with Curvature
     between two automation points. Adjust Curvature by dragging
     diagonally.
 
-<figure class="image" style="width: 235px">
-<img src="images/35----07.png" style="width: 100%"
-alt="Adjusting a Curvature Point" />
-<figcaption aria-hidden="true">Adjusting a Curvature Point</figcaption>
-</figure>
+
+![](images/35----07.png)
+
+*Adjusting a Curvature Point*
 
 **Tip:** The automation point can also be adjusted in Properties using
 the *Value* parameter slider. You will also find a slider for
 *Curvature* in Properties.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="*Value* and *Curvature* Properties" />
-<figcaption><em>Value</em> and <em>Curvature</em>
-Properties</figcaption>
-</figure>
+
+![](images/missing.png)
+
+**Value* and *Curvature* Properties*
 
 Drawing an Automation Step
 :   Insert two points that define the position of the step. Hold down
@@ -9778,12 +9138,10 @@ Drawing an Automation Step
     on your automation. If you don't hold down Cmd / Ctrl, then the
     entire automation curve moves.
 
-<figure class="image" style="width: 184px">
-<img src="images/35----09.png" style="width: 100%"
-alt="Hold Cmd / Ctrl to Draw a Step" />
-<figcaption aria-hidden="true">Hold Cmd / Ctrl to Draw a
-Step</figcaption>
-</figure>
+
+![](images/35----09.png)
+
+*Hold Cmd / Ctrl to Draw a Step*
 
 ### Automating Fade-ins and Fade-outs
 
@@ -9805,31 +9163,26 @@ Audio Clips with the fade handles on the upper left and right corners of
 the clip. If, for some reason, you'd like more control over the fade
 shape you can convert a clip level fade to and an automation curve.
 
-<figure class="image" style="width: 178px">
-<img src="images/35----10.png" style="width: 100%" alt="Clip Fade" />
-<figcaption aria-hidden="true">Clip Fade</figcaption>
-</figure>
+
+![](images/35----10.png) *Clip Fade*
 
 To convert a clip fade to automation, first select the clip and then
 click *Copy Fade To Automation \> Transfer Fade-in to Automation,
 Transfer Fade-out to Automation* in Properties.
 
-<figure class="image" style="width: 204px">
-<img src="images/35----11.png" style="width: 100%"
-alt="Copy Fade to Automation" />
-<figcaption aria-hidden="true">Copy Fade to Automation</figcaption>
-</figure>
+
+![](images/35----11.png)
+
+*Copy Fade to Automation*
 
 That will redraw the automation curve in the shape of the fade and
 remove the clip fade from the clip. Now you can apply additional points
 and shaping using the automation tools.
 
-<figure class="image" style="width: 263px">
-<img src="images/35----12.png" style="width: 100%"
-alt="Result of Copy Fade to Automation" />
-<figcaption aria-hidden="true">Result of Copy Fade to
-Automation</figcaption>
-</figure>
+
+![](images/35----12.png)
+
+*Result of Copy Fade to Automation*
 
 ### Reading Automation
 
@@ -9837,11 +9190,10 @@ Once you've drawn automation like this, Waveform performs the automation
 dynamically during playback, as long as you have *Automation Read*
 enabled on the Transport.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Automation Read Enabled" />
-<figcaption aria-hidden="true">Automation Read Enabled</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Automation Read Enabled*
 
 As you playback, watch the controls changing in real time as the cursor
 moves through the Edit. If you go back about three decades that feature
@@ -9853,11 +9205,10 @@ The automation curve has several of its own properties. Click on the
 curve to selected it and look at Properties. Here is a rundown of the
 controls:
 
-<figure class="image" style="width: 328px">
-<img src="images/35----14.png" style="width: 100%"
-alt="Automation Curve Properties" />
-<figcaption aria-hidden="true">Automation Curve Properties</figcaption>
-</figure>
+
+![](images/35----14.png)
+
+*Automation Curve Properties*
 
 Curve
 :   The *Curve* property is the name that appears above the automation
@@ -9892,11 +9243,10 @@ Simplify
     recorded automation from a hardware controller that added hundreds
     of points.
 
-<figure class="image" style="width: 234px">
-<img src="images/35----15.png" style="width: 100%"
-alt="Automation Curve Simplify" />
-<figcaption aria-hidden="true">Automation Curve Simplify</figcaption>
-</figure>
+
+![](images/35----15.png)
+
+*Automation Curve Simplify*
 
 You also have the option to *Simplify only in marked region.* You can
 use this if you want to simply just simplify a section that was recorded
@@ -9946,12 +9296,10 @@ available click the A icon and select *Active Parameter Curves for This
 Track*. This shows all automation curves for the track and you can
 choose which one to make visible.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Active Parameters for a Track" />
-<figcaption aria-hidden="true">Active Parameters for a
-Track</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Active Parameters for a Track*
 
 This is particularly helpful if you don't have each parameter on a
 separate Automation track.
@@ -9965,21 +9313,19 @@ the tempo or it will get longer in order to match the clips in your
 Edit. This is a great feature but is not enabled by default; You need to
 turn it on for each plugin.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Remap on Tempo Change" />
-<figcaption aria-hidden="true">Remap on Tempo Change</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Remap on Tempo Change*
 
 **Tip:** We suggest you turn *Remap on Tempo Change* on as a global
 option for all new Edits. To do so, enable *Timecode \> Default
 remapping options \> Remap plugin automation* from the Menu section.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Make Remap the Default" />
-<figcaption aria-hidden="true">Make Remap the Default</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Make Remap the Default*
 
 **Note:** Remap Plugin Automation is not set as the default or turned on
 by default, to maintain compatibility with older projects. This setting
@@ -9993,21 +9339,19 @@ controller, or simply by manipulating plugin controls on-screen during
 playback. All you need to do is setup your automation track and enable
 *Automation Write* mode.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="*Automation Write* Enabled" />
-<figcaption><em>Automation Write</em> Enabled</figcaption>
-</figure>
+
+![](images/missing.png)
+
+**Automation Write* Enabled*
 
 To go into write mode, enable the *Automation Write* button on the
 Transport. Now, during playback, Waveform will record any dynamic
 changes you make to the parameter.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Automation from Write Mode" />
-<figcaption aria-hidden="true">Automation from Write Mode</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Automation from Write Mode*
 
 **Note:** You don't need to be in Record mode to record automation
 changes. All you need is to have automation write turned on during
@@ -10017,12 +9361,10 @@ playback.
 to use *Simplify* to thin out the automation points. You may find you
 get good results with the *Medium* option.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Automation with Medium Simplification" />
-<figcaption aria-hidden="true">Automation with Medium
-Simplification</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Automation with Medium Simplification*
 
 ### Automation Lock
 
@@ -10030,11 +9372,10 @@ Notice in the Master section, there is an *Auto Lock* button. By default
 that button is not engaged. If you move a clip around on a track, the
 automation will not follow it to the new position.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Automation Lock Engaged" />
-<figcaption aria-hidden="true">Automation Lock Engaged</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Automation Lock Engaged*
 
 With *Auto Lock* engaged, automation will follow as you drag the clip to
 a different place in time. It's a great feature, assuming that's what
@@ -10068,21 +9409,19 @@ We won't get into the details about exactly what you'd apply there,
 although the included Waveform *Master Mix* plugin is a nice choice.
 It's a multi-band compressor, EQ, and limiter all in one.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Waveform Master Mix" />
-<figcaption aria-hidden="true">Waveform Master Mix</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Waveform Master Mix*
 
 Make sure that the metering for the Master section is not going into the
 red before you export the mix. Exactly how you process the mix depends
 on what you plan to do with the file after it's mixed down.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Waveform Master Section" />
-<figcaption aria-hidden="true">Waveform Master Section</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Waveform Master Section*
 
 If you're having professional mastering done, then you probably don't
 want to put any plugins on there. However, if you are immediately going
@@ -10097,32 +9436,27 @@ Here are the steps to export your song as a WAV file:
     the start of the export. Adjust the position of the In-marker to
     skip any extra bars or count-in at the beginning of the Edit.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Set the In-marker Just Before the Song Start" />
-<figcaption aria-hidden="true">Set the In-marker Just Before the Song
-Start</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Set the In-marker Just Before the Song Start*
 
 1.  Set the Out-marker right after the end of the song. This allows you
     to control the exact length of the exported file. We recommend
     leaving a couple of extra milliseconds after the final fade.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Set the Out-marker Just After the Song Ending" />
-<figcaption aria-hidden="true">Set the Out-marker Just After the Song
-Ending</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Set the Out-marker Just After the Song Ending*
 
 1.  Select *Export \> Render to a file* from the Menu section. The
     *Render* dialog box appears.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Export Render Dialog Box" />
-<figcaption aria-hidden="true">Export Render Dialog Box</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Export Render Dialog Box*
 
 The above example shows the most common settings for exporting a WAV
 file. You can customize the file location and name if you want. Also,
@@ -10143,12 +9477,10 @@ Locating the Export on the Projects Tab
     the right. Unless you have changed the filename, your exported file
     will be there with the word "Export", and an export number appended.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="The Exported File on the Project Page Files List" />
-<figcaption aria-hidden="true">The Exported File on the Project Page
-Files List</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*The Exported File on the Project Page Files List*
 
 To locate the file in Finder or File Explorer on your computer, select
 the exported file and look at Properties. In Properties, click the *...*
@@ -10160,22 +9492,19 @@ Locating the Export in the Browser
 :   Open the Browser and go to the Files tab. Click the folder icon and
     select *Project folder*.
 
-<figure class="image" style="width: 128px">
-<img src="images/36----07.png" style="width: 100%"
-alt="Locate the Project folder from the Browser" />
-<figcaption aria-hidden="true">Locate the Project folder from the
-Browser</figcaption>
-</figure>
+
+![](images/36----07.png)
+
+*Locate the Project folder from the Browser*
 
 Double-click the folder named *Exported* and you will see your file. To
 located it in Finder or File Explorer, right-click and choose *Open the
 folder containing this file*.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="*Exported* Folder in the Browser" />
-<figcaption><em>Exported</em> Folder in the Browser</figcaption>
-</figure>
+
+![](images/missing.png)
+
+**Exported* Folder in the Browser*
 
 ### Exporting to an MP3 File
 
@@ -10188,21 +9517,19 @@ Add ID3/Vorbis Info
 :   With MP3 exports you can select this option to add metadata to the
     file.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Add ID3/Vorbis Info" />
-<figcaption aria-hidden="true">Add ID3/Vorbis Info</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Add ID3/Vorbis Info*
 
 To enter the metadata, click *Edit* to the right of the option. That
 gives you the *ID3/Vorbis Info* dialog box. Fill in any information you
 want to include in your MP3 and click *OK*.
 
-<figure class="image" style="width: 247px">
-<img src="images/36----10.png" style="width: 100%"
-alt="ID3/Vorbis Info Dialog Box" />
-<figcaption aria-hidden="true">ID3/Vorbis Info Dialog Box</figcaption>
-</figure>
+
+![](images/36----10.png)
+
+*ID3/Vorbis Info Dialog Box*
 
 This information is not required. So, if you don't care to include the
 information, leave the *Add ID3/Vorbis Info* deselected.
@@ -10213,11 +9540,10 @@ Quality
     a bit more complicated decoding. CBR stand for "Constant Bit-rate"
     and gives you slightly larger files that are encoded consistently.
 
-<figure class="image" style="width: 214px">
-<img src="images/36----15.png" style="width: 100%"
-alt="MP3 Export *Quality* Options" />
-<figcaption>MP3 Export <em>Quality</em> Options</figcaption>
-</figure>
+
+![](images/36----15.png)
+
+*MP3 Export *Quality* Options*
 
 With today's fast internet speeds, including for mobile users, we
 recommend choosing the maximum 320 KB/s CBR. Those will give you good
@@ -10241,32 +9567,29 @@ Format
 :   While exporting to WAV and MP3 files are the most common choices,
     Waveform supports several other file types:
 
-<figure class="image" style="width: 148px">
-<img src="images/36----11.png" style="width: 100%"
-alt="Export File Format Options" />
-<figcaption aria-hidden="true">Export File Format Options</figcaption>
-</figure>
+
+![](images/36----11.png)
+
+*Export File Format Options*
 
 Stereo
 :   For music it is most common to export to stereo files. If you
     deselect *Stereo* the file is exported as mono. You can use mono
     exports for voiceover files, fore example.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Export Stereo/Mono Selection" />
-<figcaption aria-hidden="true">Export Stereo/Mono Selection</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Export Stereo/Mono Selection*
 
 Remove Silence at Start/End
 :   This does, as it says. If there is excess silence before the song or
     if there is a long silence at the end, Waveform will take that out.
 
-<figure class="image" style="width: 214px">
-<img src="images/36----13.png" style="width: 100%"
-alt="File Export Options" />
-<figcaption aria-hidden="true">File Export Options</figcaption>
-</figure>
+
+![](images/36----13.png)
+
+*File Export Options*
 
 Dithering Enabled
 :   If you don't know anything about dithering, then leave this enabled
@@ -10303,11 +9626,10 @@ Normalize
     peak fills up the available bit depth. Most of the time you will
     leave this turned off.
 
-<figure class="image" style="width: 215px">
-<img src="images/36----14.png" style="width: 100%"
-alt="More File Export Options" />
-<figcaption aria-hidden="true">More File Export Options</figcaption>
-</figure>
+
+![](images/36----14.png)
+
+*More File Export Options*
 
 Adjust Level Based on RMS
 :   Adjusting the level based on RMS is a way to set the output to match
@@ -10362,11 +9684,10 @@ To open the Script Editor, go to the Settings tab, and select the
 Keyboard Shortcuts page. Enable *Show Script Editor* at the bottom right
 of the Keyboard Shortcuts page. The Script Editor will open.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="The Script Editor" />
-<figcaption aria-hidden="true">The Script Editor</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*The Script Editor*
 
 You can resize the height of the Script Editor by dragging the line that
 separates it from the keyboard shortcuts list. The Script Editor is a
@@ -10383,11 +9704,10 @@ To create a new macro, click *Add a new macro* on the Script Editor.
 This adds a new macro named "Untitled Macro" to the bottom of the
 keyboard shortcuts list under the Macros section.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Adding a New Macro" />
-<figcaption aria-hidden="true">Adding a New Macro</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Adding a New Macro*
 
 As soon as the new macro is created, the name defaults to *Untitled
 Macro* and is selected. Start typing to give it a suitable name.
@@ -10412,12 +9732,10 @@ through the three collections of actions. When you find an action you
 want to use, select it and the appropriate code will be inserted into
 the script.
 
-<figure class="image" style="width: 363px">
-<img src="images/37----03.png" style="width: 100%"
-alt="Selecting Actions from the Script Editor Right-click Menu" />
-<figcaption aria-hidden="true">Selecting Actions from the Script Editor
-Right-click Menu</figcaption>
-</figure>
+
+![](images/37----03.png)
+
+*Selecting Actions from the Script Editor Right-click Menu*
 
 -   *Actions \> Standard Shortcuts* includes all the built-in keyboard
     shortcuts shown on the Keyboard Shortcuts page.
@@ -10440,12 +9758,10 @@ There are several ways to run a macro:
     tab. All your custom macros appear there automatically. Select the
     one you want to run.
 
-<figure class="image" style="width: 219px">
-<img src="images/37----09.png" style="width: 100%"
-alt="Running Macros using *Run Script &gt; User Macros*" />
-<figcaption>Running Macros using <em>Run Script &gt; User
-Macros</em></figcaption>
-</figure>
+
+![](images/37----09.png)
+
+*Running Macros using *Run Script &gt; User Macros**
 
 1.  Add macros to the Custom Menu. At the bottom of the Keyboard
     Shortcuts page, click to enable *Show Script Tree Editor*. Then drag
@@ -10453,11 +9769,10 @@ Macros</em></figcaption>
     using drag and drop, add groups, and rename groups. Access the
     Custom Menu from the menu in the Edit: *Run Script \> Custom Menu*.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="The Script Tree Editor" />
-<figcaption aria-hidden="true">The Script Tree Editor</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*The Script Tree Editor*
 
 ### Javascript Programming
 
@@ -10466,22 +9781,20 @@ programming to the next level using the power of Javascript. The Script
 Editor allows you to program loops and conditions using Javascript
 syntax. It even provides color coding for the elements of the script.
 
-<figure class="image" style="width: 442px">
-<img src="images/37----04.png" style="width: 100%"
-alt="Javascript Macro Example" />
-<figcaption aria-hidden="true">Javascript Macro Example</figcaption>
-</figure>
+
+![](images/37----04.png)
+
+*Javascript Macro Example*
 
 **Note:** Waveform actions are exposed as methods using 'dot' notation.
 By that, we mean that they start with the word Waveform, then a dot,
 then the method. Following the method you can provide one or more
 parameter in parenthesis.
 
-<figure class="image" style="width: 468px">
-<img src="images/37----05.png" style="width: 100%"
-alt="Macro Actions &#39;dot&#39; Notation Syntax" />
-<figcaption>Macro Actions ‘dot’ Notation Syntax</figcaption>
-</figure>
+
+![](images/37----05.png)
+
+*Macro Actions &#39;dot&#39; Notation Syntax*
 
 ### Hover Tooltip
 
@@ -10492,12 +9805,10 @@ These tooltips give you key information when programming macros.
 Waveform's developers use this to give you meaningful clues about how
 each of the actions work.
 
-<figure class="image" style="width: 216px">
-<img src="images/37----08.png" style="width: 100%"
-alt="Hover Over an Action for a Tooltip" />
-<figcaption aria-hidden="true">Hover Over an Action for a
-Tooltip</figcaption>
-</figure>
+
+![](images/37----08.png)
+
+*Hover Over an Action for a Tooltip*
 
 In the above example, the the tooltip shows that the zoom action takes
 two double precision numeric parameters. The first is the x-proportion
@@ -10512,12 +9823,10 @@ so you need, to hit it twice to really get back to zero. However, you
 can create a macro that performs does the action twice, always returning
 the cursor to the start of the Edit.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="True Return-to-Zero Macro Example" />
-<figcaption aria-hidden="true">True Return-to-Zero Macro
-Example</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*True Return-to-Zero Macro Example*
 
 For example, you couldassign the RTZ macro to the Home key.
 
@@ -10530,11 +9839,10 @@ Clips* from Properties. If you do this frequently, you could do it with
 a single keyboard shortcut, for example assigning it to Cmd + G / Ctrl +
 G.
 
-<figure class="image" style="width: 331px">
-<img src="images/37----07.png" style="width: 100%"
-alt="Merge Clips Macro Assigned" />
-<figcaption aria-hidden="true">Merge Clips Macro Assigned</figcaption>
-</figure>
+
+![](images/37----07.png)
+
+*Merge Clips Macro Assigned*
 
 ### Importing and Exporting Macros
 
@@ -10543,19 +9851,17 @@ text directly in and out of the script editor. In addition, Waveform has
 dedicated buttons to import and export macro scripts as XML files with a
 `.Waveformscript` extension.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Script Input and Export Buttons" />
-<figcaption aria-hidden="true">Script Input and Export
-Buttons</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Script Input and Export Buttons*
 
 ### TSC Code Samples
 
 Waveform's engineers have supplied code samples of several macro scripts
 to get you started:
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code> 1 // Rename Clips From Track
  2 var tracks = Waveform.getSelectedEditElements (&#39;track&#39;);
@@ -10573,9 +9879,8 @@ to get you started:
 14    }
 15 }</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Reset Tracks Solo/Mute
 2 var tracks = Waveform.getEditElements (&#39;track&#39;);
@@ -10583,17 +9888,15 @@ to get you started:
 4 Waveform.setSoloIsolate (tracks, false);
 5 Waveform.setMute (tracks, false);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 //Next Active Automation Parameter
 2 var track = Waveform.getTrackFromSelectedObject();
 3 Waveform.changeActiveAutomationParameter (track, 1);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Insert Plugin with Preset
 2 var track = Waveform.getTrackFromSelectedObject();
@@ -10601,18 +9904,16 @@ to get you started:
 4 var preset = Waveform.getPresetFromLibrary (&quot;Massive All Souls&quot;);
 5 Waveform.setPluginPreset (plugin, preset);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Jump to tab 2
 2 var index = Waveform.getWindowTabIndex();
 3 var delta = 2 - index;
 4 Waveform.changeWindowTabIndex (delta);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Rename Selected Tracks
 2 var tracks = Waveform.getSelectedEditElements (&#39;track&#39;);
@@ -10621,21 +9922,19 @@ to get you started:
 5 Waveform.setName (tracks[2], &#39;Hats&#39;);
 6 // etc.</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Save Selected Plugins as Preset
 2 var plugins = Waveform.getSelectedEditElements (&#39;plugin&#39;);
 3 Waveform.saveObjectsAsPreset (plugins);</code></pre>
 
-</figure>
 
 ### My Code Samples
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
-<pre><code> 1 /* Park the In-Marker &amp; Out-Markers
+<pre><code> 1 /* Park the In-Marker & Out-Markers
  2 Parks the In-marker and Out-marker at Zero then Restores Cursor Position. I wrote th\
  3 is macro to help a KVR forum member find a quick way to hide the In-marker and Out-m\
  4 arker.
@@ -10647,9 +9946,8 @@ to get you started:
 10 Waveform.markOut();
 11 Waveform.setPosition (&#39;cursor&#39;, SavePosition);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code> 1 /* Search Plugins
  2 Opens the Browser to the Search tab, enables the Plugin searching while disabling se\
@@ -10662,25 +9960,22 @@ to get you started:
  9 Waveform.setSearchPanelText (&#39;&#39;);  // loads blank text so you can start typing the s\
 10 earch term right away</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Rename selected clips to &#39;Drums&#39;
 2 var clips = Waveform.getSelectedEditElements (&#39;clip&#39;);
 3 for (var i = 0; i &lt; clips.length; ++i)
 4     Waveform.setName (clips[i], &#39;Drums&#39;);</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Rename selected tracks to &#39;Drums&#39;
 2 var tracks = Waveform.getSelectedEditElements (&#39;track&#39;);
 3 for (var i = 0; i &lt; tracks.length; ++i)
 4     Waveform.setName (tracks[i], &#39;Drums&#39;);</code></pre>
 
-</figure>
 
 ### Moving On
 
@@ -10736,30 +10031,26 @@ Tracktion T7 used a new look with bolder clip colors and a choice of a
 light or dark background. Its UI featured a modern design, new text
 style, and subtle shading.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Tracktion T7&#39;s Bold New Look" />
-<figcaption>Tracktion T7’s Bold New Look</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Tracktion T7&#39;s Bold New Look*
 
 There are two new options in the Settings tab, General Behaviour page:
 
-<figure class="image" style="width: 468px">
-<img src="images/38----55.png" style="width: 100%"
-alt="Use Light Color Scheme &amp; Low Detail Options" />
-<figcaption aria-hidden="true">Use Light Color Scheme &amp; Low Detail
-Options</figcaption>
-</figure>
+
+![](images/38----55.png)
+
+*Use Light Color Scheme & Low Detail Options*
 
 Use Low-Contrast Interface
 :   Enable *Use Light Colour Scheme* for a bright and clean look for the
     background, timeline, and controls.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----58.png" style="width: 100%"
-alt="The New Light Colour Scheme" />
-<figcaption aria-hidden="true">The New Light Colour Scheme</figcaption>
-</figure>
+
+![](images/38----58.png)
+
+*The New Light Colour Scheme*
 
 Use Low-Detail Interface
 :   Enable *Use Low-Detail Interface* to eliminated gradient effects on
@@ -10778,40 +10069,36 @@ standard Controls Panel does while taking up a fraction of the screen
 space. Not only that, you can switch back and forth between the Toolbar
 and Controls Panel easily.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----02.png" style="width: 100%"
-alt="The New Compact Toolbar" />
-<figcaption aria-hidden="true">The New Compact Toolbar</figcaption>
-</figure>
+
+![](images/38----02.png)
+
+*The New Compact Toolbar*
 
 To open the full Controls Panel from the Toolbar, click the open icon at
 the far left.
 
-<figure class="image" style="width: 261px">
-<img src="images/38----04.png" style="width: 100%"
-alt="Click the Open Icon" />
-<figcaption aria-hidden="true">Click the Open Icon</figcaption>
-</figure>
+
+![](images/38----04.png)
+
+*Click the Open Icon*
 
 To shrink the Controls Panel down to the compact Toolbar, click the
 close icon at the top right of the Menu Section.
 
-<figure class="image" style="width: 273px">
-<img src="images/38----05.png" style="width: 100%"
-alt="Click the Close Icon" />
-<figcaption aria-hidden="true">Click the Close Icon</figcaption>
-</figure>
+
+![](images/38----05.png)
+
+*Click the Close Icon*
 
 The left side of the Toolbar includes icons to open and close the Menu
 and Properties sections along with dedicated Undo and Redo buttons.
 Also, all of the buttons from the Master section appear as icons on the
 Toolbar.
 
-<figure class="image" style="width: 378px">
-<img src="images/38----03.png" style="width: 100%"
-alt="The Toolbar Icons" />
-<figcaption aria-hidden="true">The Toolbar Icons</figcaption>
-</figure>
+
+![](images/38----03.png)
+
+*The Toolbar Icons*
 
 **Tip:** Hover your mouse pointer over any icon on the Toolbar and look
 at the rollover help in the upper right corner of the Waveform window to
@@ -10823,11 +10110,10 @@ In Tracktion, you often need access to Properties. With the compact
 Toolbar, the pop-out Properties panel closes every time you select a
 different object: clip, track, automation curve, or plugin.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----57.png" style="width: 100%"
-alt="Properties Lock Push-pin" />
-<figcaption aria-hidden="true">Properties Lock Push-pin</figcaption>
-</figure>
+
+![](images/38----57.png)
+
+*Properties Lock Push-pin*
 
 To keep Properties open you can lock it using the push-pin icon at the
 upper right. With it pinned, Properties will only close when you click
@@ -10838,12 +10124,11 @@ and open and close Properties manually.
 Properties lock push-pin under *Basic Actions \> Editing \> Lock
 properties panel*.
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Lock Properties Panel
 2 Tracktion.lockPropertiesPanel();</code></pre>
 
-</figure>
 
 ### Keyboard Shortcut to Toggle the Toolbar
 
@@ -10858,22 +10143,18 @@ how to set it up:
 5.  Right-click the editor and navigate to *Basic Actions \> Zooming \>
     Toggle between full and minimal controls panel*.
 
-<figure class="image" style="width: 353px">
-<img src="images/38----06.png" style="width: 100%"
-alt="Selecting the Toolbar Toggle Action" />
-<figcaption aria-hidden="true">Selecting the Toolbar Toggle
-Action</figcaption>
-</figure>
+
+![](images/38----06.png)
+
+*Selecting the Toolbar Toggle Action*
 
 1.  That's all there is to the macro. Now, assign it to a keyboard
     shortcut, such as *F11*.
 
-<figure class="image" style="width: 460px">
-<img src="images/38----07.png" style="width: 100%"
-alt="The Completed Toggle Controls Panel Size Macro" />
-<figcaption aria-hidden="true">The Completed Toggle Controls Panel Size
-Macro</figcaption>
-</figure>
+
+![](images/38----07.png)
+
+*The Completed Toggle Controls Panel Size Macro*
 
 **Note:** In the alternative key-mapping used in this book, *F11* is
 assigned to *Show/Hide Controls Panel*. You may find that toggling
@@ -10891,12 +10172,10 @@ Drag the Browser
 :   With the Browser open, drag the Browser open/close button to the top
     edge, right edge, or left edge of the screen and drop it.
 
-<figure class="image" style="width: 265px">
-<img src="images/38----09.png" style="width: 100%"
-alt="Drag Open/Close Move the Browser Right, Left, or Top" />
-<figcaption aria-hidden="true">Drag Open/Close Move the Browser Right,
-Left, or Top</figcaption>
-</figure>
+
+![](images/38----09.png)
+
+*Drag Open/Close Move the Browser Right, Left, or Top*
 
 From the Settings Tab
 :   Alternatively, you can configure Browser position as global
@@ -10904,12 +10183,10 @@ From the Settings Tab
     the *Side Panel Position* option and choose from *Left*, *Right*, or
     *Top*.
 
-<figure class="image" style="width: 458px">
-<img src="images/38----08.png" style="width: 100%"
-alt="Settings Tab, General Behaviour - Side Panel Position Setting" />
-<figcaption aria-hidden="true">Settings Tab, General Behaviour - Side
-Panel Position Setting</figcaption>
-</figure>
+
+![](images/38----08.png)
+
+*Settings Tab, General Behaviour - Side Panel Position Setting*
 
 ### Multiple Browser Panes
 
@@ -10917,63 +10194,56 @@ With T7 it became possible to have multiple views into the Browser at
 the same time. To add a Browser pane, click the tiny *+* icon at the top
 right.
 
-<figure class="image" style="width: 190px">
-<img src="images/38----10.png" style="width: 100%"
-alt="Click the Plus to Add a Browser Pane" />
-<figcaption aria-hidden="true">Click the Plus to Add a Browser
-Pane</figcaption>
-</figure>
+
+![](images/38----10.png)
+
+*Click the Plus to Add a Browser Pane*
 
 When you have multiple panes, each pane has a drop-down menu at the top
 to choose the Browser view: Files, Tracks, Search, Notification,
 Markers, or Clipboard.
 
-<figure class="image" style="width: 142px">
-<img src="images/38----11.png" style="width: 100%"
-alt="Choosing the View" />
-<figcaption aria-hidden="true">Choosing the View</figcaption>
-</figure>
+
+![](images/38----11.png)
+
+*Choosing the View*
 
 You can open as many Browser panes as you want. You may want to have one
 pane showing your Files and another set to Search by plugins.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----12.png" style="width: 100%"
-alt="My Setup With Two Pains" />
-<figcaption aria-hidden="true">My Setup With Two Pains</figcaption>
-</figure>
+
+![](images/38----12.png)
+
+*My Setup With Two Pains*
 
 The above image above shows the Browser at the top.
 
 To close a Browser pane, click the small *X* in the upper right.
 
-<figure class="image" style="width: 141px">
-<img src="images/38----13.png" style="width: 100%"
-alt="Click *X* to Close a Browser Pane" />
-<figcaption>Click <em>X</em> to Close a Browser Pane</figcaption>
-</figure>
+
+![](images/38----13.png)
+
+*Click *X* to Close a Browser Pane*
 
 ### Synchronized Previews
 
 If you have multiple Browser views open and focused on loop files, you
 can audition the loops against your song synced to the Edit tempo.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----27.png" style="width: 100%"
-alt="Multiple Browser Preview" />
-<figcaption aria-hidden="true">Multiple Browser Preview</figcaption>
-</figure>
+
+![](images/38----27.png)
+
+*Multiple Browser Preview*
 
 Since Waveform allows multiple Browser panes, you can start previews for
 several loops at the same time. The Browser preview options have been
 updated with this in mind. Click the preview options button to open the
 selections.
 
-<figure class="image" style="width: 208px">
-<img src="images/38----28.png" style="width: 100%"
-alt="Browser Preview Options" />
-<figcaption aria-hidden="true">Browser Preview Options</figcaption>
-</figure>
+
+![](images/38----28.png)
+
+*Browser Preview Options*
 
 Play All
 :   This is a new option to start the preview of all selected loops
@@ -11006,12 +10276,10 @@ Shift modifier causes all the loops to be included in the drag. Next,
 drop the all the loops and you are presented with a list of options.
 Select how you would like the clips to be added to the Edit.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Multiple Clip Shift-drag Options" />
-<figcaption aria-hidden="true">Multiple Clip Shift-drag
-Options</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Multiple Clip Shift-drag Options*
 
 **Video Clip:** This [video tutorial](https://youtu.be/KEVGBgm9U28)
 demonstrates this feature but was created before the Options menu was
@@ -11024,12 +10292,10 @@ out. Hold down Shift-Opt / Shift-Alt and drag a selection over the
 arrangement. As you drag, a magnifier loop icon appears. When you let
 go, you are zoomed in on that area of the screen.
 
-<figure class="image" style="width: 283px">
-<img src="images/38----14.png" style="width: 100%"
-alt="Dragging a Selection with the Zoom Tool" />
-<figcaption aria-hidden="true">Dragging a Selection with the Zoom
-Tool</figcaption>
-</figure>
+
+![](images/38----14.png)
+
+*Dragging a Selection with the Zoom Tool*
 
 The zoom tool is multilevel. Zoom in several times then again hold
 Shift-Opt / Shift-Alt and click to zoom back out. Each click steps you
@@ -11041,26 +10307,22 @@ actions are found at *Basic Actions \> Zooming \> undo mouse
 select+zoom* and *Basic Actions \> Zooming \> redo mouse select+zoom*
 from the Script Editor.
 
-<figure class="image" style="width: 366px">
-<img src="images/38----15.png" style="width: 100%"
-alt="Zoom Tool Undo/Redo Macro Actions" />
-<figcaption aria-hidden="true">Zoom Tool Undo/Redo Macro
-Actions</figcaption>
-</figure>
 
-<figure class="code" dir="ltr">
+![](images/38----15.png)
+
+*Zoom Tool Undo/Redo Macro Actions*
+
+
 <div class="highlight">
 <pre><code>1 // Undo Zoom
 2 Tracktion.undoSelectZoom();</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Redo Zoom
 2 Tracktion.redoSelectZoom();</code></pre>
 
-</figure>
 
 ### Project Tab - Three Column View
 
@@ -11069,27 +10331,23 @@ columns represent the Edit list, assets pool, and exported files. You
 can choose which columns to have on-screen using the *View Options*
 selector at the top right.
 
-<figure class="image" style="width: 175px">
-<img src="images/38----16.png" style="width: 100%"
-alt="Project Tab View Options Selector " />
-<figcaption>Project Tab View Options Selector</figcaption>
-</figure>
+
+![](images/38----16.png)
+
+*Project Tab View Options Selector *
 
 If you prefer the long single list from earlier version of Tracktion,
 choose *View as single list* from the *View Options* selector.
 
-<figure class="image" style="width: 161px">
-<img src="images/38----17.png" style="width: 100%"
-alt="Selecting the Classic Single List View" />
-<figcaption aria-hidden="true">Selecting the Classic Single List
-View</figcaption>
-</figure>
 
-<figure class="image" style="width: 406px">
-<img src="images/38----18.png" style="width: 100%"
-alt="Project Tab Two Column View" />
-<figcaption aria-hidden="true">Project Tab Two Column View</figcaption>
-</figure>
+![](images/38----17.png)
+
+*Selecting the Classic Single List View*
+
+
+![](images/38----18.png)
+
+*Project Tab Two Column View*
 
 ### Project Tab - Edit Previews
 
@@ -11100,42 +10358,38 @@ updates it periodically. You don't need to do anything at all. Click the
 thumbnail to play the preview and drag the play cursor around to hear
 different parts of the song.
 
-<figure class="image" style="width: 301px">
-<img src="images/38----19.png" style="width: 100%"
-alt="Edit Preview Thumbnail" />
-<figcaption aria-hidden="true">Edit Preview Thumbnail</figcaption>
-</figure>
+
+![](images/38----19.png)
+
+*Edit Preview Thumbnail*
 
 The *Share* button to the right of the preview thumbnail gives you two
 ways to share the Edit.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Preview Share Button Options" />
-<figcaption aria-hidden="true">Preview Share Button Options</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Preview Share Button Options*
 
 *Share as archive of this edit* takes you directly to the *Create
 Archive* dialog box. From here you can export the Edit as a project
 bundled with with all necessary assets to load back in to Tracktion on
 another computer.
 
-<figure class="image" style="width: 141px">
-<img src="images/38----21.png" style="width: 100%"
-alt="Create Archive Dialog Box" />
-<figcaption aria-hidden="true">Create Archive Dialog Box</figcaption>
-</figure>
+
+![](images/38----21.png)
+
+*Create Archive Dialog Box*
 
 The other option on the *Share* button is *Share a preview of this
 edit*. This simply locates the preview audio file on your file system.
 From here you can do what you want with it. It's in the Ogg Vorbis
 format.
 
-<figure class="image" style="width: 467px">
-<img src="images/38----22.png" style="width: 100%"
-alt="Share Preview Option" />
-<figcaption aria-hidden="true">Share Preview Option</figcaption>
-</figure>
+
+![](images/38----22.png)
+
+*Share Preview Option*
 
 **Note:** Don't drag, move, or erase the preview file. You need to leave
 it in this location for the preview to work on the Project page. If you
@@ -11156,12 +10410,10 @@ In-marker and Out-marker. In the past you always needed to set both
 separately. Starting with T7, there is now a fast way to "draw" in the
 range between the In-marker and Out-marker.
 
-<figure class="image" style="width: 297px">
-<img src="images/38----29.png" style="width: 100%"
-alt="Double-click Drag to Set In/Out Markers" />
-<figcaption aria-hidden="true">Double-click Drag to Set In/Out
-Markers</figcaption>
-</figure>
+
+![](images/38----29.png)
+
+*Double-click Drag to Set In/Out Markers*
 
 Double-click on the Timeline and start dragging right. The double-click
 positions the In-marker at the starting point. As you drag right, the
@@ -11187,11 +10439,10 @@ available anytime you have a panel hidden.
 *Automatically hide and show panels* in the Settings tab, General
 Behaviour page.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----56.png" style="width: 100%"
-alt="Turning off Auto Show Panels" />
-<figcaption aria-hidden="true">Turning off Auto Show Panels</figcaption>
-</figure>
+
+![](images/38----56.png)
+
+*Turning off Auto Show Panels*
 
 ### Visual Plugin Selector
 
@@ -11214,29 +10465,25 @@ reside on the same track.
 
 Next, click *Create Group Clip* in Properties.
 
-<figure class="image" style="width: 167px">
-<img src="images/38----31.png" style="width: 100%"
-alt="Click Create *Group Clip* in Properties" />
-<figcaption>Click Create <em>Group Clip</em> in Properties</figcaption>
-</figure>
+
+![](images/38----31.png)
+
+*Click Create *Group Clip* in Properties*
 
 Notice that the resulting clip has a "Group" label and icon on the lower
 left which indicates the number of clips it contains. It also has a
 simplified header.
 
-<figure class="image" style="width: 318px">
-<img src="images/38----32.png" style="width: 100%" alt="A Group Clip" />
-<figcaption aria-hidden="true">A Group Clip</figcaption>
-</figure>
+
+![](images/38----32.png) *A Group Clip*
 
 To ungroup the clip back to the original state, select it and click
 *Ungroup* in Properties.
 
-<figure class="image" style="width: 132px">
-<img src="images/38----33.png" style="width: 100%"
-alt="Click Ungroup in Properties" />
-<figcaption aria-hidden="true">Click Ungroup in Properties</figcaption>
-</figure>
+
+![](images/38----33.png)
+
+*Click Ungroup in Properties*
 
 If you like, you can create a macro and assign *Group Clips* and
 *Ungroup* to keyboard shortcuts. In the Script Editor, locate the
@@ -11245,19 +10492,17 @@ actions under *Basic Actions \> Editing \> Group selected clips* and
 
 Here is the code:
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Group Clips Macro
 2 Tracktion.groupSelectedClips();</code></pre>
 
-</figure>
 
-<figure class="code" dir="ltr">
+
 <div class="highlight">
 <pre><code>1 // Ungroup Clips Macro
 2 Tracktion.ungroupSelectedClips();</code></pre>
 
-</figure>
 
 Group Clips can be useful when working with beats created from sliced up
 audio. You can treat the Group Clip as a single single clip making move
@@ -11275,42 +10520,37 @@ To create a linked clip, drag the *Linked Clip* handle from the clip
 header. As you drag, you are dragging a copy referenced back to the
 source clip.
 
-<figure class="image" style="width: 224px">
-<img src="images/38----35.png" style="width: 100%"
-alt="Linked Clip Handle" />
-<figcaption aria-hidden="true">Linked Clip Handle</figcaption>
-</figure>
+
+![](images/38----35.png)
+
+*Linked Clip Handle*
 
 In the following image, we have dragged over a linked copy of an audio
 file. Notice that the lower left of each clip shows a "link" icon
 indicating that this is a linked clip.
 
-<figure class="image" style="width: 28px">
-<img src="images/missing.png" style="width: 100%"
-alt="Linked Audio Clips" />
-<figcaption aria-hidden="true">Linked Audio Clips</figcaption>
-</figure>
+
+![](images/missing.png)
+
+*Linked Audio Clips*
 
 To test the link, we have reversed the audio on the first clip. Since
 this changes the underlying file, the second clip is also reversed.
 
-<figure class="image" style="width: 467px">
-<img src="images/38----37.png" style="width: 100%"
-alt="Reversed Linked Audio Clips" />
-<figcaption aria-hidden="true">Reversed Linked Audio Clips</figcaption>
-</figure>
+
+![](images/38----37.png)
+
+*Reversed Linked Audio Clips*
 
 Non-destructive edits like splits and fades don't affect the linked
 copy. However, anything that affects the underlying file will. For other
 examples of this type of edit, select and audio clip then in Properties
 open *View Source Info \> Edit Audio File \> Basic Editing Operations*.
 
-<figure class="image" style="width: 248px">
-<img src="images/38----38.png" style="width: 100%"
-alt="Basic Audio Editing Operations" />
-<figcaption aria-hidden="true">Basic Audio Editing
-Operations</figcaption>
-</figure>
+
+![](images/38----38.png)
+
+*Basic Audio Editing Operations*
 
 From this dialog you can perform several kinds of edits to the
 underlying file. These operations will affect all linked copies as well
@@ -11321,23 +10561,19 @@ to one of the linked clips are reflected to all the copies. This can be
 useful when creating a beat that is used many places in a song. If you
 update one linked copy, they all get revised.
 
-<figure class="image" style="width: 277px">
-<img src="images/38----39.png" style="width: 100%"
-alt="Linked MIDI Clips on Separate Tracks" />
-<figcaption aria-hidden="true">Linked MIDI Clips on Separate
-Tracks</figcaption>
-</figure>
+
+![](images/38----39.png)
+
+*Linked MIDI Clips on Separate Tracks*
 
 While you could so something similar with looped clips, looped clips are
 a series of continuous repeats on a single track. Linked clips appear as
 separate clips and can even be placed on separate tracks.
 
-<figure class="image" style="width: 379px">
-<img src="images/38----40.png" style="width: 100%"
-alt="Linked Step Clips Green Handle" />
-<figcaption aria-hidden="true">Linked Step Clips Green
-Handle</figcaption>
-</figure>
+
+![](images/38----40.png)
+
+*Linked Step Clips Green Handle*
 
 Step clips can also be copied using the *Linked Clips* handle.
 
@@ -11358,83 +10594,64 @@ In-marker and the Out-marker using a new feature located in Properties.
 2.  Then, set the In-marker and Out-marker over the range to which you
     want to apply the pattern.
 
-<figure class="image" style="width: 423px">
-<img src="images/38----41.png" style="width: 100%"
-alt="Volume Automation Between In-marker and Out-marker" />
-<figcaption aria-hidden="true">Volume Automation Between In-marker and
-Out-marker</figcaption>
-</figure>
+
+![](images/38----41.png)
+
+*Volume Automation Between In-marker and Out-marker*
 
 1.  Select the automation curve, then in Properties click *Create
     Pattern Between the Marked Region*.
 
-<figure class="image" style="width: 282px">
-<img src="images/38----42.png" style="width: 100%"
-alt="*Create Pattern Between the Marked Region*" />
-<figcaption><em>Create Pattern Between the Marked
-Region</em></figcaption>
-</figure>
+
+![](images/38----42.png)
+
+**Create Pattern Between the Marked Region**
 
 1.  Next, choose from the various pattern shape options. For this
     example we chose *Triangle*.
 
-<figure class="image" style="width: 252px">
-<img src="images/38----43.png" style="width: 100%"
-alt="Select the Pattern Shape" />
-<figcaption aria-hidden="true">Select the Pattern Shape</figcaption>
-</figure>
+
+![](images/38----43.png)
+
+*Select the Pattern Shape*
 
 1.  Choose a note division for the pattern or number of repeats. In
     typical Waveform fashion, we chose *1/2 beat* in order to repeat the
     pattern every 1/8th note.
 
-<figure class="image" style="width: 75px">
-<img src="images/38----44.png" style="width: 100%"
-alt="Select Beat Division or Repetitions" />
-<figcaption aria-hidden="true">Select Beat Division or
-Repetitions</figcaption>
-</figure>
+
+![](images/38----44.png)
+
+*Select Beat Division or Repetitions*
 
 Here is the resulting automation.
 
-<figure class="image" style="width: 403px">
-<img src="images/38----45.png" style="width: 100%"
-alt="Repeating Triangle Automation" />
-<figcaption aria-hidden="true">Repeating Triangle
-Automation</figcaption>
-</figure>
+
+![](images/38----45.png)
+
+*Repeating Triangle Automation*
 
 1.  Adjust the curve using the *Displace Curve* and *Scale Curve* drag
     controls or by editing the automation points in the usual way.
 
-<figure class="image" style="width: 271px">
-<img src="images/38----50.png" style="width: 100%"
-alt="Displace and Scale Curve Controls" />
-<figcaption aria-hidden="true">Displace and Scale Curve
-Controls</figcaption>
-</figure>
+
+![](images/38----50.png)
+
+*Displace and Scale Curve Controls*
 
 Here are examples of the other automation pattern shapes:
 
-<figure class="image" style="width: 259px">
-<img src="images/38----46.png" style="width: 100%" alt="Sine Wave" />
-<figcaption aria-hidden="true">Sine Wave</figcaption>
-</figure>
 
-<figure class="image" style="width: 259px">
-<img src="images/38----47.png" style="width: 100%" alt="Square Wave" />
-<figcaption aria-hidden="true">Square Wave</figcaption>
-</figure>
+![](images/38----46.png) *Sine Wave*
 
-<figure class="image" style="width: 259px">
-<img src="images/38----48.png" style="width: 100%" alt="Ramp Up" />
-<figcaption aria-hidden="true">Ramp Up</figcaption>
-</figure>
 
-<figure class="image" style="width: 258px">
-<img src="images/38----49.png" style="width: 100%" alt="Ramp Down" />
-<figcaption aria-hidden="true">Ramp Down</figcaption>
-</figure>
+![](images/38----47.png) *Square Wave*
+
+
+![](images/38----48.png) *Ramp Up*
+
+
+![](images/38----49.png) *Ramp Down*
 
 ### Automation Ramps
 
@@ -11449,43 +10666,36 @@ Automation Ramps are best explained with an example:
 1.  Set the In-marker and Out-marker over a segment of automation you
     would like to ramp in.
 
-<figure class="image" style="width: 467px">
-<img src="images/38----59.png" style="width: 100%"
-alt="Selected Region of an Automation Pattern" />
-<figcaption aria-hidden="true">Selected Region of an Automation
-Pattern</figcaption>
-</figure>
+
+![](images/38----59.png)
+
+*Selected Region of an Automation Pattern*
 
 1.  Click on the automation curve to select it.
 2.  In Properties, click *Ramp from the start of Marked Region* to
     enable the ramp behavior.
 
-<figure class="image" style="width: 464px">
-<img src="images/38----60.png" style="width: 100%"
-alt="Enable *Ramp from the start of Marked Region*" />
-<figcaption>Enable <em>Ramp from the start of Marked
-Region</em></figcaption>
-</figure>
+
+![](images/38----60.png)
+
+*Enable *Ramp from the start of Marked Region**
 
 1.  In Properties, manipulate the *Displace Curve* and *Scale Curve*
     sliders. Notice how these affect the left side of the curve allowing
     you to fade in the automation pattern.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----61.png" style="width: 100%"
-alt="Taper the Curve using *Displace Curve* and *Scale Curve* Sliders" />
-<figcaption>Taper the Curve using <em>Displace Curve</em> and <em>Scale
-Curve</em> Sliders</figcaption>
-</figure>
+
+![](images/38----61.png)
+
+*Taper the Curve using *Displace Curve* and *Scale Curve* Sliders*
 
 The companion *Ramp from the end of the Marked Region* allows you to
 taper automation down.
 
-<figure class="image" style="width: 467px">
-<img src="images/38----62.png" style="width: 100%"
-alt="*Ramp from the end of the Marked Region*" />
-<figcaption><em>Ramp from the end of the Marked Region</em></figcaption>
-</figure>
+
+![](images/38----62.png)
+
+**Ramp from the end of the Marked Region**
 
 These new features are easy to miss at first glance, but they provide
 tremendous creative potential when programming automation.
@@ -11507,11 +10717,10 @@ Plugins that support a sidechain input will now have a side chain
 assignment list at the upper left in the plugin header. Simply pick
 which track you want to route to the sidechain.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----51.png" style="width: 100%"
-alt="Selecting a Sidechain Input" />
-<figcaption aria-hidden="true">Selecting a Sidechain Input</figcaption>
-</figure>
+
+![](images/38----51.png)
+
+*Selecting a Sidechain Input*
 
 In the above example, we have routed the kick track to the sidechain
 input of a gate on the bass track. It's a common trick to lock the bass
@@ -11528,33 +10737,28 @@ you directly to the page and feature on the Setup tab needed to complete
 the task. The tasks are designed to streamline setup and get new users
 configured and running quickly.
 
-<figure class="image" style="width: 129px">
-<img src="images/38----52.png" style="width: 100%"
-alt="First Run Setup Progress Panel" />
-<figcaption aria-hidden="true">First Run Setup Progress
-Panel</figcaption>
-</figure>
+
+![](images/38----52.png)
+
+*First Run Setup Progress Panel*
 
 If you close the panel and wonder how to get it back. Navigate to *Help
 \> Show First Run Setup*.
 
-<figure class="image" style="width: 186px">
-<img src="images/38----53.png" style="width: 100%"
-alt="Turning First Run Setup On" />
-<figcaption aria-hidden="true">Turning First Run Setup On</figcaption>
-</figure>
+
+![](images/38----53.png)
+
+*Turning First Run Setup On*
 
 ### Scroll Behaviour
 
 Starting with T7 scroll behaviour options are consolidated on the
 Options menu into a new submenu: *Scroll Behaviour.*
 
-<figure class="image" style="width: 339px">
-<img src="images/38----54.png" style="width: 100%"
-alt="Options &gt; Scroll Behaviour" />
-<figcaption aria-hidden="true">Options &gt; Scroll
-Behaviour</figcaption>
-</figure>
+
+![](images/38----54.png)
+
+*Options &gt; Scroll Behaviour*
 
 The Scroll Behaviour menu features the new default option *Scroll with
 playback*. Here is a rundown of what each options does:
@@ -11605,11 +10809,10 @@ Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/T
 The series covers all the essentials of creating effects chains as well
 as using racks to route multi-output virtual instruments to different
 
-<figure class="image" style="width: 468px">
-<img src="images/38----63.png" style="width: 100%"
-alt="New Collapsable Panels " />
-<figcaption>New Collapsable Panels</figcaption>
-</figure>
+
+![](images/38----63.png)
+
+*New Collapsable Panels *
 
 We covered that in the Groove 3 series [Tracktion T7 Update
 Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/Tracktion-T7-Update-Explained?itemid=10016).
@@ -11635,42 +10838,35 @@ To use CloudBounce, first export your Edit in the normal way using
 the Projects tab and select the exported file from the *Exported
 Audio/MIDI* list.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----64.png" style="width: 100%"
-alt="Select the Exported File on the Projects Tab" />
-<figcaption aria-hidden="true">Select the Exported File on the Projects
-Tab</figcaption>
-</figure>
+
+![](images/38----64.png)
+
+*Select the Exported File on the Projects Tab*
 
 With the file selected, you see the waveform and other controls in
 Properties. This is where you find the button *Master With CloudBounce*.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----65.png" style="width: 100%"
-alt="In Properties, Click *Master with CloudBounce*" />
-<figcaption>In Properties, Click <em>Master with
-CloudBounce</em></figcaption>
-</figure>
+
+![](images/38----65.png)
+
+*In Properties, Click *Master with CloudBounce**
 
 Click *Master With CloudBounce* to upload the exported file to the
 service.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----66.png" style="width: 100%"
-alt="File Uploading to CloudBounce" />
-<figcaption aria-hidden="true">File Uploading to
-CloudBounce</figcaption>
-</figure>
+
+![](images/38----66.png)
+
+*File Uploading to CloudBounce*
 
 When the upload is complete, CloudBounce immediately runs the file
 through its machine listening and mastering processors, and creates a
 45-second preview.
 
-<figure class="image" style="width: 468px">
-<img src="images/38----67.png" style="width: 100%"
-alt="Audition the Mastered File" />
-<figcaption aria-hidden="true">Audition the Mastered File</figcaption>
-</figure>
+
+![](images/38----67.png)
+
+*Audition the Mastered File*
 
 Click *play* to listen to the Preview. If you like the results, login or
 sign up and select a payment option or subscription plan. You can also
@@ -11706,21 +10902,18 @@ To open the window into the Visual Plugin selector, right-click on the
 Plugin object. You will see all your plugins represented by thumbnail
 images along with the name.
 
-<figure class="image" style="width: 312px">
-<img src="images/39----01.png" style="width: 100%"
-alt="Right-click to Open the Visual Plugin Selector" />
-<figcaption aria-hidden="true">Right-click to Open the Visual Plugin
-Selector</figcaption>
-</figure>
+
+![](images/39----01.png)
+
+*Right-click to Open the Visual Plugin Selector*
 
 **Note:** If all you see are a lot of question marks, then read on; we
 will explain how to scan your plugins to capture thumbnails in a bit.
 
-<figure class="image" style="width: 447px">
-<img src="images/39----02.png" style="width: 100%"
-alt="Visual Plugin Selector" />
-<figcaption aria-hidden="true">Visual Plugin Selector</figcaption>
-</figure>
+
+![](images/39----02.png)
+
+*Visual Plugin Selector*
 
 From here you can scroll through all your plugins. When you find one you
 want to use, drag it and the window will close but continue dragging.
@@ -11729,12 +10922,10 @@ Now drop it on a track in the normal way.
 The Visual Plugin selector window offers just few controls to make
 finding the right plugin more simple.
 
-<figure class="image" style="width: 468px">
-<img src="images/39----03.png" style="width: 100%"
-alt="Visual Plugin Selector Controls" />
-<figcaption aria-hidden="true">Visual Plugin Selector
-Controls</figcaption>
-</figure>
+
+![](images/39----03.png)
+
+*Visual Plugin Selector Controls*
 
 1.  After opening the Visual Plugin selector, start typing in search
     characters to filter the list.
@@ -11746,11 +10937,10 @@ Controls</figcaption>
     transparent image of the plugin which you can drop wherever you want
     to use it.
 
-<figure class="image" style="width: 357px">
-<img src="images/39----04.png" style="width: 100%"
-alt="Dragging a Plugin" />
-<figcaption aria-hidden="true">Dragging a Plugin</figcaption>
-</figure>
+
+![](images/39----04.png)
+
+*Dragging a Plugin*
 
 ### Determining Plugin Technology
 
@@ -11759,21 +10949,16 @@ the upper left corner. This indicates which interface technology is used
 by that plugin: AU, VST, or VST3. This helps you pick from plugin
 thumbnails that otherwise look the same.
 
-<figure class="image" style="width: 462px">
-<img src="images/39----10.png" style="width: 100%"
-alt="Audio Units Icon" />
-<figcaption aria-hidden="true">Audio Units Icon</figcaption>
-</figure>
 
-<figure class="image" style="width: 462px">
-<img src="images/39----11.png" style="width: 100%" alt="VST Icon" />
-<figcaption aria-hidden="true">VST Icon</figcaption>
-</figure>
+![](images/39----10.png)
 
-<figure class="image" style="width: 461px">
-<img src="images/39----12.png" style="width: 100%" alt="VST3 Icon" />
-<figcaption aria-hidden="true">VST3 Icon</figcaption>
-</figure>
+*Audio Units Icon*
+
+
+![](images/39----11.png) *VST Icon*
+
+
+![](images/39----12.png) *VST3 Icon*
 
 These are the same icons are used in the Browser Search tab to
 differentiate the plugin technology.
@@ -11786,11 +10971,10 @@ and update the thumbnail image. If you want more interesting thumbnails,
 use this to capture the plugin in action with the meters moving or with
 an interesting EQ curve.
 
-<figure class="image" style="width: 289px">
-<img src="images/39----09.png" style="width: 100%"
-alt="Customize a Plugin Thumbnail" />
-<figcaption aria-hidden="true">Customize a Plugin Thumbnail</figcaption>
-</figure>
+
+![](images/39----09.png)
+
+*Customize a Plugin Thumbnail*
 
 ### Scanning to Capture Thumbnails
 
@@ -11803,22 +10987,20 @@ If you are you want all of them populated with images right away, you
 can! Locate the *Scan for plugin thumbnails* options on the *Settings
 tab, Plugins page*.
 
-<figure class="image" style="width: 252px">
-<img src="images/39----05.png" style="width: 100%"
-alt="Capture Thumbnails Options" />
-<figcaption aria-hidden="true">Capture Thumbnails Options</figcaption>
-</figure>
+
+![](images/39----05.png)
+
+*Capture Thumbnails Options*
 
 There are three options: You can *scan all plugins*, *scan for new
 plugins* (those without thumbnails), or *scan from a selection* in the
 list of installed plugins. When you first start with a new Waveform
 installation you probably want to use *Scan for all plugins*.
 
-<figure class="image" style="width: 275px">
-<img src="images/39----06.png" style="width: 100%"
-alt="Thumbnail Scan Progress" />
-<figcaption aria-hidden="true">Thumbnail Scan Progress</figcaption>
-</figure>
+
+![](images/39----06.png)
+
+*Thumbnail Scan Progress*
 
 ### Opening Visual Plugin Selector with a Shortcut
 
@@ -11827,19 +11009,17 @@ it create a new macro then right-click on the script editor on the
 Settings tab, Keyboard Shortcuts page. Navigate to *Advanced Actions \>
 Plugins \> Show or hide the plugin selector page*.
 
-<figure class="image" style="width: 421px">
-<img src="images/39----07.png" style="width: 100%"
-alt="Action to Open the Selector" />
-<figcaption aria-hidden="true">Action to Open the Selector</figcaption>
-</figure>
+
+![](images/39----07.png)
+
+*Action to Open the Selector*
 
 That adds the necessary code to the macro.
 
-<figure class="image" style="width: 468px">
-<img src="images/39----08.png" style="width: 100%"
-alt="The Completed Macro" />
-<figcaption aria-hidden="true">The Completed Macro</figcaption>
-</figure>
+
+![](images/39----08.png)
+
+*The Completed Macro*
 
 Assign a keyboard combination that makes sense. In this example, we have
 used Option + F11 / Alt + F11.
@@ -11862,22 +11042,20 @@ mixer section of any track. You either drag it to the top of the track
 then assign it to a parameter later, or drag it directly to any plugin
 and choose the parameter to modulate right away.
 
-<figure class="image" style="width: 468px">
-<img src="images/40----01.png" style="width: 100%"
-alt="Track LFO Creator Object" />
-<figcaption aria-hidden="true">Track LFO Creator Object</figcaption>
-</figure>
+
+![](images/40----01.png)
+
+*Track LFO Creator Object*
 
 You can assign as many LFOs to a track as you want. The LFO objects
 appear above the plugins for the track. The shape of the LFO is
 indicated on the object and you can choose from several colors in
 Properties.
 
-<figure class="image" style="width: 425px">
-<img src="images/40----02.png" style="width: 100%"
-alt="Track LFOs on a Track" />
-<figcaption aria-hidden="true">Track LFOs on a Track</figcaption>
-</figure>
+
+![](images/40----02.png)
+
+*Track LFOs on a Track*
 
 ### Track LFO Properties
 
@@ -11885,52 +11063,47 @@ To control how a track LFO behaves and looks, select the LFO then adjust
 the parameters in Properties. Properties also lists what parameters are
 being modulated.
 
-<figure class="image" style="width: 468px">
-<img src="images/40----03.png" style="width: 100%"
-alt="Track LFO Properties" />
-<figcaption aria-hidden="true">Track LFO Properties</figcaption>
-</figure>
+
+![](images/40----03.png)
+
+*Track LFO Properties*
 
 To choose and LFO shape, select the LFO then click *Wave* in Properties
 and choose one of the five shapes: Sine, Triangle, Saw Up, Saw Down, or
 Square. The shape will be represented in Properties and on the thumbnail
 image on the LFO object.
 
-<figure class="image" style="width: 109px">
-<img src="images/40----04.png" style="width: 100%"
-alt="Track LFO Shapes" />
-<figcaption aria-hidden="true">Track LFO Shapes</figcaption>
-</figure>
+
+![](images/40----04.png)
+
+*Track LFO Shapes*
 
 With the shape selected you can choose how to control the modulation
 speed by clicking Sync and then choosing *Time* or *Beat*. If you choose
 time adjust the speed by dragging the *Frequency* slider left or right,
 or double click *Frequency* and type in a value in Hz.
 
-<figure class="image" style="width: 82px">
-<img src="images/40----05.png" style="width: 100%"
-alt="Track LFO Sync Options" />
-<figcaption aria-hidden="true">Track LFO Sync Options</figcaption>
-</figure>
+
+![](images/40----05.png)
+
+*Track LFO Sync Options*
 
 If you choose Beat, then the Beat divisions menu appears. Click it and
 select one of the musical divisions.
 
-<figure class="image" style="width: 103px">
-<img src="images/40----06.png" style="width: 100%"
-alt="Beat Sync Musical Divisions" />
-<figcaption aria-hidden="true">Beat Sync Musical Divisions</figcaption>
-</figure>
+
+![](images/40----06.png)
+
+*Beat Sync Musical Divisions*
 
 In addition to the speed you can adjust the *Intensity*, *Phase*, and
 *Offset* using additional parameters. Also of the are useful but I find
 find *Intensity* to be the most essential.
 
-<figure class="image" style="width: 173px">
-<img src="images/40----07.png" style="width: 100%"
-alt="Time Sync Properties" />
-<figcaption aria-hidden="true">Time Sync Properties</figcaption>
-</figure>
+
+![](images/40----07.png)
+
+*Time Sync Properties*
 
 ### Other Properties
 
@@ -11965,11 +11138,10 @@ Learn
     assignments. This is a great way to assign numerous parameters to
     the same LPO.
 
-<figure class="image" style="width: 251px">
-<img src="images/40----09.png" style="width: 100%"
-alt="Confirm Learn Assignments" />
-<figcaption aria-hidden="true">Confirm Learn Assignments</figcaption>
-</figure>
+
+![](images/40----09.png)
+
+*Confirm Learn Assignments*
 
 ### Removing LFO Assignments
 
@@ -11977,11 +11149,10 @@ When you select a track LFO, all assigned parameters are shown in the
 list at the right side of Properties. To remove any assignment, click
 the "X" at the right of the assignment in the list.
 
-<figure class="image" style="width: 176px">
-<img src="images/40----08.png" style="width: 100%"
-alt="Track LFO Assignment List" />
-<figcaption aria-hidden="true">Track LFO Assignment List</figcaption>
-</figure>
+
+![](images/40----08.png)
+
+*Track LFO Assignment List*
 
 **Tip:** To remove a track LFO entirely, simply select it then click
 *Delete LFO* in Properties.
@@ -12016,39 +11187,35 @@ applying clip based volume automation, conversion to mono, and
 normalizing. However, those are just a few example of Clip Layer effects
 capabilities.
 
-<figure class="image" style="width: 467px">
-<img src="images/41----01.png" style="width: 100%"
-alt="Example Clip Layers" />
-<figcaption aria-hidden="true">Example Clip Layers</figcaption>
-</figure>
+
+![](images/41----01.png)
+
+*Example Clip Layers*
 
 To use Clip Layer effects, click on new FX icon in the header for any
 Audio clip.
 
-<figure class="image" style="width: 427px">
-<img src="images/41----02.png" style="width: 100%"
-alt="Audio Clip Header FX Menu" />
-<figcaption aria-hidden="true">Audio Clip Header FX Menu</figcaption>
-</figure>
+
+![](images/41----02.png)
+
+*Audio Clip Header FX Menu*
 
 From there, select from any of effects. More details on each of these
 options follows.
 
-<figure class="image" style="width: 331px">
-<img src="images/41----03.png" style="width: 100%"
-alt="FX Menu Add Effect Options" />
-<figcaption aria-hidden="true">FX Menu Add Effect Options</figcaption>
-</figure>
+
+![](images/41----03.png)
+
+*FX Menu Add Effect Options*
 
 The Clip Layer will appear. As you hover your mouse over it, a set of
 controls appears to the right. The following diagram illustrates the
 available options.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----04.png" style="width: 100%"
-alt="Clip Layer Controls Diagram" />
-<figcaption aria-hidden="true">Clip Layer Controls Diagram</figcaption>
-</figure>
+
+![](images/41----04.png)
+
+*Clip Layer Controls Diagram*
 
 ### Volume - Volume
 
@@ -12056,20 +11223,18 @@ Adding a volume layer is the Waveform way to do clip based volume
 automation. You may find yourself using this instead of track automation
 when it comes to automating volume.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----05.png" style="width: 100%"
-alt="Volume Clip Layer" />
-<figcaption aria-hidden="true">Volume Clip Layer</figcaption>
-</figure>
+
+![](images/41----05.png)
+
+*Volume Clip Layer*
 
 When you click the "gear" icon for a volume layer, you will see the
 *Volume & Pan* control values in Properties.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----05b.png" style="width: 100%"
-alt="Volume Clip Layer Properties" />
-<figcaption aria-hidden="true">Volume Clip Layer Properties</figcaption>
-</figure>
+
+![](images/41----05b.png)
+
+*Volume Clip Layer Properties*
 
 While somewhat useful, you are probably more interested in working with
 the volume automation curve itself. To do so, click on the volume curve
@@ -12086,10 +11251,8 @@ Fade-ins and fade-outs are also available as layers. After creating the
 fade layer, drag the left or right fade handles to create the fade in or
 fade out.
 
-<figure class="image" style="width: 436px">
-<img src="images/41----06.png" style="width: 100%" alt="Fade In/Out" />
-<figcaption aria-hidden="true">Fade In/Out</figcaption>
-</figure>
+
+![](images/41----06.png) *Fade In/Out*
 
 **Tip:** Right click a fade handle to set the fade shape.
 
@@ -12097,22 +11260,20 @@ fade out.
 
 Add a step volume layer to rhythmically gate the clip.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----07.png" style="width: 100%"
-alt="Step Volume Layer" />
-<figcaption aria-hidden="true">Step Volume Layer</figcaption>
-</figure>
+
+![](images/41----07.png)
+
+*Step Volume Layer*
 
 With the step Clip Layer in place, click the gear icon at the right of
 the layer and then work with all the Properties to set the step size and
 divisions. You can then click on the steps to turn them on or for
 unlimited synced gating options.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----07b.png" style="width: 100%"
-alt="Step Volume Properties" />
-<figcaption aria-hidden="true">Step Volume Properties</figcaption>
-</figure>
+
+![](images/41----07b.png)
+
+*Step Volume Properties*
 
 ### Time/Pitch - Pitch Shift
 
@@ -12120,20 +11281,18 @@ Add a pitch shift Clip Layer to get access to an automation curve for
 pitch. Add points and automate like any other effect to apply anything
 from simple pitch offsets to dramatic pitch sweeps.
 
-<figure class="image" style="width: 467px">
-<img src="images/41----08.png" style="width: 100%"
-alt="Pitch Shift Layer" />
-<figcaption aria-hidden="true">Pitch Shift Layer</figcaption>
-</figure>
+
+![](images/41----08.png)
+
+*Pitch Shift Layer*
 
 When you select the pitch curve on the clip, Properties gives you access
 to the normal range of controls for automation curves.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----08b.png" style="width: 100%"
-alt="Pitch Curve Properties" />
-<figcaption aria-hidden="true">Pitch Curve Properties</figcaption>
-</figure>
+
+![](images/41----08b.png)
+
+*Pitch Curve Properties*
 
 ### Time/Pitch - Tape Stop/Start (Pitch Fade)
 
@@ -12141,19 +11300,17 @@ You probably already know that you can right-click the fade handles on
 any Audio clip to apply pitch fades. Now you can do the same thing as a
 Clip Layer effect.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----09.png" style="width: 100%"
-alt="Tape Stop/Start Layer" />
-<figcaption aria-hidden="true">Tape Stop/Start Layer</figcaption>
-</figure>
+
+![](images/41----09.png)
+
+*Tape Stop/Start Layer*
 
 Right-click the fade handle to choose the shape for the curve.
 
-<figure class="image" style="width: 275px">
-<img src="images/41----09b.png" style="width: 100%"
-alt="Tape Stop/Start Fade Options" />
-<figcaption aria-hidden="true">Tape Stop/Start Fade Options</figcaption>
-</figure>
+
+![](images/41----09b.png)
+
+*Tape Stop/Start Fade Options*
 
 ### Time/Pitch - Warp Time
 
@@ -12165,30 +11322,25 @@ add a warp time Clip Layer.
 The header area of the Clip Layer will appears shaded. Click anywhere in
 the shaded area to add a warp marker.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----10.png" style="width: 100%"
-alt="Warp Time Clip Layer - Click to Add Marker" />
-<figcaption aria-hidden="true">Warp Time Clip Layer - Click to Add
-Marker</figcaption>
-</figure>
+
+![](images/41----10.png)
+
+*Warp Time Clip Layer - Click to Add Marker*
 
 Drag a warp points to time stetch audio between warp markers.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----10b.png" style="width: 100%"
-alt="Drag to Warp" />
-<figcaption aria-hidden="true">Drag to Warp</figcaption>
-</figure>
+
+![](images/41----10b.png)
+
+*Drag to Warp*
 
 If you want to remove a warp marker, right-click and remove it or all
 markers.
 
-<figure class="image" style="width: 349px">
-<img src="images/41----10c.png" style="width: 100%"
-alt="Right-click to Remove Warp Markers" />
-<figcaption aria-hidden="true">Right-click to Remove Warp
-Markers</figcaption>
-</figure>
+
+![](images/41----10c.png)
+
+*Right-click to Remove Warp Markers*
 
 You may find this implementation of Warp Time much more convenient,
 especially if you want to align transients to things happening on other
@@ -12200,10 +11352,8 @@ relation to the rest of the Edit.
 A plugin Clip Layer allows you to add any plugin including 3rd-party
 effects to a layer.
 
-<figure class="image" style="width: 467px">
-<img src="images/41----11.png" style="width: 100%" alt="Plugin Layer" />
-<figcaption aria-hidden="true">Plugin Layer</figcaption>
-</figure>
+
+![](images/41----11.png) *Plugin Layer*
 
 You will be prompted to select a plugin as you add the layer. The name
 of the plugin appears on the Clip Layer at the lower right when the
@@ -12231,11 +11381,10 @@ or normal track plugin.
 Using the reverse Clip Layer is really easy. Add the layer and the audio
 within the clip will now play backwards.
 
-<figure class="image" style="width: 467px">
-<img src="images/41----12.png" style="width: 100%"
-alt="Reverse Layer" />
-<figcaption aria-hidden="true">Reverse Layer</figcaption>
-</figure>
+
+![](images/41----12.png)
+
+*Reverse Layer*
 
 ### Mastering - Normalise Layer
 
@@ -12245,21 +11394,19 @@ editing software.
 
 To use it, first add Normalize layer.
 
-<figure class="image" style="width: 468px">
-<img src="images/41----13.png" style="width: 100%"
-alt="Normalise Layer" />
-<figcaption aria-hidden="true">Normalise Layer</figcaption>
-</figure>
+
+![](images/41----13.png)
+
+*Normalise Layer*
 
 Then adjust the *Normalize* value to keep peaks where you want. In
 voiceover work, many customers request the audio to be normalized to
 -3db.
 
-<figure class="image" style="width: 382px">
-<img src="images/41----13b.png" style="width: 100%"
-alt="Normalise Property" />
-<figcaption aria-hidden="true">Normalise Property</figcaption>
-</figure>
+
+![](images/41----13b.png)
+
+*Normalise Property*
 
 ### Mastering - Mono Layer
 
@@ -12268,19 +11415,16 @@ more convenient to use this than other approaches in Waveform.
 
 First add a mono Clip Layer:
 
-<figure class="image" style="width: 468px">
-<img src="images/41----14.png" style="width: 100%" alt="Mono Layer" />
-<figcaption aria-hidden="true">Mono Layer</figcaption>
-</figure>
+
+![](images/41----14.png) *Mono Layer*
 
 The choose one of options for determine how to render to mono from
 stereo:
 
-<figure class="image" style="width: 306px">
-<img src="images/41----14b.png" style="width: 100%"
-alt="Mono Options" />
-<figcaption aria-hidden="true">Mono Options</figcaption>
-</figure>
+
+![](images/41----14b.png)
+
+*Mono Options*
 
 **Note:** Most of the time you will probably select *Average of all
 Channels*. This mixes the left and right channels to to create a mono
@@ -12291,11 +11435,10 @@ version.
 The phase invert Clip layer is pretty straightforward. It flips the
 polarity of the wave.
 
-<figure class="image" style="width: 374px">
-<img src="images/41----15.png" style="width: 100%"
-alt="Phase Invert Layer" />
-<figcaption aria-hidden="true">Phase Invert Layer</figcaption>
-</figure>
+
+![](images/41----15.png)
+
+*Phase Invert Layer*
 
 ### Moving On
 
@@ -12404,11 +11547,10 @@ By default audio thumbnails only appear in the larger row view but you
 can also make these appear on standard row heights from the Settings \>
 Appearance page.
 
-<figure class="image" style="width: 800px">
-<img src="images/clip_launcher_playback.jpeg" style="width: 100%"
-alt="Clip Launcher Playback" />
-<figcaption aria-hidden="true">Clip Launcher Playback</figcaption>
-</figure>
+
+![](images/clip_launcher_playback.jpeg)
+
+*Clip Launcher Playback*
 
 #### Playing and stopping clips
 
@@ -12435,11 +11577,10 @@ A row of slots across multiple tracks is called a scene. You can trigger
 all clips in a scene with the scene buttons on the master track. They'll
 all be triggered to start at the same time.
 
-<figure class="image" style="width: 800px">
-<img src="images/clip_launcher_playback_scenes.jpeg" style="width: 100%"
-alt="Clip Launcher Scenes" />
-<figcaption aria-hidden="true">Clip Launcher Scenes</figcaption>
-</figure>
+
+![](images/clip_launcher_playback_scenes.jpeg)
+
+*Clip Launcher Scenes*
 
 If you have content in multiple scenes, triggering clips in another
 scene will stop the playing clip. With this, you can move through
@@ -12473,11 +11614,9 @@ properties window or the properties panel.
 By default, clips follow the global quantisation but this can be
 overridden so a clip has its own launch quantisation.
 
-<figure class="image" style="width: 800px">
-<img src="images/clip_launcher_playback_clip_properties.jpeg"
-style="width: 100%" alt="Clip Properties" />
-<figcaption aria-hidden="true">Clip Properties</figcaption>
-</figure>
+
+![](images/clip_launcher_playback_clip_properties.jpeg"
+style="width: 100%" *Clip Properties*
 
 Slots have a "has stop/rec button" property. Disabling this means that
 when a scene is launched, if a track is already playing a clip but
@@ -12491,11 +11630,10 @@ repeats through a whole song.
 [Video explaining recording to the clip
 launcher](https://youtu.be/sQ3Epfh1zFY)
 
-<figure class="image">
-<img src="images/clip_launcher_recording.jpeg" style="width: 100%"
-alt="Clip Launcher Recording" />
-<figcaption aria-hidden="true">Clip Launcher Recording</figcaption>
-</figure>
+
+![](images/clip_launcher_recording.jpeg)
+
+*Clip Launcher Recording*
 
 Recording into empty slots works in much the same way as playback. First
 however, you need to assign an input to a track and arm it. This can be
@@ -12521,12 +11659,9 @@ scenes.
 [Video explaining capturing a clip launcher performance to the
 arranger](https://youtu.be/IVMlTjLriuY)
 
-<figure class="image">
-<img src="images/clip_launcher_performance_recording.jpeg"
-style="width: 100%" alt="Clip Launcher Performance Recording" />
-<figcaption aria-hidden="true">Clip Launcher Performance
-Recording</figcaption>
-</figure>
+
+![](images/clip_launcher_performance_recording.jpeg"
+style="width: 100%" *Clip Launcher Performance Recording*
 
 The clip launcher can be used in a live setting to create rich
 performances. Sometimes though, you want to capture this live
@@ -12564,12 +11699,10 @@ The follow actions can be found in either the properties panel under the
 "Slot" tab.... or in the actions side panel once you have a clip
 selected.
 
-<figure class="image">
+
 <img
 src="images/clip_launcher_sequencing_follow_actions_and_groups.jpeg"
-style="width: 100%" alt="Clip Follow Actions" />
-<figcaption aria-hidden="true">Clip Follow Actions</figcaption>
-</figure>
+style="width: 100%" *Clip Follow Actions*
 
 The first property determines if the action should be performed after a
 duration of beats or a number of loops have been played. If the clip
@@ -12624,12 +11757,9 @@ bar, you can use the scene triggers to move through sections of a song.
 
 #### Action Probabilities
 
-<figure class="image">
-<img src="images/clip_launcher_sequencing_follow_actions_multiple.jpeg"
-style="width: 100%" alt="Clip Follow Action Probabilities" />
-<figcaption aria-hidden="true">Clip Follow Action
-Probabilities</figcaption>
-</figure>
+
+![](images/clip_launcher_sequencing_follow_actions_multiple.jpeg"
+style="width: 100%" *Clip Follow Action Probabilities*
 
 In the above image you can see two actions have been added to the clip.
 The slider next to each action is the "weight" or probability that each
@@ -12662,23 +11792,19 @@ much the same way the arranger section.
 
 #### Configuration
 
-<figure class="image">
-<img src="images/clip_launcher_controllers_midi_settings.jpeg"
-style="width: 100%" alt="Controller MIDI Settings" />
-<figcaption aria-hidden="true">Controller MIDI Settings</figcaption>
-</figure>
+
+![](images/clip_launcher_controllers_midi_settings.jpeg"
+style="width: 100%" *Controller MIDI Settings*
 
 First, go to the ***\"MIDI Devices\"*** settings page and if your device
 is not shown, press the ***\"Refresh Devices\"*** button. Once visible,
 ensure all the input and output devices are set to ***\"Enabled\"***
 from the list.
 
-<figure class="image">
+
 <img
 src="images/clip_launcher_controllers_control_surface_settings.jpeg"
-style="width: 100%" alt="Control Surface Settings" />
-<figcaption aria-hidden="true">Control Surface Settings</figcaption>
-</figure>
+style="width: 100%" *Control Surface Settings*
 
 Next go to the ***\"Control Surfaces\"*** settings page and select your
 device. Ensure the correct ***\"Input Device\"*** and ***\"Output
@@ -12690,11 +11816,9 @@ Clip Slot Selection\"*** option to enable this.
 
 #### Playback and Recording
 
-<figure class="image">
-<img src="images/clip_launcher_controllers_control_surface_edit.jpeg"
-style="width: 100%" alt="Control Surface Buttons" />
-<figcaption aria-hidden="true">Control Surface Buttons</figcaption>
-</figure>
+
+![](images/clip_launcher_controllers_control_surface_edit.jpeg"
+style="width: 100%" *Control Surface Buttons*
 
 Control surfaces vary by model but most have buttons to launch clips,
 launch scenes and navigate around the session.
@@ -12733,12 +11857,10 @@ hardware device user manual for specific capabilities.
 Appearance: Set the language and overall look of Waveform. Tweak the
 look of tracks, clips and notes to your preferences.
 
-<figure class="image" style="width: 467px">
-<img src="images/60----01.png" style="width: 100%"
-alt="Settings &gt; Appearance Page" />
-<figcaption aria-hidden="true">Settings &gt; Appearance
-Page</figcaption>
-</figure>
+
+![](images/60----01.png)
+
+*Settings &gt; Appearance Page*
 
 This video is a walkthrough of all the features in this chapter.
 
@@ -12913,11 +12035,10 @@ multicolor option the MIDI editor
 The Settings \> General is the key settings page for customising
 Waveform to match the way you like to work.
 
-<figure class="image" style="width: 468px">
-<img src="images/66----01.png" style="width: 100%"
-alt="Settings &gt; General" />
-<figcaption aria-hidden="true">Settings &gt; General</figcaption>
-</figure>
+
+![](images/66----01.png)
+
+*Settings &gt; General*
 
 ### Controls and Parameters on the Page by Section
 
@@ -13216,11 +12337,10 @@ selector. Also, you can validate plugins files from this page.
 
 **Tip:** You can drag plugin files directly to this list to add them.
 
-<figure class="image" style="width: 468px">
-<img src="images/70----01.png" style="width: 100%"
-alt="Settings &gt; Plugins" />
-<figcaption aria-hidden="true">Settings &gt; Plugins</figcaption>
-</figure>
+
+![](images/70----01.png)
+
+*Settings &gt; Plugins*
 
 ### Controls and Parameters
 
@@ -13394,11 +12514,10 @@ at the default settings. Advanced users can tweak these settings to
 optimize performance, for diagnostics, or to tailor Waveform for
 specific workflows.
 
-<figure class="image" style="width: 468px">
-<img src="images/72----01.png" style="width: 100%"
-alt="Settings &gt; Advanced" />
-<figcaption aria-hidden="true">Settings &gt; Advanced</figcaption>
-</figure>
+
+![](images/72----01.png)
+
+*Settings &gt; Advanced*
 
 ### Controls and Parameters on the Advanced Page by Section:
 
@@ -13488,11 +12607,10 @@ You enable low latency mode from the CPU usage window which is opened by
 clicking on the icon in the upper right corner of the Waveform window
 header.
 
-<figure class="image" style="width: 380px">
-<img src="images/72----08.png" style="width: 100%"
-alt="CPU Usage Meter Icon" />
-<figcaption aria-hidden="true">CPU Usage Meter Icon</figcaption>
-</figure>
+
+![](images/72----08.png)
+
+*CPU Usage Meter Icon*
 
 Internal Buffer Multiplier
 :   Another setting related to low latency mode. Usually just leave this
