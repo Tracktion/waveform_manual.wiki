@@ -413,7 +413,6 @@
     - [Track LFOs](#track-lfos)
     - [Clip Layer Effects](#clip-layer-effects)
     - [Updated Plugin Racks](#updated-plugin-racks)
-    - [Mastering with CloudBounce](#mastering-with-cloudbounce)
     - [Moving on](#moving-on-32)
   - [Visual Plugin Selector](#visual-plugin-selector-1)
     - [Using the Visual Plugin Selector](#using-the-visual-plugin-selector)
@@ -10820,62 +10819,6 @@ Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/T
 Those two resources should get you well on your way to understanding how
 to use racks in your projects.
 
-### Mastering with CloudBounce
-
-[CloudBounce](https://www.cloudbounce.com) is an automatic online
-mastering service that was developed as part of the Abbey Road Red
-incubator program. It does nice general purpose mastering at a very low
-price. A single track runs \$4.90 USD but low monthly plans are also
-available.
-
-Waveform is directly integrated with CloudBounce, making it very
-convenient to get quick masters done without doing it yourself, or
-paying high fees for professional mastering. For many projects, it's all
-you really need.
-
-To use CloudBounce, first export your Edit in the normal way using
-*Export \> Render to a file*. With the export complete, switch over to
-the Projects tab and select the exported file from the *Exported
-Audio/MIDI* list.
-
-
-![](images/38----64.png)
-
-*Select the Exported File on the Projects Tab*
-
-With the file selected, you see the waveform and other controls in
-Properties. This is where you find the button *Master With CloudBounce*.
-
-
-![](images/38----65.png)
-
-*In Properties, Click *Master with CloudBounce**
-
-Click *Master With CloudBounce* to upload the exported file to the
-service.
-
-
-![](images/38----66.png)
-
-*File Uploading to CloudBounce*
-
-When the upload is complete, CloudBounce immediately runs the file
-through its machine listening and mastering processors, and creates a
-45-second preview.
-
-
-![](images/38----67.png)
-
-*Audition the Mastered File*
-
-Click *play* to listen to the Preview. If you like the results, login or
-sign up and select a payment option or subscription plan. You can also
-access options to tweak the processing and then download the finished
-file.
-
-CloudBounce is fast, effective, and low cost. Would you use it for your
-most critical projects? Probably not. But if your budget, time, or
-mastering skills are limited, it might be exactly what you need.
 
 ### Moving on
 
