@@ -4928,7 +4928,7 @@ you want to the note to start.
     it again. The bad note will will have a separate Audio clip.
 
 
-![](images/17----11.jpg)
+![](images/17----11.png)
 
 *Split After the Note*
 
