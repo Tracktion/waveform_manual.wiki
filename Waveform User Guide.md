@@ -532,10 +532,10 @@ Release Log:
 *1/2/2021*
 
 -   Updated images first several chapters
--   Added Settings\>Appearance reference chapter
--   Added Settings\>General reference chapter
--   Added Settings\>Plugins reference chapter
--   Added Settings\>Advanced references chapter
+-   Added Settings>Appearance reference chapter
+-   Added Settings>General reference chapter
+-   Added Settings>Plugins reference chapter
+-   Added Settings>Advanced references chapter
 
 ### Tracktion Waveform User Guide - A Work In Process
 
@@ -835,7 +835,7 @@ Test Button
 
 ### Audio Device Setup in Windows
 
-If you haven't already, navigate to *Settings tab \> Audio Devices page.*
+If you haven't already, navigate to *Settings tab > Audio Devices page.*
 
 Audio Device Type
 :   Waveform gives Windows users four choices for audio device type.
@@ -1027,7 +1027,7 @@ Here are the steps:
 3.  Connect one output back to one of the inputs. To make it simple,
     connect the left output to input one.
 4.  Turn the gain up about half way on the input.
-5.  In Waveform go to *Settings \> Audio Devices.*
+5.  In Waveform go to *Settings > Audio Devices.*
 6.  In the Channels list click on one of the Inputs
 
 ![](images/04----11.png)
@@ -1096,8 +1096,7 @@ Reset Output Devices
 ### Advanced Audio Device Settings
 
 There are additional options for Low Latency Mode and audio performance
-on the Advance page of the Settings tab. Refer to Chapter 72 - Settings
-\> Advanced.
+on the Advance page of the Settings tab. Refer to [Reference: Settings > Advanced](#reference-settings--advanced).
 
 ### Moving On
 
@@ -1181,7 +1180,7 @@ by pointing at an item on screen and pressing F1.
 
 *Disabling Pop-up Help*
 
-Disable pop-up help from the Menu section using *Help \> Pop-up help*.
+Disable pop-up help from the Menu section using *Help > Pop-up help*.
 De-select *Enable pop-up help*.
 
 ### Roll-over Help
@@ -1234,7 +1233,7 @@ is "SummerSong100 Edit 1."
 
 *All Items List*
 
-N\>**Note:** Creating a project creates a folder, that in turn contains
+**Note:** Creating a project creates a folder, that in turn contains
 sub-folders that contain the project media, a Project file (`.Waveform`)
 and an Edit file (`songname.tractionedit`). The folder, Project, and
 Edit all use the name you provided in the New Project dialog box.
@@ -1288,7 +1287,7 @@ Start and Stop Playback
 **Tip:** By default, the cursor will jump back to the start position
 when you stop playback. If you would like the cursor to instead remain
 at the stop position, there is a setting for that in the menu *Options
-\> Return to start on stop*. Disable that and the cursor will pause at
+> Return to start on stop*. Disable that and the cursor will pause at
 the point you hit stop. The same setting is also available when you
 right-click the Timeline.
 
@@ -1338,7 +1337,7 @@ There are numerous ways to position the cursor, including:
 
 **Note:** If you don't want the cursor to be positioned when clicking on
 the background or the body of clips, de-select the option "Clicking the
-background locates the cursor" in Settings \> General \> Editing
+background locates the cursor" in Settings > General > Editing
 
 
 ![](images/05----13.png)
@@ -1346,7 +1345,7 @@ background locates the cursor" in Settings \> General \> Editing
 *Drag to Position Cursor Setting*
 
 **Tip:** You can change the way clicking on the Timeline works by
-selecting *Options \> Timeline drag action \> Drag to position
+selecting *Options > Timeline drag action > Drag to position
 transport.* With this set, when you click in the timeline, the cursor
 jumps to that position. If you drag in the timeline, the cursor follows
 as well.
@@ -1430,11 +1429,11 @@ with an adjustable *Curvature*.
 
 Removing Tempo Changes
 :   Click on any tempo point, to select it. In Properties, click *Delete
-    \> Delete this tempo setting.*
+    > Delete this tempo setting.*
 
 Removing all Tempo Changes
 :   Click on the Tempo curve line. In Properties, click *Delete points
-    from curve \> Delete all points from the curve.*
+    from curve > Delete all points from the curve.*
 
 ### Offsetting and Scaling the Tempo Curve
 
@@ -1475,7 +1474,7 @@ with Waveform.
 ### Pop-up Help
 
 The first source of help is pop-up help. While useful at times, you can
-also turn off pop-up help with *Options \> Help \> Turn off pop-up
+also turn off pop-up help with *Options > Help > Turn off pop-up
 help*. Press F1 to view pop-up help for the item under the pointer.
 Refer to [Pop-up Help](pop-up-help) for an illustrated guide to pop-up
 help.
@@ -1564,7 +1563,7 @@ Request Form Checklist:
 -   Include your operating system and version
 -   Note your system specs like processor type and the amount of RAM
 -   List the steps to recreate the bug
--   Attach the log file (*Help \> Show the Tracktion log file*)
+-   Attach the log file (*Help > Show the Tracktion log file*)
 -   Attach or link to screenshot or screen video
 -   Report one issue at a time
 
@@ -1590,8 +1589,8 @@ terminology for the Waveform interface and objects used throughout the
 rest of this book.
 
 **Note:** The keyboard shortcuts used in the chapter are based on the
-alternative key mappings under *Settings \> Keyboard Shortcuts \> Reset
-to Defaults \> Use alternative Waveform key-mappings.* We've already
+alternative key mappings under *Settings > Keyboard Shortcuts > Reset
+to Defaults > Use alternative Waveform key-mappings.* We've already
 mentioned this several times and this might not be the last! If you want
 to follow along with the keyboard shortcuts used in this book, make sure
 to load the alternative key-mappings.
@@ -1916,7 +1915,7 @@ Mute
 
 Solo
 :   The *Solo* button silences all other tracks so you can hear one
-    track at a time. *Settings \> General Behavior \> Solo Behavior*
+    track at a time. *Settings > General Behavior > Solo Behavior*
     allows you to customize exactly how *Solo* works. Choose from
     *Cumulative* or *Exclusive* modes. From the right-click menu you can
     choose *Solo Isolate* which allows the track to continue to play if
@@ -1955,8 +1954,8 @@ A full set of menus related to the Edit are available in the Menu
 Section. Of particular importance are the Export, Click Track, Snapping,
 and Options menus. In this manual, we make numerous references to the
 Menu section using a path syntax separated by "greater-than" symbols.
-For example, "to set a one bar count-in choose *Click Track \>
-Pre-record count-in length \> Use a 1 bar count-in.*
+For example, "to set a one bar count-in choose *Click Track >
+Pre-record count-in length > Use a 1 bar count-in.*
 
 
 ![](images/08----19.png)
@@ -2140,7 +2139,7 @@ Removing Bookmarks
     been bookmarked.
 
 **Tip:** A quick way to located exported mixes of your song is to use
-the Browser Files tab. From the Files menu, select *Project folder \>
+the Browser Files tab. From the Files menu, select *Project folder >
 Exported.* By default all your exported files go into this subfolder of
 the parent project folder. To get to the resulting file directly on your
 system, right click any file and select *Open the folder containing this
@@ -2443,7 +2442,7 @@ Using Search Results
 
 Indexing Your Loop Library
 :   If you want Waveform to be able to search for loops, you need to
-    index your loop library. Do that from *Settings \> Loop Database \>
+    index your loop library. Do that from *Settings > Loop Database >
     Scan for Loops*. You will see options on that page to enter paths to
     your loops.
 
@@ -3068,7 +3067,7 @@ highlighted.
 *Snap Button Enable in the Master Section*
 
 Pressing Q also toggles *Snap* on and off. You can also control the
-snapping state from the menu section - *Snapping \> Enable snapping.*
+snapping state from the menu section - *Snapping > Enable snapping.*
 
 **Tip:** Remember the keyboard shortcut Q is short for quantize.
 Snap-to-grid is a form of quantizing. If you don't like that shortcut,
@@ -3109,7 +3108,7 @@ trimming.
 ### Snapping the Cursor to the Grid
 
 Snapping may affect how the cursor is positioned depending on another
-setting. Turn on *Snapping \> Snap cursor movement* and the cursor
+setting. Turn on *Snapping > Snap cursor movement* and the cursor
 position will snap to the grid. Remember that the snap resolution is
 determined by the zoom level.
 
@@ -3128,7 +3127,7 @@ the time display in the Master section.
 
 Another snap behavior is to *Snap clips to neighbors.* With *Snap clips
 to neighbors* off, clips snap to the grid normally. However, with
-*Snapping \> Snap clips to neighbors* turned on, clips snap to other
+*Snapping > Snap clips to neighbors* turned on, clips snap to other
 clips. It seems as if they are magnetically attracted to each other.
 This is useful for any editing where you want to arrange clips
 end-to-end, for example when editing voiceover tracks.
@@ -3375,7 +3374,7 @@ copy the clip and paste it right after the original clip. Duplicate
 works like copy and paste, all in one action.
 
 **Tip:** If you want to use a different key for the duplicate action,
-you can change it in *Settings tab \> Keyboard Shortcuts \> Editing
+you can change it in *Settings tab > Keyboard Shortcuts > Editing
 Functions: Duplicate*.
 
 ### Fade-in/Fade-out
@@ -3545,7 +3544,7 @@ thumbnail reverses and the sound will be backwards on playback.
 
 Following editing, you may want to combine several clips back into to a
 single clip. To do so, select all the clips using shift select or lasso
-selection. Then choose *Render Clips \> Merge the selected clips* in
+selection. Then choose *Render Clips > Merge the selected clips* in
 Properties.
 
 
@@ -3576,7 +3575,7 @@ do this, it is easy if you follow these steps:
 1.  Set the in-marker and out-marker over the section you want to
     delete.
 2.  Select all the clips on all tracks (Cmd + A / Ctrl + A)
-3.  In Properties, choose *Delete \> Delete marked region of selected
+3.  In Properties, choose *Delete > Delete marked region of selected
     clips, and move up any selected clips* (Cmd + J / Ctrl + J).
 
 
@@ -3620,7 +3619,7 @@ Here is how to invoke Melodyne on an Audio clip:
     UI. Note that the transport and loop is synchronized between
     Waveform and Melodyne as you edit.
 
-**Tip:** To learn all about Melodyne click *Help \> Manual* within the
+**Tip:** To learn all about Melodyne click *Help > Manual* within the
 Melodyne UI. Skip the section on Loading, Transferring and Saving, as
 those operations are handled automatically by ARA.
 
@@ -3667,7 +3666,7 @@ There are four ways to copy loops into an Edit.
     into your Edit. The Browser also gives you the ability to preview
     loops to help you select the right one for the song.
 3.  Simply drag them from you computer desktop drop them onto tracks .
-4.  From the menu section, select *Import \> Import an audio or MIDI
+4.  From the menu section, select *Import > Import an audio or MIDI
     file*. Navigate to a file on your system and click open. The *Select
     a file to import* dialog box even includes a basic file audition
     function with *Auto-play*.
@@ -3859,7 +3858,7 @@ the *User Loops Path* folder as designated on the Loop Database page of
 the Settings tab.
 
 **Tip:** If you want more control when adding loops to your library, try
-*Export \> Render to a File*. If you choose, *Only Render Selected
+*Export > Render to a File*. If you choose, *Only Render Selected
 Clips* you get much more control over its properties and where to put
 the resulting file.
 
@@ -3890,8 +3889,7 @@ The Keyboard Shortcuts page on the Settings tab shows all of the
 key-mappings. You can easily change those to your liking or match them
 to a DAW you are already comfortable with.
 
-
-![](images/missing.png)
+![](images/14----01.jpg)
 
 *Keyboard Shortcuts Page on the Settings Tab*
 
@@ -3903,7 +3901,7 @@ you're working on a desktop computer.
 ### Setting a Keyboard Shortcut
 
 
-![](images/missing.png)
+![](images/14----03.jpg)
 
 *Map Record to the Asterisk on the Keypad*
 
@@ -3943,7 +3941,7 @@ key-mapping disappears. If you choose the *Change* option the *New
 key-mapping* dialog appears and you can enter a new assignment.
 
 
-![](images/missing.png)
+![](images/14----04.jpg)
 
 *Click to Change or Remove a Key-mapping*
 
@@ -3955,7 +3953,7 @@ Waveform on a different computer, you can simply import the file, and
 will then have all your familiar assignments ready to go.
 
 
-![](images/missing.png)
+![](images/14----08.jpg)
 
 **Save Key-Mappings* Button*
 
@@ -4001,7 +3999,7 @@ using normal web browser features.
 **View as HTML* Button*
 
 
-![](images/missing.png)
+![](images/14----09.png)
 
 *HTML View of the Keyboard Shortcuts List*
 
@@ -4302,7 +4300,7 @@ Enable Click
     button in the Master section.
 
 Click Volume
-:   Adjust the volume of the click using the *Click Track \> Volume
+:   Adjust the volume of the click using the *Click Track > Volume
     slider*. There are also *Low volume* (-14dB) , *Medium volume*
     (-4.4dB), and *Full volume* (0dB) presets available.
 
@@ -4313,7 +4311,7 @@ keeping score.
 Count-in
 :   While recording, you can have the click start a bit before the
     cursor position. This gives you time to get into the groove before
-    performing. Enable the count-in from *Click Track \> Pre-record
+    performing. Enable the count-in from *Click Track > Pre-record
     count-in length*. Select from *none*, *one bar*, *two bar*, or *two
     beats* for the count-in length.
 
@@ -4329,15 +4327,15 @@ actually jump back by the count-in length and play from there.
 
 Click During Playback
 :   If you want to hear the click during playback, make sure to leave
-    *Click Track \> Only click during recording* disabled.
+    *Click Track > Only click during recording* disabled.
 
 Emphasize Bars
-:   To clearly hear the downbeat of each bar, enable *Click Track \> Use
+:   To clearly hear the downbeat of each bar, enable *Click Track > Use
     loud clicks to emphasize bars*. With that enabled, Waveform uses a
     different sound for the first beat of each bar.
 
 Click Sound
-:   To change what sounds are used for the click, select *Click Track \>
+:   To change what sounds are used for the click, select *Click Track >
     Change Click Settings*. This opens the *Click Track Settings* dialog
     box. From here, you can change the samples used to make the click
     sound. Just select the audio files for the normal and emphasized
@@ -4357,7 +4355,7 @@ box.
 Click Output Device
 :   If you want to redirect your click so it's not coming through your
     main speakers, look at the click output device options (*Click Track
-    \> Output device for click*). Normally and by default this is set to
+    > Output device for click*). Normally and by default this is set to
     *Default audio output*. You can pick any audio output on your system
     or even any MIDI output. If you select a MIDI output, it should be a
     sound module of some sort. When using MIDI for the click, you can
@@ -4499,7 +4497,7 @@ practice take was so amazing? Or maybe a singer sings a pickup just
 before the downbeat. Waveform's "Retrospective Record" feature actually
 keeps a recording buffer running for any track that has an input set up.
 
-To enable this feature, from the Menu choose *Option \> Retrospective*
+To enable this feature, from the Menu choose *Option > Retrospective*
 record and select the buffer size. We find that the 30-second buffer is
 usually enough to safe-guard against chopped off picks or endings. For
 live shows or recording speeches, set it to 10 minutes.
@@ -4529,7 +4527,7 @@ against losing important audio or a killer take.
 
 When recording shows, doing long recordings, or if you ever need to
 leave your computer unattended while it's recording, consider enabling
-Safe-Record (*Options \> Safe-Record mode*).
+Safe-Record (*Options > Safe-Record mode*).
 
 
 ![](images/15----20.png)
@@ -4630,8 +4628,8 @@ and drag the right trim arrow until it does.
     turned off in the Transport section.
 2.  Turn off *Click* because we are using the drum loop track for the
     timing reference.
-3.  Let's use a two bar count-in. To set that up, select *Click Track \>
-    Prerecord count-in length \> Use 2-bar count-in*.
+3.  Let's use a two bar count-in. To set that up, select *Click Track >
+    Prerecord count-in length > Use 2-bar count-in*.
 
 ### Record the Rhythm Guitar Part
 
@@ -4757,8 +4755,8 @@ project, you can easily add tracks. There are several ways to do that.
     new track directly below the selected one.
 2.  **Right-click**. Right-click in any blank space or on any track and
     select *Create new track*.
-3.  **Track Menu**. Another way is to select *Tracks \> Create a new
-    track.* using the Tracks menu. Or, select *Tracks \> Create several
+3.  **Track Menu**. Another way is to select *Tracks > Create a new
+    track.* using the Tracks menu. Or, select *Tracks > Create several
     new tracks* to add up to sixteen new tracks in one go.
 
 
@@ -4918,7 +4916,7 @@ you want to the note to start.
 
 *Split the Clip Where the Note Should Start*
 
-1.  If the note was early, trim back the previous clip to get rid of the
+3.  If the note was early, trim back the previous clip to get rid of the
     extra bit.
 
 
@@ -4926,15 +4924,15 @@ you want to the note to start.
 
 *Trim Back the Extra Bit From the Previous Clip*
 
-1.  Position the cursor at the end of the note and press slash to split
+4.  Position the cursor at the end of the note and press slash to split
     it again. The bad note will will have a separate Audio clip.
 
 
-![](images/missing.png)
+![](images/17----11.jpg)
 
 *Split After the Note*
 
-1.  Select only the note you want to adjust. Grab and drag the slip
+5.  Select only the note you want to adjust. Grab and drag the slip
     handle (solid box). The waveform will slip within the window of the
     Audio clip. Align the waveform so it starts just after the leading
     edge of the clip.
@@ -4944,7 +4942,7 @@ you want to the note to start.
 
 *Drag the Slip Edit Handle to Adjust Timing Within the Clip*
 
-1.  Clean up the edges with trimming and crossfading.
+6.  Clean up the edges with trimming and crossfading.
 
 
 ![](images/17----12.png)
@@ -5028,7 +5026,7 @@ ending of all selected clips.
 ### Rendering to a Single Audio Clip
 
 
-![](images/missing.png)
+![](images/17----19.jpg)
 
 *Chopped Up Audio Clip Following Editing*
 
@@ -5044,7 +5042,7 @@ can quickly render all the clips back to a singled clip. To do so:
 
 *Selected Clips before Rendering*
 
-1.  In Properties select *Render Clips \> Merge the selected clips*. In
+1.  In Properties select *Render Clips > Merge the selected clips*. In
     Waveform 6, merging is a single command, which is a great
     enhancement to the workflow.
 
@@ -5115,7 +5113,7 @@ hand.
 
 **Tip:** If you want the Warp Time editor view to exactly match the
 waveform on the selected Audio clip, render the clip using *Render Clip
-\> Flatten the selected clip*. This will create a new underlying file.
+> Flatten the selected clip*. This will create a new underlying file.
 After that, what you see and hear in the Warp Time editor will match
 what you see and hear in the Audio clip.
 
@@ -5259,7 +5257,7 @@ the In-marker and Out-marker allowing you to automatically record take
 after take, until you hit *Stop*.
 
 
-![](images/missing.png)
+![](images/19----01.png)
 
 *Turn on __Loop__ for loop recording mode*
 
@@ -5271,19 +5269,19 @@ after take, until you hit *Stop*.
     the end of the loop and press O.
 
 
-![](images/missing.png)
+![](images/19----02.png)
 
 *Set the In-marker & Out-marker*
 
 **Note:** The *Click* count-in works for loop recording. If you want a
-running start for each take, set *Click Track \> Pre-record count-in
+running start for each take, set *Click Track > Pre-record count-in
 length* to one or two bars.
 
 2.  Configure the input and check your levels just like we did for
     standard recording.
 
 
-![](images/missing.png)
+![](images/19----03.png)
 
 *Configure the Input for Recording*
 
@@ -5318,7 +5316,7 @@ tracks, it is easy to unpack the takes to tracks. To do so, click the
 plus (+) sign and then select *Unpack to new tracks.*
 
 
-![](images/missing.png)
+![](images/19----05.png)
 
 *Unpack Takes to Tracks*
 
@@ -5364,7 +5362,7 @@ to do the composite a different way.
 technique in the previous chapter. If not, go back to [Loop Recording](loop-recording) and get some takes recorded!
 
 1.  When you finish loop recording, make sure to save the Edit with
-    *Save \> Save edit* (Cmd + S / ctrl + S).
+    *Save > Save edit* (Cmd + S / ctrl + S).
 2.  Go to the Projects tab and select the correct Edit. In the Controls
     panel, click *Create a Copy*.
 3.  It is recommended to keep your Edits organized by adding a revision
@@ -5386,17 +5384,17 @@ the process.
 1.  Select the Audio clip that contains the takes you want to comp.
 
 
-![](images/missing.png)
+![](images/20----01.png)
 
-*Show the Takes Following Loop Recording*
+*Takes Follow Loop Recording*
 
-2.  Click on the plus (+) icon in the lower right corner of the clip and
+1.  Click on the plus (+) icon in the lower right corner of the clip and
     select *Show takes.* That expands the clip to show all of the
     individual takes. If you play back over this section of the Edit,
     you will hear the very last take you did during loop recording.
 
 
-![](images/missing.png)
+![](images/20----02.png)
 
 *Takes in the Expanded View*
 
@@ -5405,13 +5403,13 @@ the process.
     drag-to-select action is called "swiping."
 
 
-![](images/missing.png)
+![](images/20----03.png)
 
 *Swipe a Phrase to Add it to the Active Take*
 
 **Tip:** While comping, sometimes it's helpful to have the cursor return
 where you started playback whenever you stop playback. Do so by enabling
-*Options \> Return cursor to start position when play stops*. This makes
+*Options > Return cursor to start position when play stops*. This makes
 it easier to audition phrase by phrase without needing to constantly
 reposition the cursor.
 
@@ -5420,7 +5418,7 @@ reposition the cursor.
     another take. The selection instantly moves to that take.
 
 
-![](images/missing.png)
+![](images/20----04.png)
 
 *Building the Composite Take*
 
@@ -5440,7 +5438,7 @@ Once you have finished, click the plus (+) icon and select *Hide takes*.
 At that point, you're finished comping!
 
 
-![](images/missing.png)
+![](images/20----06.png)
 
 *Hide Takes*
 
@@ -5488,7 +5486,7 @@ Create a Comp Group
     descriptive if you want. Click *OK*.
 
 
-![](images/missing.png)
+![](images/20----09.png)
 
 *Creating a Comp Group*
 
@@ -5512,10 +5510,10 @@ Removing a Track from a Comp Group
 With some tracks added to a Comp Group, it is easy to start comping.
 
 1.  Select one of the tracks then in the *Comp Group* menu select *Show
-    Editor \> Edit track comps*. This puts the tracks in to comp mode.
+    Editor > Edit track comps*. This puts the tracks in to comp mode.
 
 
-![](images/missing.png)
+![](images/20----11.png)
 
 *Enable Comp Mode*
 
@@ -5540,7 +5538,7 @@ want to silence, simply swipe over that range on the blank track.
 Here are few more things to know about the Comp Group Editor.
 
 Show Track Comps
-:   When you enable comp group editing using *Show Editor \> Edit track
+:   When you enable comp group editing using *Show Editor > Edit track
     comps,* another option, *Show track comps* is also turned on. This
     enables the color coding of the swipe selections on the tracks. You
     can turn this on separately if you want. This way you can see the
@@ -5548,7 +5546,7 @@ Show Track Comps
     accidentally change them.
 
 
-![](images/missing.png)
+![](images/20----13.png)
 
 *Show Track Comps*
 
@@ -5570,7 +5568,7 @@ Add, Rename, Remove
     need to manage your comp groups.
 
 
-![](images/missing.png)
+![](images/20----15.png)
 
 *Comp Group Management Features*
 
@@ -6471,7 +6469,7 @@ setting also holds for audio tracks.
 ### Setting the Number of Octaves & Note Height
 
 You can adjust how many octaves you see on the MIDI editor in the
-*Options* menu. By default *Options \> Default MIDI editor vertical
+*Options* menu. By default *Options > Default MIDI editor vertical
 scale* is set to *2 octaves*, a reasonable starting point. If you want
 you can set this to show more or fewer octaves.
 
@@ -6500,8 +6498,8 @@ to prevent scrolling within the MIDI clips unintentionally.
 *Mouse Wheel MIDI Scrolling Setting*
 
 You may find it's generally helpful to have MIDI scrolling on during
-MIDI editing. You'll find this setting in the menu under *Options \>
-Mouse wheel action \> Mouse wheel scrolls MIDI grid.*
+MIDI editing. You'll find this setting in the menu under *Options >
+Mouse wheel action > Mouse wheel scrolls MIDI grid.*
 
 ### Basic MIDI Editing - Pitch
 
@@ -6774,7 +6772,7 @@ which controller to edit.
 
 *Editing Other Controller Data*
 
-Example editing aftertouch: In the MIDI editor click *Control \> Type \>
+Example editing aftertouch: In the MIDI editor click *Control > Type >
 Channel Pressure*. Now the channel pressure data will appear in the same
 way velocity appears.
 
@@ -6927,7 +6925,7 @@ appropriately as shown above.
 To take groove to the next level, you can build grooves to your own
 definition using the Groove Template Editor. At the bottom of the *Apply
 Groove* menu, you'll find *Edit groove templates*. This is also
-available in the Menu section under *Snapping \> Edit Groove Templates*.
+available in the Menu section under *Snapping > Edit Groove Templates*.
 
 
 ![](images/26----09.png)
@@ -7149,7 +7147,7 @@ Insert from the Track Header
 
 Insert from Track Actions
 :   Select a track by clicking on the track name. In Actions, click
-    "Insert New Clip \> Insert New Step Clip."
+    "Insert New Clip > Insert New Step Clip."
 
 
 ![](images/27----05.png)
@@ -7641,7 +7639,7 @@ and names.
 *Always use *Create Preset > Include patterns**
 
 To save a preset, select the Step clip by clicking the header. Then
-click *Create Preset \> Include patterns* in Actions. You can name and
+click *Create Preset > Include patterns* in Actions. You can name and
 tag your preset. To find it later choose Load Preset. Alternatively use
 the Browser Presets tab and filter by *Step Clips*.
 
@@ -7650,13 +7648,13 @@ the Browser Presets tab and filter by *Step Clips*.
 
 *Preset Details Dialog Box for a Step Clip*
 
-**Tip:** I suggest you always use *Create Preset \> Include patterns.*
-*Create Preset \> Exclude Patterns* is also available, but that will
+**Tip:** I suggest you always use *Create Preset > Include patterns.*
+*Create Preset > Exclude Patterns* is also available, but that will
 always have the default 16 step blank pattern since the save function
 doesn't include any patterns. If you use this option, you may be
 disappointed to see that presets don't appear to save correctly. If you
 want a blank preset, clear all the notes, then save it using *Create
-Preset \> Include patterns*.
+Preset > Include patterns*.
 
 ### Moving On
 
@@ -8547,7 +8545,7 @@ color.
 
 If you commonly use a similar set of send effects, you can create some
 presets for your bus tracks, and then recall them for your next project.
-To do so, right-click the track name and select *Save preset \> whole
+To do so, right-click the track name and select *Save preset > whole
 track*.
 
 
@@ -9077,7 +9075,7 @@ Track below this one.
 
 For this example, we're going to automate volume on the track. To do
 that, click the A icon. Then select the menu item, *Automatable
-parameters for this track \> Volume & Pan Plugin \> Volume*.
+parameters for this track > Volume & Pan Plugin > Volume*.
 
 
 ![](images/35----03.png)
@@ -9185,7 +9183,7 @@ shape you can convert a clip level fade to and an automation curve.
 *Clip Fade*
 
 To convert a clip fade to automation, first select the clip and then
-click *Copy Fade To Automation \> Transfer Fade-in to Automation,
+click *Copy Fade To Automation > Transfer Fade-in to Automation,
 Transfer Fade-out to Automation* in Properties.
 
 
@@ -9286,7 +9284,7 @@ Copy the Marked Region to the Clipboard
 :   Set the In-marker and the Out-marker over a region of automation and
     click *Copy Marked Region to the Clipboard* to copy that region of
     the curve. Then, position the cursor to the destination and select
-    *Paste From Clipboard \> Paste Curves at Cursor Position* and that
+    *Paste From Clipboard > Paste Curves at Cursor Position* and that
     pastes the automation. This makes it fast to create repeating
     patterns of automation.
 
@@ -9337,8 +9335,8 @@ turn it on for each plugin.
 *Remap on Tempo Change*
 
 **Tip:** We suggest you turn *Remap on Tempo Change* on as a global
-option for all new Edits. To do so, enable *Timecode \> Default
-remapping options \> Remap plugin automation* from the Menu section.
+option for all new Edits. To do so, enable *Timecode > Default
+remapping options > Remap plugin automation* from the Menu section.
 
 
 ![](images/missing.png)
@@ -9468,7 +9466,7 @@ Here are the steps to export your song as a WAV file:
 
 *Set the Out-marker Just After the Song Ending*
 
-1.  Select *Export \> Render to a file* from the Menu section. The
+1.  Select *Export > Render to a file* from the Menu section. The
     *Render* dialog box appears.
 
 
@@ -9755,11 +9753,11 @@ the script.
 
 *Selecting Actions from the Script Editor Right-click Menu*
 
--   *Actions \> Standard Shortcuts* includes all the built-in keyboard
+-   *Actions > Standard Shortcuts* includes all the built-in keyboard
     shortcuts shown on the Keyboard Shortcuts page.
--   *Actions \> Basic Actions* includes available actions that are not
+-   *Actions > Basic Actions* includes available actions that are not
     necessarily available as pre-assigned shortcuts.
--   *Actions \> Advanced actions* includes actions that allow you
+-   *Actions > Advanced actions* includes actions that allow you
     manipulate selected objects and even display messages on the screen.
     Advanced actions are provided as tools for more advanced script
     programming.
@@ -9772,7 +9770,7 @@ There are several ways to run a macro:
     macros in the very same way as the built-in shortcuts. Find the
     macro in the list and click the "+" to the far right and enter the
     desired key combination.
-2.  Click *Run Script \> User Macros* from the Menu section of the Edit
+2.  Click *Run Script > User Macros* from the Menu section of the Edit
     tab. All your custom macros appear there automatically. Select the
     one you want to run.
 
@@ -9785,7 +9783,7 @@ There are several ways to run a macro:
     Shortcuts page, click to enable *Show Script Tree Editor*. Then drag
     your macros (or any built-in actions) to the tree editor. Arrange it
     using drag and drop, add groups, and rename groups. Access the
-    Custom Menu from the menu in the Edit: *Run Script \> Custom Menu*.
+    Custom Menu from the menu in the Edit: *Run Script > Custom Menu*.
 
 
 ![](images/missing.png)
@@ -9852,7 +9850,7 @@ For example, you couldassign the RTZ macro to the Home key.
 
 Another feature that you may use often is *Merge Clips*. Normally you
 use this by selecting a few clips on a track that you want to combine to
-a single clip. Then you select *Render Clips \> Merge the Selected
+a single clip. Then you select *Render Clips > Merge the Selected
 Clips* from Properties. If you do this frequently, you could do it with
 a single keyboard shortcut, for example assigning it to Cmd + G / Ctrl +
 G.
@@ -10139,7 +10137,7 @@ its icon on the Toolbar. You can always leave it pinned all the time,
 and open and close Properties manually.
 
 **Tip:** There is a macro action in the script editor to enable the
-Properties lock push-pin under *Basic Actions \> Editing \> Lock
+Properties lock push-pin under *Basic Actions > Editing > Lock
 properties panel*.
 
 
@@ -10158,7 +10156,7 @@ how to set it up:
 2.  Open the Script Editor at the bottom of the page.
 3.  Click *Add a new macro*.
 4.  Fill in a name such as "Toggle Controls Panel Size."
-5.  Right-click the editor and navigate to *Basic Actions \> Zooming \>
+5.  Right-click the editor and navigate to *Basic Actions > Zooming >
     Toggle between full and minimal controls panel*.
 
 
@@ -10321,8 +10319,8 @@ back one zoom level.
 
 **Tip:** There are also new keyboard macro actions that you can assign
 to the keyboard to undo and redo the action of the zoom tool. The
-actions are found at *Basic Actions \> Zooming \> undo mouse
-select+zoom* and *Basic Actions \> Zooming \> redo mouse select+zoom*
+actions are found at *Basic Actions > Zooming > undo mouse
+select+zoom* and *Basic Actions > Zooming > redo mouse select+zoom*
 from the Script Editor.
 
 
@@ -10506,8 +10504,8 @@ To ungroup the clip back to the original state, select it and click
 
 If you like, you can create a macro and assign *Group Clips* and
 *Ungroup* to keyboard shortcuts. In the Script Editor, locate the
-actions under *Basic Actions \> Editing \> Group selected clips* and
-*Basic Actions \> Editing \> Ungroup selected clips*.
+actions under *Basic Actions > Editing > Group selected clips* and
+*Basic Actions > Editing > Ungroup selected clips*.
 
 Here is the code:
 
@@ -10564,7 +10562,7 @@ this changes the underlying file, the second clip is also reversed.
 Non-destructive edits like splits and fades don't affect the linked
 copy. However, anything that affects the underlying file will. For other
 examples of this type of edit, select and audio clip then in Properties
-open *View Source Info \> Edit Audio File \> Basic Editing Operations*.
+open *View Source Info > Edit Audio File > Basic Editing Operations*.
 
 
 ![](images/38----38.png)
@@ -10769,7 +10767,7 @@ configured and running quickly.
 *First Run Setup Progress Panel*
 
 If you close the panel and wonder how to get it back. Navigate to *Help
-\> Show First Run Setup*.
+> Show First Run Setup*.
 
 
 ![](images/38----53.png)
@@ -10979,8 +10977,8 @@ installation you probably want to use *Scan for all plugins*.
 
 There is a new macro action to open the Visual Plugin selector. To use
 it create a new macro then right-click on the script editor on the
-Settings tab, Keyboard Shortcuts page. Navigate to *Advanced Actions \>
-Plugins \> Show or hide the plugin selector page*.
+Settings tab, Keyboard Shortcuts page. Navigate to *Advanced Actions >
+Plugins > Show or hide the plugin selector page*.
 
 
 ![](images/39----07.png)
@@ -11523,7 +11521,7 @@ The clip sizes can be toggled between standard and larger row views with
 the mixer view button.
 
 By default audio thumbnails only appear in the larger row view but you
-can also make these appear on standard row heights from the Settings \>
+can also make these appear on standard row heights from the Settings >
 Appearance page.
 
 
@@ -11833,7 +11831,7 @@ hardware device user manual for specific capabilities.
 
 
 
-## Reference: Settings \> Appearance
+## Reference: Settings > Appearance
 
 Appearance: Set the language and overall look of Waveform. Tweak the
 look of tracks, clips and notes to your preferences.
@@ -11851,7 +11849,7 @@ This video is a walkthrough of all the features in this chapter.
 
 #### Language
 
-**Language: \>English** Waveform UI text is in English by default.
+**Language: >English** Waveform UI text is in English by default.
 Several other languages are available which have been translated by
 users. Add other languages using the next option.
 
@@ -11859,21 +11857,21 @@ users. Add other languages using the next option.
 to the preceding option. The translations are maintained and improved
 through a user supported wiki which is linked from this section.
 
-**Check for language updates:\>**(Choices: Never, At startup, Now)
+**Check for language updates:>**(Choices: Never, At startup, Now)
 
 Chose when to check for updates to language translation. If changes
 become available then you have the option to download and install.
 
 #### Look and Feel
 
-**Colour scheme:\>** Choices: Default, Grayscale (Dark), Grayscale
+**Colour scheme:>** Choices: Default, Grayscale (Dark), Grayscale
 (Medium), Grayscale (Light), Light, Deep Ocean, T7 Low Contrast, T7
 
 There are several preset schemes. Pick a color pallet that matches or
 you preference or mood. A popular favorite is Greyscale (Medium).
 (Default: Default)
 
-**Display scale:\>** Allows you to scale up or down the entire interface
+**Display scale:>** Allows you to scale up or down the entire interface
 in 25% increments. Scale it up when working on a small laptop screen.
 Scale it down when working on an extra large monitor to big screen TV.
 (Default:100%)
@@ -11886,7 +11884,7 @@ make it feel more responsive. (Default: disabled)
 
 #### Browser
 
-**Browser position:\>** Choices: Left, Right, Top
+**Browser position:>** Choices: Left, Right, Top
 
 Choose where to open the Browser panel when working in the Edit tab.
 (Default: Left)
@@ -11957,7 +11955,7 @@ enabled)
 **Show coloured backgrounds on track** With this enabled the background
 of tracks are slightly tinted with the track color.
 
-**Double-click track header to switch height between:\>** Choices: Small
+**Double-click track header to switch height between:>** Choices: Small
 and medium, Small and large, Small, medium, and large
 
 Double-click a track header to switch track height according to this
@@ -12011,9 +12009,9 @@ multicolor option the MIDI editor
 
 
 
-## Reference: Settings \> General
+## Reference: Settings > General
 
-The Settings \> General is the key settings page for customising
+The Settings > General is the key settings page for customising
 Waveform to match the way you like to work.
 
 
@@ -12042,7 +12040,7 @@ Waveform to match the way you like to work.
 :   When enabled, Waveform will reload the same Edit tabs that were open
     during your last session.
 
-**Upon launch:\>** (Choices: Go to the Projects tab, Go to the Settings tab, Go to the last viewed tab, Go to the Welcome tab:
+**Upon launch:>** (Choices: Go to the Projects tab, Go to the Settings tab, Go to the last viewed tab, Go to the Welcome tab:
 :   Choose which tab to see right after starting Waveform.
 
 #### Browser
@@ -12064,7 +12062,7 @@ Waveform to match the way you like to work.
 **Default comping crossfade length: 20 ms**
 :   Sets the crossfade time for the swipe comping features.
 
-**Default marker type:\>** (Choices: Bars & Beats, Absolute timecode, Automatic)
+**Default marker type:>** (Choices: Bars & Beats, Absolute timecode, Automatic)
 :   When inserting a new marker this allows you to choose which type is
     preferred.
 
@@ -12085,7 +12083,7 @@ Waveform to match the way you like to work.
     This option allows you to set how many levels of undo are available.
     The default is 30 but you can increase that if you want.
 
-**Tempo change remapping:\>** \* Remap audio clips \* Remap auto-tempo
+**Tempo change remapping:>** \* Remap audio clips \* Remap auto-tempo
 audio clips \* Remap MIDI clips \* Remap plugin automation
 
 Remapping stretches clips lengths based on tempo changes and also allows
@@ -12095,7 +12093,7 @@ to remap.
 
 #### Features
 
-**Video playback:\>** (Choices: Standard player, Xjadeo player)
+**Video playback:>** (Choices: Standard player, Xjadeo player)
 :   Xjadeo player is a Pro edition feature and gives more control over
     video playback. This allows you to decide whether or not to use
     Xjadeo.
@@ -12106,12 +12104,12 @@ not working with the standard player, then try switching to Xjadeo.
 
 #### Meters
 
-**Meter response:\>** (Choices: Slow decay, Quick decay, Instant decay)
+**Meter response:>** (Choices: Slow decay, Quick decay, Instant decay)
 :   Set how quickly level meters release after responding to transients.
     The default works well but you can tune the response to your liking.
     (Default: Quick decay)
 
-**Peak hold:\>** (Choices: 2 seconds, 10 seconds, Until cleared)
+**Peak hold:>** (Choices: 2 seconds, 10 seconds, Until cleared)
 :   Level meters keep the peak level illuminated for a while after
     hitting peaks. This setting allows you to control how long the peak
     level is held.
@@ -12129,16 +12127,16 @@ peaks" to reset the meters.
     Alt + Ctrl + T). This only affects the inline MIDI editor. The
     toolbar is always visible in the MIDI editor panel.
 
-**MIDI toolbar position:\>** (Choices: Left side of track, Left side of MIDI clips)
+**MIDI toolbar position:>** (Choices: Left side of track, Left side of MIDI clips)
 :   Typically this works best when set to "Left side of MIDI clips" but
     some users prefer to have it at the left side of the track.
 
-**Default MIDI editor vertical scale:\>** (Choices: 2 octaves, 4 octaves, 6 octaves, Full scale)
+**Default MIDI editor vertical scale:>** (Choices: 2 octaves, 4 octaves, 6 octaves, Full scale)
 :   This sets the starting point for the range for MIDI clips. You can
     always adjust this by dragging the arrows at the top or bottom of
     the piano roll keyboard.
 
-**Double-click MIDI clip header:\>** \* Expands for in-line editing \*
+**Double-click MIDI clip header:>** \* Expands for in-line editing \*
 Opens the MIDI editor \* Opens the MIDI editor (in-line editing
 disabled)
 
@@ -12147,7 +12145,7 @@ setting is "Opens the MIDI editor". You can always adjust track height
 to expand for in-line editing. The final option allows you avoid every
 using the in-line MIDI editor.
 
-**Set middle C to:\>** (Choices: C3, C4, C5)
+**Set middle C to:>** (Choices: C3, C4, C5)
 :   This gives you control over what note to use for middle C. This is
     used by some internal features. Usually this is best left set to the
     default value. (Default = C4)
@@ -12160,18 +12158,18 @@ using the in-line MIDI editor.
 
 #### Mixing Defaults
 
-**Default pan law:\>** (Choices: Linear, -2.5 dB Center, -3.0 dB Center, -4.5 dB Center, -6.0 dB Center)
+**Default pan law:>** (Choices: Linear, -2.5 dB Center, -3.0 dB Center, -4.5 dB Center, -6.0 dB Center)
 :   Many famous hardware consoles attenuate when centered. The point is
     to compensate for perceived volume changes when adjusting panning.
     When the pan law is linear, you need to adjust the volume slightly
     after making panning adjustments. (Default = Linear)
 
-**Freeze point creation:\>** (Choices: Manually freeze tracks, Freeze track when a freeze point is created or copied)
+**Freeze point creation:>** (Choices: Manually freeze tracks, Freeze track when a freeze point is created or copied)
 :   Choose what triggers track freezing. Initiate track freezing by
     inserting a Freeze Point plugin. The point of freezing a track is to
     render in effects and instruments to free CPU and reduce latency.
 
-**Freeze point insert location:\>** (Choices: Before plugins, Pre-fader, Post-fader)
+**Freeze point insert location:>** (Choices: Before plugins, Pre-fader, Post-fader)
 :   When using a macro to freeze tracks this determines where the freeze
     point should be inserted.
 
@@ -12188,7 +12186,7 @@ the defaults then tweak these settings to work the way you want.
     and the background between clips. Clicking on clip headers selects
     the clip but does not move the cursor.
 
-**Timeline drag:\>** \* Drag to scroll view (default) \* Drag to locate
+**Timeline drag:>** \* Drag to scroll view (default) \* Drag to locate
 cursor
 
 Set to "Drag to scroll view" as you drag left or right over the timeline
@@ -12200,7 +12198,7 @@ Set to "Drag to locate cursor" and as you drag left or right over the
 timeline, the cursor will follow. Clicking the timeline will also
 position the cursor.
 
-**Tracks area drag:\>** \* Drag to draw marked region \* Drag to select
+**Tracks area drag:>** \* Drag to draw marked region \* Drag to select
 clips (default) \* Drag to move playhead
 
 Set to "Drag to draw marked region" the I-beam range cursor is the
@@ -12208,8 +12206,7 @@ default. This is a powerful editing mode and many users will want to
 choose this option. When in this mode hold Opt / Alt while dragging to
 select clips.
 
-Video Tutorial: [Drag to Draw Marked
-Region](https://youtu.be/zTrAn9u_B18)
+Video Tutorial: [Drag to Draw Marked Region](https://youtu.be/zTrAn9u_B18)
 
 Set to "Drag to select clips" you have the standard cursor and dragging
 will allow marque style selection of clips. This mode makes selecting
@@ -12220,11 +12217,11 @@ I-beam cursor.
 Set to "Drag to move playhead" you have the legacy Tracktion mode.
 Dragging within the tracks area simply relocates the cursor.
 
-**Tracks area right drag:\>** (Choices: Zoom horizontally, Scroll tracks)
+**Tracks area right drag:>** (Choices: Zoom horizontally, Scroll tracks)
 :   Drag over the tracks area while while holding the right mouse button
     to either zoom or scroll tracks(Default = Scroll tracks)
 
-**Over tracks area:\>** (Choices: Wheel scrolls vertically, Wheel scrolls horizontally)
+**Over tracks area:>** (Choices: Wheel scrolls vertically, Wheel scrolls horizontally)
 :   Choose what the mouse feel does with the pointer is over the tracks
     area. (Default = Wheel scrolls vertically)
 
@@ -12236,16 +12233,16 @@ Dragging within the tracks area simply relocates the cursor.
 
 #### Plugin Windows
 
-**Open plugin windows by:\>** (Choices: Single-clicking, Double-clicking)
+**Open plugin windows by:>** (Choices: Single-clicking, Double-clicking)
 :   If you want to prevent accidentally opening the UI for plugins you
     can set this to require a double-click. (Default = Single-clicking)
 
-**Plugin windows:\>** (Choices: Are unpinned by default, Are pinned by default)
+**Plugin windows:>** (Choices: Are unpinned by default, Are pinned by default)
 :   Pinned plugins stay open until you click "X" at the upper left. When
     not pinned plugin windows close as soon as you click away from the
     plugin. (Default = Are unpinned by default)
 
-**New plugins open on:\>** (Choices: Active Display, Display 1, Display 2, etc.)
+**New plugins open on:>** (Choices: Active Display, Display 1, Display 2, etc.)
 :   If you have multiple displays you can choose a certain display where
     plugin UIs will open. (Default = Active Display)
 
@@ -12258,7 +12255,7 @@ When enabled, Edit files and project files will be backed up not more
 than once every 15 minutes. Older backups are automatically deleted. The
 older the backups are the less frequently they will be kept. You can
 also manually create a backup from the File menu button that will never
-be automatically deleted ("File\>Backup edit and project files")
+be automatically deleted ("File>Backup edit and project files")
 
 If you need and earlier Edit for some reason, select the backup from the
 Projects page. Select one of the backup files then click Restore Edit.
@@ -12267,7 +12264,7 @@ Choose and edit and it will it back to the current project with the name
 use the "Restore Project" button and it will create a new Project and
 associated Edits from the backup file.
 
-N\>**Note:**\* Only your Project file and Edits are backed up - not the
+**Note:**\* Only your Project file and Edits are backed up - not the
 audio files. If you delete source audio files, this feature won't help
 you.
 
@@ -12281,7 +12278,7 @@ you.
     Welcome and Projects tabs. Listen to the preview before opening an
     Edit to know what it is. (Default = Enabled)
 
-**When closing an edit:\>** (Options: Ask to save, Always save)
+**When closing an edit:>** (Options: Ask to save, Always save)
 :   Most modern program always save but if you want to confirm saving
     when you close, set this to "Ask to save." (Default = Always save)
 
@@ -12309,7 +12306,7 @@ you.
 
 
 
-## Reference: Settings \> Plugins
+## Reference: Settings > Plugins
 
 Use the Settings tab, Plugins page to scan for third-party plugins.
 Manage which plugins are available to your edits. Create a list of
@@ -12377,7 +12374,7 @@ selector. Also, you can validate plugins files from this page.
 :   Very quick way to open the folder on your system that contains the
     file for a selected plugin.
 
-N\>**Note:** If you have "Automatically check for newly added plugins"
+**Note:** If you have "Automatically check for newly added plugins"
 enabled on this page, then Waveform will prompt to scan when it detects
 that new plugins have been installed. With that set you rarely need to
 manually scan for each type of plugin separately.
@@ -12401,7 +12398,7 @@ manually scan for each type of plugin separately.
     you to scan for them. This applies to AU, VST2, VST3, and SOUL
     plugins. (Default = enabled)
 
-**Plugin selector:\>**
+**Plugin selector:>**
 :   This option allows you to choose the layout of the menu used when
     you add plugins. The recommended choice is Popup menu. Typically it
     is best to leave this set to Popup menu. Here is a breakdown of each
@@ -12423,7 +12420,7 @@ manually scan for each type of plugin separately.
 [Video Tutorial: Plugin Selector and Favourite Plugins
 List](https://youtu.be/Ctw7KfCCo84)
 
-**Plugin sorting:\>** (Options: Sort by manufacturer, Sort by category, Sort by disk location)
+**Plugin sorting:>** (Options: Sort by manufacturer, Sort by category, Sort by disk location)
 :   The default is "Sort by manufacturer." Use this along with the Popup
     tree style Plugin selector. You can try using category or disk
     location if you want to see if those work for you.
@@ -12488,7 +12485,7 @@ to access plugins.
 
 
 
-## Reference: Settings \> Advanced
+## Reference: Settings > Advanced
 
 Advanced: This page includes technical options that can usually be left
 at the default settings. Advanced users can tweak these settings to
@@ -12504,7 +12501,7 @@ specific workflows.
 
 #### Application
 
-Feature set:\> - Best available in Tracktion account - Pro - OEM - Free
+Feature set:> - Best available in Tracktion account - Pro - OEM - Free
 
 Typically, leave this at "Best available in Tracktion account." This
 feature is mostly to simplify testing. Testers can select the edition
@@ -12651,7 +12648,7 @@ Use Realtime Priority Mode (Windows)
     you're having playback problems, but is best left turned off
     otherwise.(Default = disabled)
 
-GUI Rendering Mode:\> (Windows/Linux) \* Open GL renderer \* Software
+GUI Rendering Mode:> (Windows/Linux) \* Open GL renderer \* Software
 renderer
 
 Allows your computer to use GPU graphics for faster and smoother user
@@ -12679,7 +12676,7 @@ Reset plugin scanning options to defaults
 
 #### Source Files
 
-Audio clip import:\> \* Ask if files should be copied into project \*
+Audio clip import:> \* Ask if files should be copied into project \*
 Always copy file into project \* Only copy files from external drives
 
 When you drag audio files from the browser into the arrangement, this
@@ -12708,7 +12705,7 @@ Renaming also renames its source item
     This change is local to the project so you don't need to worry about
     renaming files from external libraries.
 
-Rename Mode:\>\
+Rename Mode:>\
 Always rename source file
 :   Changing the name of an item will aways rename he source file,
     irrespective of where it is located on your system. This can be
@@ -12735,7 +12732,7 @@ disk
 
 In an Edit clips are linked to the actual file on disk through named
 pointers. At a high level from what you see in an Edit it looks like
-this: Clip -\> Source item -\> Source file (on disk)
+this: Clip -> Source item -> Source file (on disk)
 
 Some users change these options when authoring loop libraries for
 example. The best approach is to set this to "Never rename source file"
