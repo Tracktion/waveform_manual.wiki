@@ -10038,12 +10038,6 @@ for short, also included several
 Tracktion T7 used a new look with bolder clip colors and a choice of a
 light or dark background. Its UI featured a modern design, new text
 style, and subtle shading.
-
-
-![](images/missing.png)
-
-*Tracktion T7&#39;s Bold New Look*
-
 There are two new options in the Settings tab, General Behaviour page:
 
 
