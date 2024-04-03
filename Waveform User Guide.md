@@ -4,524 +4,521 @@
 
 © 2024 Tracktion Corporation
 
-# Table of Contents
-- [Table of Contents](#table-of-contents)
-  - [About This Book](#about-this-book)
-    - [Tracktion Waveform User Guide - A Work In Process](#tracktion-waveform-user-guide---a-work-in-process)
-    - [Suggestion: Don't Print](#suggestion-dont-print)
-  - [Introduction](#introduction)
-    - [What's in the Book?](#whats-in-the-book)
-    - [Video Resources](#video-resources)
-    - [Setting Tracktion Keyboard Shortcuts](#setting-tracktion-keyboard-shortcuts)
-    - [Modifier Keys Conventions](#modifier-keys-conventions)
-    - [Moving On](#moving-on)
-  - [Installing the Demo Projects](#installing-the-demo-projects)
-    - [Establish a Waveform Projects Folder](#establish-a-waveform-projects-folder)
-    - [Project Tab: Get Demo Songs](#project-tab-get-demo-songs)
-    - [Moving On](#moving-on-1)
-  - [Audio Device Setup](#audio-device-setup)
-    - [Audio Device Setup Setup on macOS](#audio-device-setup-setup-on-macos)
-    - [Audio Device Setup in Windows](#audio-device-setup-in-windows)
-    - [Choosing the Audio Interface](#choosing-the-audio-interface)
-    - [Setting the Sample Rate](#setting-the-sample-rate)
-    - [Testing for Audio Playback](#testing-for-audio-playback)
-    - [About Latency](#about-latency)
-    - [Managing Latency](#managing-latency)
-    - [Calibrating Input Latency Compensation](#calibrating-input-latency-compensation)
-    - [Resetting to the Defaults](#resetting-to-the-defaults)
-    - [Advanced Audio Device Settings](#advanced-audio-device-settings)
-    - [Moving On](#moving-on-2)
-  - [Basic Navigation](#basic-navigation)
-    - [Tabs and Menus](#tabs-and-menus)
-    - [Controls Panel / Toolbar](#controls-panel--toolbar)
-    - [Pop-up Help](#pop-up-help)
-    - [Roll-over Help](#roll-over-help)
-    - [Creating a Project](#creating-a-project)
-    - [Opening the Edit](#opening-the-edit)
-    - [The Edit Tab](#the-edit-tab)
-    - [Basic Navigation](#basic-navigation-1)
-    - [Zooming In and Out](#zooming-in-and-out)
-    - [Positioning the Cursor](#positioning-the-cursor)
-    - [Changing the Tempo](#changing-the-tempo)
-    - [Changing Tempo at a Specific Bar](#changing-tempo-at-a-specific-bar)
-    - [Offsetting and Scaling the Tempo Curve](#offsetting-and-scaling-the-tempo-curve)
-    - [Moving On](#moving-on-3)
-  - [Getting Help](#getting-help)
-    - [Pop-up Help](#pop-up-help-1)
-    - [Roll-over Help](#roll-over-help-1)
-    - [Quick Start Guide](#quick-start-guide)
-    - [Keyboard Shortcut List](#keyboard-shortcut-list)
-    - [Tracktion Videos](#tracktion-videos)
-    - [Tracktion Forums](#tracktion-forums)
-    - [Tracktion Support](#tracktion-support)
-    - [Moving On](#moving-on-4)
-  - [The Edit Tab](#the-edit-tab-1)
-    - [The Parts of a Waveform Edit](#the-parts-of-a-waveform-edit)
-    - [The Browser](#the-browser)
-    - [The Arrangement](#the-arrangement)
-    - [Timeline](#timeline)
-    - [The Track Section](#the-track-section)
-    - [Clips](#clips)
-    - [The Mixer](#the-mixer)
-    - [The Controls Panel](#the-controls-panel)
-    - [The Menu Section](#the-menu-section)
-    - [Properties Section](#properties-section)
-    - [Master Section](#master-section)
-    - [Master Section Buttons](#master-section-buttons)
-    - [Moving On](#moving-on-5)
-  - [The Browser](#the-browser-1)
-    - [Browser Files Tab](#browser-files-tab)
-    - [Browser Presets Tab](#browser-presets-tab)
-      - [Saving Presets](#saving-presets)
-    - [Using Presets](#using-presets)
-    - [Applying Presets](#applying-presets)
-    - [Tracks Tab](#tracks-tab)
-    - [Search Tab](#search-tab)
-    - [Notifications Tab](#notifications-tab)
-    - [Markers Tab](#markers-tab)
-    - [Clipboard Tab](#clipboard-tab)
-    - [Moving On](#moving-on-6)
-  - [Using Markers](#using-markers)
-    - [In-marker \& Out-marker](#in-marker--out-marker)
-    - [Navigate Using the In-marker \& Out-marker](#navigate-using-the-in-marker--out-marker)
-    - [Zooming to the In-marker/Out-marker](#zooming-to-the-in-markerout-marker)
-    - [Looping Playback Over the Marked Region](#looping-playback-over-the-marked-region)
-    - [Auto Punch and the Marked Region](#auto-punch-and-the-marked-region)
-    - [The Marker Track](#the-marker-track)
-    - [Adding Markers](#adding-markers)
-    - [Marker Clip Properties](#marker-clip-properties)
-    - [Navigating by Markers](#navigating-by-markers)
-    - [The Browser Markers Tab](#the-browser-markers-tab)
-    - [Renumbering Markers](#renumbering-markers)
-    - [Adjust Markers (Wave File Markers)](#adjust-markers-wave-file-markers)
-    - [Moving On](#moving-on-7)
-  - [Selecting and Snapping](#selecting-and-snapping)
-    - [Selecting a Clip](#selecting-a-clip)
-    - [Auditioning a Clip](#auditioning-a-clip)
-    - [Selecting Multiple Clips](#selecting-multiple-clips)
-    - [Shift Selecting Clips](#shift-selecting-clips)
-    - [Deselecting Clips](#deselecting-clips)
-    - [Using Snap-to-Grid](#using-snap-to-grid)
-    - [Enable/Disable Snap-to-Grid](#enabledisable-snap-to-grid)
-    - [About Snap Resolution](#about-snap-resolution)
-    - [Snapping Clips to the Grid](#snapping-clips-to-the-grid)
-    - [Snapping the Cursor to the Grid](#snapping-the-cursor-to-the-grid)
-    - [Snapping Clips to Other Clips](#snapping-clips-to-other-clips)
-    - [Overriding Snap-to-Grid](#overriding-snap-to-grid)
-    - [Nudging Clips](#nudging-clips)
-    - [Nudging Notes](#nudging-notes)
-    - [Moving On](#moving-on-8)
-  - [Audio Clips and Editing Audio](#audio-clips-and-editing-audio)
-    - [Parts of an Audio Clip](#parts-of-an-audio-clip)
-    - [Moving Clips](#moving-clips)
-    - [Deleting Clips](#deleting-clips)
-    - [Audio Clip Handles](#audio-clip-handles)
-    - [Splitting a Clip](#splitting-a-clip)
-    - [Duplicating Clips](#duplicating-clips)
-    - [Fade-in/Fade-out](#fade-infade-out)
-    - [Pitch Fade](#pitch-fade)
-    - [Crossfades](#crossfades)
-    - [Drag Crossfade](#drag-crossfade)
-    - [Edge Fades](#edge-fades)
-    - [Copy and Paste](#copy-and-paste)
-    - [Clip Gain, Mute, \& Pan](#clip-gain-mute--pan)
-    - [Reversing Audio Clips](#reversing-audio-clips)
-    - [Merging Clips to One Clip](#merging-clips-to-one-clip)
-    - [Deleting a Section of Audio Removing Space](#deleting-a-section-of-audio-removing-space)
-    - [Edit with Melodyne](#edit-with-melodyne)
-    - [Moving On](#moving-on-9)
-  - [Working With Loops](#working-with-loops)
-    - [Getting Loops Into Waveform](#getting-loops-into-waveform)
-    - [Setting the Edit Tempo](#setting-the-edit-tempo)
-    - [Dragging Loops to a Track](#dragging-loops-to-a-track)
-    - [Dragging in Multiple Clips from the Browser](#dragging-in-multiple-clips-from-the-browser)
-    - [Looping the Loop](#looping-the-loop)
-    - [Duplicating Clips](#duplicating-clips-1)
-    - [Loop Properties](#loop-properties)
-    - [Moving On](#moving-on-10)
-  - [Keyboard Shortcuts](#keyboard-shortcuts)
-    - [Keyboard Shortcuts Page](#keyboard-shortcuts-page)
-    - [Setting a Keyboard Shortcut](#setting-a-keyboard-shortcut)
-    - [Changing a Keyboard Shortcut](#changing-a-keyboard-shortcut)
-    - [Saving Keyboard Shortcuts to a File](#saving-keyboard-shortcuts-to-a-file)
-    - [Loading Keyboard Shortcuts from a File](#loading-keyboard-shortcuts-from-a-file)
-    - [Printing a List of Keyboard Shortcuts](#printing-a-list-of-keyboard-shortcuts)
-    - [Moving On](#moving-on-11)
-  - [Recording Audio](#recording-audio)
-    - [Configure the Input](#configure-the-input)
-    - [The Input Object](#the-input-object)
-    - [Customizing Input Names Globally](#customizing-input-names-globally)
-    - [Customizing Input Names for an Edit](#customizing-input-names-for-an-edit)
-    - [About MIDI Inputs](#about-midi-inputs)
-    - [Setting Up Inputs for Multi-track Recording](#setting-up-inputs-for-multi-track-recording)
-    - [Number of Inputs](#number-of-inputs)
-    - [Enable a Track for Recording](#enable-a-track-for-recording)
-    - [Hit Record](#hit-record)
-    - [Enable Recording for All Inputs at Once](#enable-recording-for-all-inputs-at-once)
-    - [Input Meters](#input-meters)
-    - [Dragging the Input Object Track to Track](#dragging-the-input-object-track-to-track)
-    - [Renaming a Track](#renaming-a-track)
-    - [Recording Steps in Review](#recording-steps-in-review)
-    - [Working with the Click](#working-with-the-click)
-    - [Enabling the Click Track](#enabling-the-click-track)
-    - [Listening on Headphones While Recording](#listening-on-headphones-while-recording)
-    - [Live Input Monitoring](#live-input-monitoring)
-    - [If at First You Don't Succeed](#if-at-first-you-dont-succeed)
-    - [Abort Record and Delete the Take](#abort-record-and-delete-the-take)
-    - [Recording a Stereo Signal](#recording-a-stereo-signal)
-    - [Retrospective Record](#retrospective-record)
-    - [Safe-Record Mode](#safe-record-mode)
-    - [Moving On](#moving-on-12)
-  - [Recording Overdubs](#recording-overdubs)
-    - [Set up the Drum Loop](#set-up-the-drum-loop)
-    - [Get Ready to Record](#get-ready-to-record)
-    - [Record the Rhythm Guitar Part](#record-the-rhythm-guitar-part)
-    - [Doubling the Rhythm Guitar](#doubling-the-rhythm-guitar)
-    - [Overdub a Bassline](#overdub-a-bassline)
-    - [Rename Tracks](#rename-tracks)
-    - [Adding Additional Tracks](#adding-additional-tracks)
-    - [Rearranging Tracks](#rearranging-tracks)
-    - [Adjust the Mix](#adjust-the-mix)
-    - [Moving on](#moving-on-13)
-  - [Clean-up Editing](#clean-up-editing)
-    - [Trimming](#trimming)
-    - [Correcting Small Timing Problems](#correcting-small-timing-problems)
-    - [Correcting Timing by Slip Editing](#correcting-timing-by-slip-editing)
-    - [Fade-outs](#fade-outs)
-    - [Stretch an Ending Note](#stretch-an-ending-note)
-    - [Fixing Clicks at the Edit Points](#fixing-clicks-at-the-edit-points)
-    - [Rendering to a Single Audio Clip](#rendering-to-a-single-audio-clip)
-    - [Moving On](#moving-on-14)
-  - [Warp Time](#warp-time)
-    - [Warp Time Mode](#warp-time-mode)
-    - [The Warp Time Editor](#the-warp-time-editor)
-    - [Working with Warp Points](#working-with-warp-points)
-    - [Warp Points and Snapping](#warp-points-and-snapping)
-    - [Limitations of Warp Time editing](#limitations-of-warp-time-editing)
-    - [Time Stretch Algorithm](#time-stretch-algorithm)
-    - [Moving On](#moving-on-15)
-  - [Loop Recording](#loop-recording)
-    - [Getting into Loop Recording Mode](#getting-into-loop-recording-mode)
-    - [Loop Recording Step-by-Step](#loop-recording-step-by-step)
-    - [Selecting the Best Take](#selecting-the-best-take)
-    - [Unpacking Takes to Tracks](#unpacking-takes-to-tracks)
-    - [Moving on](#moving-on-16)
-  - [Comping](#comping)
-    - [Copy Your Edit](#copy-your-edit)
-    - [Comping Takes](#comping-takes)
-    - [Flatten Comp](#flatten-comp)
-    - [Setting up a Comp Group](#setting-up-a-comp-group)
-    - [Comping Tracks Using a Comp Group](#comping-tracks-using-a-comp-group)
-    - [Comp Group Editor](#comp-group-editor)
-    - [Moving On](#moving-on-17)
-  - [Using an Amp Simulator Plugin](#using-an-amp-simulator-plugin)
-    - [Setting Up the Track](#setting-up-the-track)
-    - [Recording with the Amp Sim](#recording-with-the-amp-sim)
-      - [Guitar \& Impedance](#guitar--impedance)
-    - [Managing Latency](#managing-latency-1)
-    - [Speed of Sound Through Air](#speed-of-sound-through-air)
-    - [Dialing in the Guitar Tone](#dialing-in-the-guitar-tone)
-    - [Using a Tuner Plugin](#using-a-tuner-plugin)
-    - [Moving On](#moving-on-18)
-  - [MIDI Setup](#midi-setup)
-    - [MIDI Drivers](#midi-drivers)
-    - [Set Up the MIDI Inputs](#set-up-the-midi-inputs)
-    - [Naming MIDI Inputs/Outputs](#naming-midi-inputsoutputs)
-    - [Disabling Unused MIDI Inputs](#disabling-unused-midi-inputs)
-    - [Configuring the Track](#configuring-the-track)
-    - [Insert a Synth Plugin](#insert-a-synth-plugin)
-    - [Using a Virtual Keyboard](#using-a-virtual-keyboard)
-    - [Moving On](#moving-on-19)
-  - [MIDI Recording](#midi-recording)
-    - [Setting up a Track](#setting-up-a-track)
-    - [Recording a MIDI Performance](#recording-a-midi-performance)
-    - [Playing Back a MIDI Performance](#playing-back-a-midi-performance)
-    - [Piano Roll View](#piano-roll-view)
-    - [MIDI Record Modes - The *Action* Property](#midi-record-modes---the-action-property)
-      - [Merge Mode](#merge-mode)
-      - [Replace Mode](#replace-mode)
-      - [Overlay Mode](#overlay-mode)
-    - [MIDI Input Quantize](#midi-input-quantize)
-    - [Moving On](#moving-on-20)
-  - [MIDI Loop Recording](#midi-loop-recording)
-    - [Loop Recording in Merge Mode](#loop-recording-in-merge-mode)
-    - [Recording to Prepare for MIDI Comping](#recording-to-prepare-for-midi-comping)
-    - [Comping MIDI Takes](#comping-midi-takes)
-    - [Flattening the Composite to a Single Clip](#flattening-the-composite-to-a-single-clip)
-    - [Moving On](#moving-on-21)
-  - [MIDI Editing](#midi-editing)
-    - [Trimming MIDI Clips](#trimming-midi-clips)
-    - [Moving MIDI Clips](#moving-midi-clips)
-    - [Moving a MIDI Clip Track-to-Track](#moving-a-midi-clip-track-to-track)
-    - [Slip Editing MIDI Clips](#slip-editing-midi-clips)
-    - [Reframing a MIDI Clip](#reframing-a-midi-clip)
-    - [Splitting a MIDI Clip](#splitting-a-midi-clip)
-    - [The MIDI Note Editor](#the-midi-note-editor)
-    - [Setting the Number of Octaves \& Note Height](#setting-the-number-of-octaves--note-height)
-    - [Mouse Wheel Options for MIDI Editing](#mouse-wheel-options-for-midi-editing)
-    - [Basic MIDI Editing - Pitch](#basic-midi-editing---pitch)
-    - [Per Note Automation](#per-note-automation)
-    - [Nudging Notes](#nudging-notes-1)
-    - [Note Length](#note-length)
-    - [Snapping During Note Editing](#snapping-during-note-editing)
-    - [Copying and Duplicating Notes](#copying-and-duplicating-notes)
-    - [Adjusting Pitch and Velocity in Properties](#adjusting-pitch-and-velocity-in-properties)
-    - [Note Start, Length, \& End](#note-start-length--end)
-    - [The Pencil Tool](#the-pencil-tool)
-    - [The Eraser Tool](#the-eraser-tool)
-    - [The Line Tool](#the-line-tool)
-    - [Note Colors](#note-colors)
-    - [Selecting Multiple Notes](#selecting-multiple-notes)
-    - [Editing the Note Velocity](#editing-the-note-velocity)
-    - [Step Entry Mode](#step-entry-mode)
-    - [Hearing Notes While Editing](#hearing-notes-while-editing)
-    - [The Velocity Editor](#the-velocity-editor)
-    - [Editing other Controller Data](#editing-other-controller-data)
-    - [Moving On](#moving-on-22)
-  - [Quantizing MIDI Notes](#quantizing-midi-notes)
-    - [How to Quantize](#how-to-quantize)
-    - [Quantizing Note Lengths](#quantizing-note-lengths)
-    - [Quantizing with Groove](#quantizing-with-groove)
-    - [Defining Groove Templates](#defining-groove-templates)
-    - [Complex Groove Templates](#complex-groove-templates)
-    - [Managing Groove Templates](#managing-groove-templates)
-    - [Moving On](#moving-on-23)
-  - [Step Clips](#step-clips)
-    - [Step Clips Overview](#step-clips-overview)
-    - [Inserting a Step Clip Into the Edit](#inserting-a-step-clip-into-the-edit)
-    - [Programming a Drum Beat with a Step Clip](#programming-a-drum-beat-with-a-step-clip)
-    - [Step Clip Actions \& Properties](#step-clip-actions--properties)
-    - [The Step Clip Footer](#the-step-clip-footer)
-    - [Variation Options](#variation-options)
-    - [Step Clip Variation Actions](#step-clip-variation-actions)
-    - [Step Clip Pattern Section Actions](#step-clip-pattern-section-actions)
-    - [Step Clip Row Properties](#step-clip-row-properties)
-    - [Step Clip Row Actions](#step-clip-row-actions)
-    - [Deleting a Row](#deleting-a-row)
-    - [Velocity Gate Editor](#velocity-gate-editor)
-    - [Looping Step Clips](#looping-step-clips)
-    - [Render a Step Clip to MIDI](#render-a-step-clip-to-midi)
-    - [Step Clip Presets](#step-clip-presets)
-    - [Moving On](#moving-on-24)
-  - [Using Plugins](#using-plugins)
-    - [The In-line Mixer](#the-in-line-mixer)
-    - [Adjusting the Size of the In-line Mixer Section](#adjusting-the-size-of-the-in-line-mixer-section)
-    - [Working with Plugins](#working-with-plugins)
-    - [Assigning a Quick Control Parameter](#assigning-a-quick-control-parameter)
-    - [Third-Party Plugins](#third-party-plugins)
-    - [Searching for Plugins](#searching-for-plugins)
-    - [Using Master Plugins](#using-master-plugins)
-  - [Built-in Effects Plugins](#built-in-effects-plugins)
-    - [Waveform Effects](#waveform-effects)
-    - [Volume \& Pan Plugin](#volume--pan-plugin)
-    - [Level Meter](#level-meter)
-    - [The 4-Band Equalizer](#the-4-band-equalizer)
-    - [Reverb](#reverb)
-    - [Delay](#delay)
-    - [Chorus](#chorus)
-    - [The Phaser](#the-phaser)
-    - [The Compressor/Limiter](#the-compressorlimiter)
-    - [Pitch Shifter](#pitch-shifter)
-    - [The Low/High-Pass Filter](#the-lowhigh-pass-filter)
-    - [Text Plugin](#text-plugin)
-    - [Saving Presets](#saving-presets-1)
-    - [Moving On](#moving-on-25)
-  - [Effects Bus Tracks](#effects-bus-tracks)
-    - [Create the Bus Track](#create-the-bus-track)
-    - [Adding the Effect Plugin](#adding-the-effect-plugin)
-    - [Aux Return Plugin](#aux-return-plugin)
-    - [Adding Aux Sends to the Channels](#adding-aux-sends-to-the-channels)
-    - [Adjusting the Send Level](#adjusting-the-send-level)
-    - [Assigning the Aux Bus](#assigning-the-aux-bus)
-    - [Solo Isolate](#solo-isolate)
-    - [Effects Bus Track Presets](#effects-bus-track-presets)
-    - [Moving On](#moving-on-26)
-  - [Clip Effects](#clip-effects)
-    - [Inserting Plugins on Clips](#inserting-plugins-on-clips)
-    - [Removing Clip Plugins](#removing-clip-plugins)
-    - [Creative Uses](#creative-uses)
-    - [Echo Throw Example](#echo-throw-example)
-    - [Moving On](#moving-on-27)
-  - [Folder Tracks](#folder-tracks)
-    - [Creating a Folder Track](#creating-a-folder-track)
-    - [Working with Folder Tracks](#working-with-folder-tracks)
-    - [The Folder Track VCA](#the-folder-track-vca)
-    - [Editing With Folder Tracks](#editing-with-folder-tracks)
-    - [Automating a Fade within a Folder Track](#automating-a-fade-within-a-folder-track)
-    - [Moving On](#moving-on-28)
-  - [Submix Tracks](#submix-tracks)
-    - [Creating a Submix Track](#creating-a-submix-track)
-    - [Working with Submix Tracks](#working-with-submix-tracks)
-    - [Creating an Old School Submix Track](#creating-an-old-school-submix-track)
-  - [Automation](#automation)
-    - [Activating Automation on a Track](#activating-automation-on-a-track)
-    - [Choosing What to Automate](#choosing-what-to-automate)
-    - [Adding Points to the Automation Curve](#adding-points-to-the-automation-curve)
-    - [Automating Fade-ins and Fade-outs](#automating-fade-ins-and-fade-outs)
-    - [Converting a Clip Fade-in or Fade-out to Automation](#converting-a-clip-fade-in-or-fade-out-to-automation)
-    - [Reading Automation](#reading-automation)
-    - [Automation Curve Properties](#automation-curve-properties)
-    - [How to Find Out What Automation is Active for a Track](#how-to-find-out-what-automation-is-active-for-a-track)
-    - [Remap on Tempo Change](#remap-on-tempo-change)
-    - [Writing Automation on the Fly](#writing-automation-on-the-fly)
-    - [Automation Lock](#automation-lock)
-    - [Moving On](#moving-on-29)
-  - [Mixing Down](#mixing-down)
-    - [Master Section Processing](#master-section-processing)
-    - [Exporting to a WAV File](#exporting-to-a-wav-file)
-    - [Locating the Exported File](#locating-the-exported-file)
-    - [Exporting to an MP3 File](#exporting-to-an-mp3-file)
-    - [Additional Render Properties](#additional-render-properties)
-    - [Moving On](#moving-on-30)
-  - [Macros](#macros)
-    - [Script Editor](#script-editor)
-    - [Creating a Macro](#creating-a-macro)
-    - [Deleting a Macro](#deleting-a-macro)
-    - [Programming a Macro](#programming-a-macro)
-    - [Running a Macro](#running-a-macro)
-    - [Javascript Programming](#javascript-programming)
-    - [Hover Tooltip](#hover-tooltip)
-    - [RTZ Macro Example](#rtz-macro-example)
-    - [Merge Clips Macro Example](#merge-clips-macro-example)
-    - [Importing and Exporting Macros](#importing-and-exporting-macros)
-    - [TSC Code Samples](#tsc-code-samples)
-    - [My Code Samples](#my-code-samples)
-    - [Moving On](#moving-on-31)
-  - [New in Waveform Version 8](#new-in-waveform-version-8)
-    - [Tracktion 7 New Features](#tracktion-7-new-features)
-    - [New Interface Look](#new-interface-look)
-    - [Compact Toolbar](#compact-toolbar)
-    - [Working with Properties in Compact Mode](#working-with-properties-in-compact-mode)
-    - [Keyboard Shortcut to Toggle the Toolbar](#keyboard-shortcut-to-toggle-the-toolbar)
-    - [Browser Position](#browser-position)
-    - [Multiple Browser Panes](#multiple-browser-panes)
-    - [Synchronized Previews](#synchronized-previews)
-    - [Zoom Tool](#zoom-tool)
-    - [Project Tab - Three Column View](#project-tab---three-column-view)
-    - [Project Tab - Edit Previews](#project-tab---edit-previews)
-    - [Project Tab - Get Demo Songs](#project-tab---get-demo-songs)
-    - [Drag to Set In-marker \& Out-marker](#drag-to-set-in-marker--out-marker)
-    - [Auto Show Panels](#auto-show-panels)
-    - [Visual Plugin Selector](#visual-plugin-selector)
-    - [Group Clips](#group-clips)
-    - [Linked Clips](#linked-clips)
-    - [Automation Patterns](#automation-patterns)
-    - [Automation Ramps](#automation-ramps)
-    - [Plugin Sidechains](#plugin-sidechains)
-    - [First Run Setup Progress](#first-run-setup-progress)
-    - [Scroll Behaviour](#scroll-behaviour)
-    - [Track LFOs](#track-lfos)
-    - [Clip Layer Effects](#clip-layer-effects)
-    - [Updated Plugin Racks](#updated-plugin-racks)
-    - [Moving on](#moving-on-32)
-  - [Visual Plugin Selector](#visual-plugin-selector-1)
-    - [Using the Visual Plugin Selector](#using-the-visual-plugin-selector)
-    - [Determining Plugin Technology](#determining-plugin-technology)
-    - [Customizing the Thumbnail Image](#customizing-the-thumbnail-image)
-    - [Scanning to Capture Thumbnails](#scanning-to-capture-thumbnails)
-    - [Opening Visual Plugin Selector with a Shortcut](#opening-visual-plugin-selector-with-a-shortcut)
-  - [Track LFOs](#track-lfos-1)
-    - [Inserting a Track LFO](#inserting-a-track-lfo)
-    - [Track LFO Properties](#track-lfo-properties)
-    - [Other Properties](#other-properties)
-    - [Removing LFO Assignments](#removing-lfo-assignments)
-    - [Video Tutorial](#video-tutorial)
-    - [Moving On](#moving-on-33)
-  - [Clip Layer Effects](#clip-layer-effects-1)
-    - [Volume - Volume](#volume---volume)
-    - [Volume - Fade](#volume---fade)
-    - [Volume - Step](#volume---step)
-    - [Time/Pitch - Pitch Shift](#timepitch---pitch-shift)
-    - [Time/Pitch - Tape Stop/Start (Pitch Fade)](#timepitch---tape-stopstart-pitch-fade)
-    - [Time/Pitch - Warp Time](#timepitch---warp-time)
-    - [Effects - Plugin Layer](#effects---plugin-layer)
-    - [Effects - Reverse Clip Layer](#effects---reverse-clip-layer)
-    - [Mastering - Normalise Layer](#mastering---normalise-layer)
-    - [Mastering - Mono Layer](#mastering---mono-layer)
-    - [Mastering - Phase Invert Layer](#mastering---phase-invert-layer)
-    - [Moving On](#moving-on-34)
-  - [MIDI Effects](#midi-effects)
-    - [Waveform Effects](#waveform-effects-1)
-    - [Waveform Utilities](#waveform-utilities)
-  - [Clip Launcher](#clip-launcher)
-    - [Playback](#playback)
-      - [Playing and stopping clips](#playing-and-stopping-clips)
-      - [Scenes](#scenes)
-      - [Clip/Slot Properties](#clipslot-properties)
-    - [Recording](#recording)
-    - [Performance Recording](#performance-recording)
-    - [Sequencing (Follow Actions)](#sequencing-follow-actions)
-      - [Global Actions](#global-actions)
-      - [Track Scope](#track-scope)
-      - [Other Scopes](#other-scopes)
-      - [Action Probabilities](#action-probabilities)
-    - [External Controllers](#external-controllers)
-      - [Configuration](#configuration)
-      - [Playback and Recording](#playback-and-recording)
-      - [Mixer Control](#mixer-control)
-- [Reference Section](#reference-section)
-  - [Reference: Settings \> Appearance](#reference-settings--appearance)
-    - [Controls and Parameters by Section](#controls-and-parameters-by-section)
-      - [Language](#language)
-      - [Look and Feel](#look-and-feel)
-      - [Browser](#browser)
-      - [Clips](#clips-1)
-      - [Tracks](#tracks)
-      - [MIDI Note Colour](#midi-note-colour)
-  - [Reference: Settings \> General](#reference-settings--general)
-    - [Controls and Parameters on the Page by Section](#controls-and-parameters-on-the-page-by-section)
-      - [Profile](#profile)
-      - [Startup](#startup)
-      - [Browser](#browser-1)
-      - [Editing](#editing)
-      - [Features](#features)
-      - [Meters](#meters)
-      - [MIDI](#midi)
-      - [Mixing Defaults](#mixing-defaults)
-      - [Mouse](#mouse)
-      - [Plugin Windows](#plugin-windows)
-      - [Saving](#saving)
-      - [Track Inputs](#track-inputs)
-  - [Reference: Settings \> Plugins](#reference-settings--plugins)
-    - [Controls and Parameters](#controls-and-parameters)
-      - [Scanning for Plugins](#scanning-for-plugins)
-  - [Reference: Settings \> Advanced](#reference-settings--advanced)
-    - [Controls and Parameters on the Advanced Page by Section:](#controls-and-parameters-on-the-advanced-page-by-section)
-      - [Application](#application)
-      - [Audio Engine](#audio-engine)
-      - [Automation](#automation-1)
-      - [Experimental](#experimental)
-      - [Low Latency Mode](#low-latency-mode)
-      - [MIDI](#midi-1)
-      - [Performance](#performance)
-      - [Plugin Processing](#plugin-processing)
-      - [Source Files](#source-files)
-  - [Appendix A - Video Links](#appendix-a---video-links)
-    - [Creating a Tempo Map](#creating-a-tempo-map)
-    - [Punch In/Out on the fly](#punch-inout-on-the-fly)
-    - [Tracktion Compressor Sidechain](#tracktion-compressor-sidechain)
-    - [Track Tags](#track-tags)
-    - [Automation Improvements](#automation-improvements)
-    - [Insert Plugin](#insert-plugin)
-    - [Creating a Submix](#creating-a-submix)
-    - [Basic Audio Editing](#basic-audio-editing)
-    - [Warp Time](#warp-time-1)
-    - [Pitch Fade](#pitch-fade-1)
-    - [Comp Groups](#comp-groups)
-    - [Merge Selected Clips](#merge-selected-clips)
-    - [Step Clips Overview](#step-clips-overview-1)
-    - [Step Clips Velocity/Gate](#step-clips-velocitygate)
-    - [Step Clips Randomize Each Step](#step-clips-randomize-each-step)
-    - [Step Clips Groove](#step-clips-groove)
-    - [Step Clips Route Channels to Different Synths](#step-clips-route-channels-to-different-synths)
-    - [Drag to Set the In-marker and Out-marker](#drag-to-set-the-in-marker-and-out-marker)
-    - [Track LFOs Demonstration](#track-lfos-demonstration)
-    - [Sync Preview with Multiple Browsers](#sync-preview-with-multiple-browsers)
-    - [How to Invoke Melodyne](#how-to-invoke-melodyne)
-    - [Automation Patterns and Ramps](#automation-patterns-and-ramps)
+- [About This Book](#about-this-book)
+  - [Tracktion Waveform User Guide - A Work In Process](#tracktion-waveform-user-guide---a-work-in-process)
+  - [Suggestion: Don't Print](#suggestion-dont-print)
+- [Introduction](#introduction)
+  - [What's in the Book?](#whats-in-the-book)
+  - [Video Resources](#video-resources)
+  - [Setting Tracktion Keyboard Shortcuts](#setting-tracktion-keyboard-shortcuts)
+  - [Modifier Keys Conventions](#modifier-keys-conventions)
+  - [Moving On](#moving-on)
+- [Installing the Demo Projects](#installing-the-demo-projects)
+  - [Establish a Waveform Projects Folder](#establish-a-waveform-projects-folder)
+  - [Project Tab: Get Demo Songs](#project-tab-get-demo-songs)
+  - [Moving On](#moving-on-1)
+- [Audio Device Setup](#audio-device-setup)
+  - [Audio Device Setup Setup on macOS](#audio-device-setup-setup-on-macos)
+  - [Audio Device Setup in Windows](#audio-device-setup-in-windows)
+  - [Choosing the Audio Interface](#choosing-the-audio-interface)
+  - [Setting the Sample Rate](#setting-the-sample-rate)
+  - [Testing for Audio Playback](#testing-for-audio-playback)
+  - [About Latency](#about-latency)
+  - [Managing Latency](#managing-latency)
+  - [Calibrating Input Latency Compensation](#calibrating-input-latency-compensation)
+  - [Resetting to the Defaults](#resetting-to-the-defaults)
+  - [Advanced Audio Device Settings](#advanced-audio-device-settings)
+  - [Moving On](#moving-on-2)
+- [Basic Navigation](#basic-navigation)
+  - [Tabs and Menus](#tabs-and-menus)
+  - [Controls Panel / Toolbar](#controls-panel--toolbar)
+  - [Pop-up Help](#pop-up-help)
+  - [Roll-over Help](#roll-over-help)
+  - [Creating a Project](#creating-a-project)
+  - [Opening the Edit](#opening-the-edit)
+  - [The Edit Tab](#the-edit-tab)
+  - [Basic Navigation](#basic-navigation-1)
+  - [Zooming In and Out](#zooming-in-and-out)
+  - [Positioning the Cursor](#positioning-the-cursor)
+  - [Changing the Tempo](#changing-the-tempo)
+  - [Changing Tempo at a Specific Bar](#changing-tempo-at-a-specific-bar)
+  - [Offsetting and Scaling the Tempo Curve](#offsetting-and-scaling-the-tempo-curve)
+  - [Moving On](#moving-on-3)
+- [Getting Help](#getting-help)
+  - [Pop-up Help](#pop-up-help-1)
+  - [Roll-over Help](#roll-over-help-1)
+  - [Quick Start Guide](#quick-start-guide)
+  - [Keyboard Shortcut List](#keyboard-shortcut-list)
+  - [Tracktion Videos](#tracktion-videos)
+  - [Tracktion Forums](#tracktion-forums)
+  - [Tracktion Support](#tracktion-support)
+  - [Moving On](#moving-on-4)
+- [The Edit Tab](#the-edit-tab-1)
+  - [The Parts of a Waveform Edit](#the-parts-of-a-waveform-edit)
+  - [The Browser](#the-browser)
+  - [The Arrangement](#the-arrangement)
+  - [Timeline](#timeline)
+  - [The Track Section](#the-track-section)
+  - [Clips](#clips)
+  - [The Mixer](#the-mixer)
+  - [The Controls Panel](#the-controls-panel)
+  - [The Menu Section](#the-menu-section)
+  - [Properties Section](#properties-section)
+  - [Master Section](#master-section)
+  - [Master Section Buttons](#master-section-buttons)
+  - [Moving On](#moving-on-5)
+- [The Browser](#the-browser-1)
+  - [Browser Files Tab](#browser-files-tab)
+  - [Browser Presets Tab](#browser-presets-tab)
+  - [Saving Presets](#saving-presets)
+  - [Using Presets](#using-presets)
+  - [Applying Presets](#applying-presets)
+  - [Tracks Tab](#tracks-tab)
+  - [Search Tab](#search-tab)
+  - [Notifications Tab](#notifications-tab)
+  - [Markers Tab](#markers-tab)
+  - [Clipboard Tab](#clipboard-tab)
+  - [Moving On](#moving-on-6)
+- [Using Markers](#using-markers)
+  - [In-marker \& Out-marker](#in-marker--out-marker)
+  - [Navigate Using the In-marker \& Out-marker](#navigate-using-the-in-marker--out-marker)
+  - [Zooming to the In-marker/Out-marker](#zooming-to-the-in-markerout-marker)
+  - [Looping Playback Over the Marked Region](#looping-playback-over-the-marked-region)
+  - [Auto Punch and the Marked Region](#auto-punch-and-the-marked-region)
+  - [The Marker Track](#the-marker-track)
+  - [Adding Markers](#adding-markers)
+  - [Marker Clip Properties](#marker-clip-properties)
+  - [Navigating by Markers](#navigating-by-markers)
+  - [The Browser Markers Tab](#the-browser-markers-tab)
+  - [Renumbering Markers](#renumbering-markers)
+  - [Adjust Markers (Wave File Markers)](#adjust-markers-wave-file-markers)
+  - [Moving On](#moving-on-7)
+- [Selecting and Snapping](#selecting-and-snapping)
+  - [Selecting a Clip](#selecting-a-clip)
+  - [Auditioning a Clip](#auditioning-a-clip)
+  - [Selecting Multiple Clips](#selecting-multiple-clips)
+  - [Shift Selecting Clips](#shift-selecting-clips)
+  - [Deselecting Clips](#deselecting-clips)
+  - [Using Snap-to-Grid](#using-snap-to-grid)
+  - [Enable/Disable Snap-to-Grid](#enabledisable-snap-to-grid)
+  - [About Snap Resolution](#about-snap-resolution)
+  - [Snapping Clips to the Grid](#snapping-clips-to-the-grid)
+  - [Snapping the Cursor to the Grid](#snapping-the-cursor-to-the-grid)
+  - [Snapping Clips to Other Clips](#snapping-clips-to-other-clips)
+  - [Overriding Snap-to-Grid](#overriding-snap-to-grid)
+  - [Nudging Clips](#nudging-clips)
+  - [Nudging Notes](#nudging-notes)
+  - [Moving On](#moving-on-8)
+- [Audio Clips and Editing Audio](#audio-clips-and-editing-audio)
+  - [Parts of an Audio Clip](#parts-of-an-audio-clip)
+  - [Moving Clips](#moving-clips)
+  - [Deleting Clips](#deleting-clips)
+  - [Audio Clip Handles](#audio-clip-handles)
+  - [Splitting a Clip](#splitting-a-clip)
+  - [Duplicating Clips](#duplicating-clips)
+  - [Fade-in/Fade-out](#fade-infade-out)
+  - [Pitch Fade](#pitch-fade)
+  - [Crossfades](#crossfades)
+  - [Drag Crossfade](#drag-crossfade)
+  - [Edge Fades](#edge-fades)
+  - [Copy and Paste](#copy-and-paste)
+  - [Clip Gain, Mute, \& Pan](#clip-gain-mute--pan)
+  - [Reversing Audio Clips](#reversing-audio-clips)
+  - [Merging Clips to One Clip](#merging-clips-to-one-clip)
+  - [Deleting a Section of Audio Removing Space](#deleting-a-section-of-audio-removing-space)
+  - [Edit with Melodyne](#edit-with-melodyne)
+  - [Moving On](#moving-on-9)
+- [Working With Loops](#working-with-loops)
+  - [Getting Loops Into Waveform](#getting-loops-into-waveform)
+  - [Setting the Edit Tempo](#setting-the-edit-tempo)
+  - [Dragging Loops to a Track](#dragging-loops-to-a-track)
+  - [Dragging in Multiple Clips from the Browser](#dragging-in-multiple-clips-from-the-browser)
+  - [Looping the Loop](#looping-the-loop)
+  - [Duplicating Clips](#duplicating-clips-1)
+  - [Loop Properties](#loop-properties)
+  - [Moving On](#moving-on-10)
+- [Keyboard Shortcuts](#keyboard-shortcuts)
+  - [Keyboard Shortcuts Page](#keyboard-shortcuts-page)
+  - [Setting a Keyboard Shortcut](#setting-a-keyboard-shortcut)
+  - [Changing a Keyboard Shortcut](#changing-a-keyboard-shortcut)
+  - [Saving Keyboard Shortcuts to a File](#saving-keyboard-shortcuts-to-a-file)
+  - [Loading Keyboard Shortcuts from a File](#loading-keyboard-shortcuts-from-a-file)
+  - [Printing a List of Keyboard Shortcuts](#printing-a-list-of-keyboard-shortcuts)
+  - [Moving On](#moving-on-11)
+- [Recording Audio](#recording-audio)
+  - [Configure the Input](#configure-the-input)
+  - [The Input Object](#the-input-object)
+  - [Customizing Input Names Globally](#customizing-input-names-globally)
+  - [Customizing Input Names for an Edit](#customizing-input-names-for-an-edit)
+  - [About MIDI Inputs](#about-midi-inputs)
+  - [Setting Up Inputs for Multi-track Recording](#setting-up-inputs-for-multi-track-recording)
+  - [Number of Inputs](#number-of-inputs)
+  - [Enable a Track for Recording](#enable-a-track-for-recording)
+  - [Hit Record](#hit-record)
+  - [Enable Recording for All Inputs at Once](#enable-recording-for-all-inputs-at-once)
+  - [Input Meters](#input-meters)
+  - [Dragging the Input Object Track to Track](#dragging-the-input-object-track-to-track)
+  - [Renaming a Track](#renaming-a-track)
+  - [Recording Steps in Review](#recording-steps-in-review)
+  - [Working with the Click](#working-with-the-click)
+  - [Enabling the Click Track](#enabling-the-click-track)
+  - [Listening on Headphones While Recording](#listening-on-headphones-while-recording)
+  - [Live Input Monitoring](#live-input-monitoring)
+  - [If at First You Don't Succeed](#if-at-first-you-dont-succeed)
+  - [Abort Record and Delete the Take](#abort-record-and-delete-the-take)
+  - [Recording a Stereo Signal](#recording-a-stereo-signal)
+  - [Retrospective Record](#retrospective-record)
+  - [Safe-Record Mode](#safe-record-mode)
+  - [Moving On](#moving-on-12)
+- [Recording Overdubs](#recording-overdubs)
+  - [Set up the Drum Loop](#set-up-the-drum-loop)
+  - [Get Ready to Record](#get-ready-to-record)
+  - [Record the Rhythm Guitar Part](#record-the-rhythm-guitar-part)
+  - [Doubling the Rhythm Guitar](#doubling-the-rhythm-guitar)
+  - [Overdub a Bassline](#overdub-a-bassline)
+  - [Rename Tracks](#rename-tracks)
+  - [Adding Additional Tracks](#adding-additional-tracks)
+  - [Rearranging Tracks](#rearranging-tracks)
+  - [Adjust the Mix](#adjust-the-mix)
+  - [Moving on](#moving-on-13)
+- [Clean-up Editing](#clean-up-editing)
+  - [Trimming](#trimming)
+  - [Correcting Small Timing Problems](#correcting-small-timing-problems)
+  - [Correcting Timing by Slip Editing](#correcting-timing-by-slip-editing)
+  - [Fade-outs](#fade-outs)
+  - [Stretch an Ending Note](#stretch-an-ending-note)
+  - [Fixing Clicks at the Edit Points](#fixing-clicks-at-the-edit-points)
+  - [Rendering to a Single Audio Clip](#rendering-to-a-single-audio-clip)
+  - [Moving On](#moving-on-14)
+- [Warp Time](#warp-time)
+  - [Warp Time Mode](#warp-time-mode)
+  - [The Warp Time Editor](#the-warp-time-editor)
+  - [Working with Warp Points](#working-with-warp-points)
+  - [Warp Points and Snapping](#warp-points-and-snapping)
+  - [Limitations of Warp Time editing](#limitations-of-warp-time-editing)
+  - [Time Stretch Algorithm](#time-stretch-algorithm)
+  - [Moving On](#moving-on-15)
+- [Loop Recording](#loop-recording)
+  - [Getting into Loop Recording Mode](#getting-into-loop-recording-mode)
+  - [Loop Recording Step-by-Step](#loop-recording-step-by-step)
+  - [Selecting the Best Take](#selecting-the-best-take)
+  - [Unpacking Takes to Tracks](#unpacking-takes-to-tracks)
+  - [Moving on](#moving-on-16)
+- [Comping](#comping)
+  - [Copy Your Edit](#copy-your-edit)
+  - [Comping Takes](#comping-takes)
+  - [Flatten Comp](#flatten-comp)
+  - [Setting up a Comp Group](#setting-up-a-comp-group)
+  - [Comping Tracks Using a Comp Group](#comping-tracks-using-a-comp-group)
+  - [Comp Group Editor](#comp-group-editor)
+  - [Moving On](#moving-on-17)
+- [Using an Amp Simulator Plugin](#using-an-amp-simulator-plugin)
+  - [Setting Up the Track](#setting-up-the-track)
+  - [Recording with the Amp Sim](#recording-with-the-amp-sim)
+  - [Guitar \& Impedance](#guitar--impedance)
+  - [Managing Latency](#managing-latency-1)
+  - [Speed of Sound Through Air](#speed-of-sound-through-air)
+  - [Dialing in the Guitar Tone](#dialing-in-the-guitar-tone)
+  - [Using a Tuner Plugin](#using-a-tuner-plugin)
+  - [Moving On](#moving-on-18)
+- [MIDI Setup](#midi-setup)
+  - [MIDI Drivers](#midi-drivers)
+  - [Set Up the MIDI Inputs](#set-up-the-midi-inputs)
+  - [Naming MIDI Inputs/Outputs](#naming-midi-inputsoutputs)
+  - [Disabling Unused MIDI Inputs](#disabling-unused-midi-inputs)
+  - [Configuring the Track](#configuring-the-track)
+  - [Insert a Synth Plugin](#insert-a-synth-plugin)
+  - [Using a Virtual Keyboard](#using-a-virtual-keyboard)
+  - [Moving On](#moving-on-19)
+- [MIDI Recording](#midi-recording)
+  - [Setting up a Track](#setting-up-a-track)
+  - [Recording a MIDI Performance](#recording-a-midi-performance)
+  - [Playing Back a MIDI Performance](#playing-back-a-midi-performance)
+  - [Piano Roll View](#piano-roll-view)
+  - [MIDI Record Modes - The *Action* Property](#midi-record-modes---the-action-property)
+  - [Merge Mode](#merge-mode)
+  - [Replace Mode](#replace-mode)
+  - [Overlay Mode](#overlay-mode)
+  - [MIDI Input Quantize](#midi-input-quantize)
+  - [Moving On](#moving-on-20)
+- [MIDI Loop Recording](#midi-loop-recording)
+  - [Loop Recording in Merge Mode](#loop-recording-in-merge-mode)
+  - [Recording to Prepare for MIDI Comping](#recording-to-prepare-for-midi-comping)
+  - [Comping MIDI Takes](#comping-midi-takes)
+  - [Flattening the Composite to a Single Clip](#flattening-the-composite-to-a-single-clip)
+  - [Moving On](#moving-on-21)
+- [MIDI Editing](#midi-editing)
+  - [Trimming MIDI Clips](#trimming-midi-clips)
+  - [Moving MIDI Clips](#moving-midi-clips)
+  - [Moving a MIDI Clip Track-to-Track](#moving-a-midi-clip-track-to-track)
+  - [Slip Editing MIDI Clips](#slip-editing-midi-clips)
+  - [Reframing a MIDI Clip](#reframing-a-midi-clip)
+  - [Splitting a MIDI Clip](#splitting-a-midi-clip)
+  - [The MIDI Note Editor](#the-midi-note-editor)
+  - [Setting the Number of Octaves \& Note Height](#setting-the-number-of-octaves--note-height)
+  - [Mouse Wheel Options for MIDI Editing](#mouse-wheel-options-for-midi-editing)
+  - [Basic MIDI Editing - Pitch](#basic-midi-editing---pitch)
+  - [Per Note Automation](#per-note-automation)
+  - [Nudging Notes](#nudging-notes-1)
+  - [Note Length](#note-length)
+  - [Snapping During Note Editing](#snapping-during-note-editing)
+  - [Copying and Duplicating Notes](#copying-and-duplicating-notes)
+  - [Adjusting Pitch and Velocity in Properties](#adjusting-pitch-and-velocity-in-properties)
+  - [Note Start, Length, \& End](#note-start-length--end)
+  - [The Pencil Tool](#the-pencil-tool)
+  - [The Eraser Tool](#the-eraser-tool)
+  - [The Line Tool](#the-line-tool)
+  - [Note Colors](#note-colors)
+  - [Selecting Multiple Notes](#selecting-multiple-notes)
+  - [Editing the Note Velocity](#editing-the-note-velocity)
+  - [Step Entry Mode](#step-entry-mode)
+  - [Hearing Notes While Editing](#hearing-notes-while-editing)
+  - [The Velocity Editor](#the-velocity-editor)
+  - [Editing other Controller Data](#editing-other-controller-data)
+  - [Moving On](#moving-on-22)
+- [Quantizing MIDI Notes](#quantizing-midi-notes)
+  - [How to Quantize](#how-to-quantize)
+  - [Quantizing Note Lengths](#quantizing-note-lengths)
+  - [Quantizing with Groove](#quantizing-with-groove)
+  - [Defining Groove Templates](#defining-groove-templates)
+  - [Complex Groove Templates](#complex-groove-templates)
+  - [Managing Groove Templates](#managing-groove-templates)
+  - [Moving On](#moving-on-23)
+- [Step Clips](#step-clips)
+  - [Step Clips Overview](#step-clips-overview)
+  - [Inserting a Step Clip Into the Edit](#inserting-a-step-clip-into-the-edit)
+  - [Programming a Drum Beat with a Step Clip](#programming-a-drum-beat-with-a-step-clip)
+  - [Step Clip Actions \& Properties](#step-clip-actions--properties)
+  - [The Step Clip Footer](#the-step-clip-footer)
+  - [Variation Options](#variation-options)
+  - [Step Clip Variation Actions](#step-clip-variation-actions)
+  - [Step Clip Pattern Section Actions](#step-clip-pattern-section-actions)
+  - [Step Clip Row Properties](#step-clip-row-properties)
+  - [Step Clip Row Actions](#step-clip-row-actions)
+  - [Deleting a Row](#deleting-a-row)
+  - [Velocity Gate Editor](#velocity-gate-editor)
+  - [Looping Step Clips](#looping-step-clips)
+  - [Render a Step Clip to MIDI](#render-a-step-clip-to-midi)
+  - [Step Clip Presets](#step-clip-presets)
+  - [Moving On](#moving-on-24)
+- [Using Plugins](#using-plugins)
+  - [The In-line Mixer](#the-in-line-mixer)
+  - [Adjusting the Size of the In-line Mixer Section](#adjusting-the-size-of-the-in-line-mixer-section)
+  - [Working with Plugins](#working-with-plugins)
+  - [Assigning a Quick Control Parameter](#assigning-a-quick-control-parameter)
+  - [Third-Party Plugins](#third-party-plugins)
+  - [Searching for Plugins](#searching-for-plugins)
+  - [Using Master Plugins](#using-master-plugins)
+- [Built-in Effects Plugins](#built-in-effects-plugins)
+  - [Waveform Effects](#waveform-effects)
+  - [Volume \& Pan Plugin](#volume--pan-plugin)
+  - [Level Meter](#level-meter)
+  - [The 4-Band Equalizer](#the-4-band-equalizer)
+  - [Reverb](#reverb)
+  - [Delay](#delay)
+  - [Chorus](#chorus)
+  - [The Phaser](#the-phaser)
+  - [The Compressor/Limiter](#the-compressorlimiter)
+  - [Pitch Shifter](#pitch-shifter)
+  - [The Low/High-Pass Filter](#the-lowhigh-pass-filter)
+  - [Text Plugin](#text-plugin)
+  - [Saving Presets](#saving-presets-1)
+  - [Moving On](#moving-on-25)
+- [Effects Bus Tracks](#effects-bus-tracks)
+  - [Create the Bus Track](#create-the-bus-track)
+  - [Adding the Effect Plugin](#adding-the-effect-plugin)
+  - [Aux Return Plugin](#aux-return-plugin)
+  - [Adding Aux Sends to the Channels](#adding-aux-sends-to-the-channels)
+  - [Adjusting the Send Level](#adjusting-the-send-level)
+  - [Assigning the Aux Bus](#assigning-the-aux-bus)
+  - [Solo Isolate](#solo-isolate)
+  - [Effects Bus Track Presets](#effects-bus-track-presets)
+  - [Moving On](#moving-on-26)
+- [Clip Effects](#clip-effects)
+  - [Inserting Plugins on Clips](#inserting-plugins-on-clips)
+  - [Removing Clip Plugins](#removing-clip-plugins)
+  - [Creative Uses](#creative-uses)
+  - [Echo Throw Example](#echo-throw-example)
+  - [Moving On](#moving-on-27)
+- [Folder Tracks](#folder-tracks)
+  - [Creating a Folder Track](#creating-a-folder-track)
+  - [Working with Folder Tracks](#working-with-folder-tracks)
+  - [The Folder Track VCA](#the-folder-track-vca)
+  - [Editing With Folder Tracks](#editing-with-folder-tracks)
+  - [Automating a Fade within a Folder Track](#automating-a-fade-within-a-folder-track)
+  - [Moving On](#moving-on-28)
+- [Submix Tracks](#submix-tracks)
+  - [Creating a Submix Track](#creating-a-submix-track)
+  - [Working with Submix Tracks](#working-with-submix-tracks)
+  - [Creating an Old School Submix Track](#creating-an-old-school-submix-track)
+- [Automation](#automation)
+  - [Activating Automation on a Track](#activating-automation-on-a-track)
+  - [Choosing What to Automate](#choosing-what-to-automate)
+  - [Adding Points to the Automation Curve](#adding-points-to-the-automation-curve)
+  - [Automating Fade-ins and Fade-outs](#automating-fade-ins-and-fade-outs)
+  - [Converting a Clip Fade-in or Fade-out to Automation](#converting-a-clip-fade-in-or-fade-out-to-automation)
+  - [Reading Automation](#reading-automation)
+  - [Automation Curve Properties](#automation-curve-properties)
+  - [How to Find Out What Automation is Active for a Track](#how-to-find-out-what-automation-is-active-for-a-track)
+  - [Remap on Tempo Change](#remap-on-tempo-change)
+  - [Writing Automation on the Fly](#writing-automation-on-the-fly)
+  - [Automation Lock](#automation-lock)
+  - [Moving On](#moving-on-29)
+- [Mixing Down](#mixing-down)
+  - [Master Section Processing](#master-section-processing)
+  - [Exporting to a WAV File](#exporting-to-a-wav-file)
+  - [Locating the Exported File](#locating-the-exported-file)
+  - [Exporting to an MP3 File](#exporting-to-an-mp3-file)
+  - [Additional Render Properties](#additional-render-properties)
+  - [Moving On](#moving-on-30)
+- [Macros](#macros)
+  - [Script Editor](#script-editor)
+  - [Creating a Macro](#creating-a-macro)
+  - [Deleting a Macro](#deleting-a-macro)
+  - [Programming a Macro](#programming-a-macro)
+  - [Running a Macro](#running-a-macro)
+  - [Javascript Programming](#javascript-programming)
+  - [Hover Tooltip](#hover-tooltip)
+  - [RTZ Macro Example](#rtz-macro-example)
+  - [Merge Clips Macro Example](#merge-clips-macro-example)
+  - [Importing and Exporting Macros](#importing-and-exporting-macros)
+  - [TSC Code Samples](#tsc-code-samples)
+  - [My Code Samples](#my-code-samples)
+  - [Moving On](#moving-on-31)
+- [New in Waveform Version 8](#new-in-waveform-version-8)
+  - [Tracktion 7 New Features](#tracktion-7-new-features)
+  - [New Interface Look](#new-interface-look)
+  - [Compact Toolbar](#compact-toolbar)
+  - [Working with Properties in Compact Mode](#working-with-properties-in-compact-mode)
+  - [Keyboard Shortcut to Toggle the Toolbar](#keyboard-shortcut-to-toggle-the-toolbar)
+  - [Browser Position](#browser-position)
+  - [Multiple Browser Panes](#multiple-browser-panes)
+  - [Synchronized Previews](#synchronized-previews)
+  - [Zoom Tool](#zoom-tool)
+  - [Project Tab - Three Column View](#project-tab---three-column-view)
+  - [Project Tab - Edit Previews](#project-tab---edit-previews)
+  - [Project Tab - Get Demo Songs](#project-tab---get-demo-songs)
+  - [Drag to Set In-marker \& Out-marker](#drag-to-set-in-marker--out-marker)
+  - [Auto Show Panels](#auto-show-panels)
+  - [Visual Plugin Selector](#visual-plugin-selector)
+  - [Group Clips](#group-clips)
+  - [Linked Clips](#linked-clips)
+  - [Automation Patterns](#automation-patterns)
+  - [Automation Ramps](#automation-ramps)
+  - [Plugin Sidechains](#plugin-sidechains)
+  - [First Run Setup Progress](#first-run-setup-progress)
+  - [Scroll Behaviour](#scroll-behaviour)
+  - [Track LFOs](#track-lfos)
+  - [Clip Layer Effects](#clip-layer-effects)
+  - [Updated Plugin Racks](#updated-plugin-racks)
+  - [Moving on](#moving-on-32)
+- [Visual Plugin Selector](#visual-plugin-selector-1)
+  - [Using the Visual Plugin Selector](#using-the-visual-plugin-selector)
+  - [Determining Plugin Technology](#determining-plugin-technology)
+  - [Customizing the Thumbnail Image](#customizing-the-thumbnail-image)
+  - [Scanning to Capture Thumbnails](#scanning-to-capture-thumbnails)
+  - [Opening Visual Plugin Selector with a Shortcut](#opening-visual-plugin-selector-with-a-shortcut)
+- [Track LFOs](#track-lfos-1)
+  - [Inserting a Track LFO](#inserting-a-track-lfo)
+  - [Track LFO Properties](#track-lfo-properties)
+  - [Other Properties](#other-properties)
+  - [Removing LFO Assignments](#removing-lfo-assignments)
+  - [Video Tutorial](#video-tutorial)
+  - [Moving On](#moving-on-33)
+- [Clip Layer Effects](#clip-layer-effects-1)
+  - [Volume - Volume](#volume---volume)
+  - [Volume - Fade](#volume---fade)
+  - [Volume - Step](#volume---step)
+  - [Time/Pitch - Pitch Shift](#timepitch---pitch-shift)
+  - [Time/Pitch - Tape Stop/Start (Pitch Fade)](#timepitch---tape-stopstart-pitch-fade)
+  - [Time/Pitch - Warp Time](#timepitch---warp-time)
+  - [Effects - Plugin Layer](#effects---plugin-layer)
+  - [Effects - Reverse Clip Layer](#effects---reverse-clip-layer)
+  - [Mastering - Normalise Layer](#mastering---normalise-layer)
+  - [Mastering - Mono Layer](#mastering---mono-layer)
+  - [Mastering - Phase Invert Layer](#mastering---phase-invert-layer)
+  - [Moving On](#moving-on-34)
+- [MIDI Effects](#midi-effects)
+  - [Waveform Effects](#waveform-effects-1)
+  - [Waveform Utilities](#waveform-utilities)
+- [Clip Launcher](#clip-launcher)
+  - [Playback](#playback)
+  - [Playing and stopping clips](#playing-and-stopping-clips)
+  - [Scenes](#scenes)
+  - [Clip/Slot Properties](#clipslot-properties)
+  - [Recording](#recording)
+  - [Performance Recording](#performance-recording)
+  - [Sequencing (Follow Actions)](#sequencing-follow-actions)
+  - [Global Actions](#global-actions)
+  - [Track Scope](#track-scope)
+  - [Other Scopes](#other-scopes)
+  - [Action Probabilities](#action-probabilities)
+  - [External Controllers](#external-controllers)
+  - [Configuration](#configuration)
+  - [Playback and Recording](#playback-and-recording)
+  - [Mixer Control](#mixer-control)
+- [Reference: Settings \> Appearance](#reference-settings--appearance)
+  - [Controls and Parameters by Section](#controls-and-parameters-by-section)
+  - [Language](#language)
+  - [Look and Feel](#look-and-feel)
+  - [Browser](#browser)
+  - [Clips](#clips-1)
+  - [Tracks](#tracks)
+  - [MIDI Note Colour](#midi-note-colour)
+- [Reference: Settings \> General](#reference-settings--general)
+  - [Controls and Parameters on the Page by Section](#controls-and-parameters-on-the-page-by-section)
+  - [Profile](#profile)
+  - [Startup](#startup)
+  - [Browser](#browser-1)
+  - [Editing](#editing)
+  - [Features](#features)
+  - [Meters](#meters)
+  - [MIDI](#midi)
+  - [Mixing Defaults](#mixing-defaults)
+  - [Mouse](#mouse)
+  - [Plugin Windows](#plugin-windows)
+  - [Saving](#saving)
+  - [Track Inputs](#track-inputs)
+- [Reference: Settings \> Plugins](#reference-settings--plugins)
+  - [Controls and Parameters](#controls-and-parameters)
+  - [Scanning for Plugins](#scanning-for-plugins)
+- [Reference: Settings \> Advanced](#reference-settings--advanced)
+  - [Controls and Parameters on the Advanced Page by Section:](#controls-and-parameters-on-the-advanced-page-by-section)
+  - [Application](#application)
+  - [Audio Engine](#audio-engine)
+  - [Automation](#automation-1)
+  - [Experimental](#experimental)
+  - [Low Latency Mode](#low-latency-mode)
+  - [MIDI](#midi-1)
+  - [Performance](#performance)
+  - [Plugin Processing](#plugin-processing)
+  - [Source Files](#source-files)
+- [Appendix A - Video Links](#appendix-a---video-links)
+  - [Creating a Tempo Map](#creating-a-tempo-map)
+  - [Punch In/Out on the fly](#punch-inout-on-the-fly)
+  - [Tracktion Compressor Sidechain](#tracktion-compressor-sidechain)
+  - [Track Tags](#track-tags)
+  - [Automation Improvements](#automation-improvements)
+  - [Insert Plugin](#insert-plugin)
+  - [Creating a Submix](#creating-a-submix)
+  - [Basic Audio Editing](#basic-audio-editing)
+  - [Warp Time](#warp-time-1)
+  - [Pitch Fade](#pitch-fade-1)
+  - [Comp Groups](#comp-groups)
+  - [Merge Selected Clips](#merge-selected-clips)
+  - [Step Clips Overview](#step-clips-overview-1)
+  - [Step Clips Velocity/Gate](#step-clips-velocitygate)
+  - [Step Clips Randomize Each Step](#step-clips-randomize-each-step)
+  - [Step Clips Groove](#step-clips-groove)
+  - [Step Clips Route Channels to Different Synths](#step-clips-route-channels-to-different-synths)
+  - [Drag to Set the In-marker and Out-marker](#drag-to-set-the-in-marker-and-out-marker)
+  - [Track LFOs Demonstration](#track-lfos-demonstration)
+  - [Sync Preview with Multiple Browsers](#sync-preview-with-multiple-browsers)
+  - [How to Invoke Melodyne](#how-to-invoke-melodyne)
+  - [Automation Patterns and Ramps](#automation-patterns-and-ramps)
 
 
-## About This Book
+# About This Book
 
 Release Log:
 
@@ -537,7 +534,7 @@ Release Log:
 -   Added Settings>Plugins reference chapter
 -   Added Settings>Advanced references chapter
 
-### Tracktion Waveform User Guide - A Work In Process
+## Tracktion Waveform User Guide - A Work In Process
 
 The purpose of this user guide is to document and explain the DAW named
 Waveform. At the time of this writing Waveform is on version 13.
@@ -573,7 +570,7 @@ at the Tracktion website that fill in many of the gaps in this book.
 
 Some screenshots might be from earlier versions of the software.
 
-### Suggestion: Don't Print
+## Suggestion: Don't Print
 
 We recommended using the PDF format of this user guide. This allows you
 to easily search the document for keywords and topic. If you decide to
@@ -585,7 +582,7 @@ out-of-date.
 
 
 
-## Introduction
+# Introduction
 
 Welcome to the *Waveform User Guide*. The goal of this guide is to help
 you learn Waveform. If you are coming to Waveform from another DAW, or
@@ -626,7 +623,7 @@ Waveform has a very flexible plugin architecture, that includes native
 plugins, plugin racks, and third party plugins supporting VST, VST3 and
 AudioUnits.
 
-### What's in the Book?
+## What's in the Book?
 
 In this book you will learn:
 
@@ -642,7 +639,7 @@ In this book you will learn:
 -   A reference to settings and options used to configure and customize
     Waveform.
 
-### Video Resources
+## Video Resources
 
 There are numerous tutorial videos for Waveform available from my
 YouTube channel and from Tracktion. Videos usually precede the updates
@@ -659,7 +656,7 @@ DAW.
 
 Groove 3 - [Groove3.com](Groove3.com)
 
-### Setting Tracktion Keyboard Shortcuts
+## Setting Tracktion Keyboard Shortcuts
 
 This guide uses the default keyboard shortcut layout within Waveform. If
 you have changed away from the default setup you would need to change it
@@ -679,7 +676,7 @@ To do that follow these steps:
 This set of keyboard shortcuts was carefully designed for efficient
 workflow, and keeps the commands consistent between Mac and Windows.
 
-### Modifier Keys Conventions
+## Modifier Keys Conventions
 
 The book uses the following abbreviations for modifier keys:
 
@@ -704,7 +701,7 @@ typical PC keyboard, Meta is usually the Windows key.
 *option*. This shouldn't offer much confusion but I did want to
 acknowledge this.
 
-### Moving On
+## Moving On
 
 With those things set, your Waveform installation will match the
 examples here. Get ready to explore the world of Waveform!
@@ -714,13 +711,13 @@ examples here. Get ready to explore the world of Waveform!
 
 
 
-## Installing the Demo Projects
+# Installing the Demo Projects
 
 This chapter walks through the process of installing the Waveform demo
 songs. The demos are very useful because they give you something to
 experiment with, as you learn the basics of the application.
 
-### Establish a Waveform Projects Folder
+## Establish a Waveform Projects Folder
 
 It's a good idea decide where you want to keep your Waveform projects on
 your system.
@@ -729,7 +726,7 @@ One method would be to create a Waveform folder, under the Documents
 folder on your system. So, decide on a location and create your Waveform
 folder using the Finder (macOS) or File Explorer (Windows).
 
-### Project Tab: Get Demo Songs
+## Project Tab: Get Demo Songs
 
 The Menu at the lower left of the Project tab includes a button - *Get
 Demo Songs*. Click that for a quick way to download the demos.
@@ -769,13 +766,13 @@ separate from my own projects.
 *Demo Songs in a Folder*
 
 
-### Moving On
+## Moving On
 
 With Waveform installed, and a few demo files ready to play with, it's
 time to move on to configuring your audio interface.
 
 
-## Audio Device Setup
+# Audio Device Setup
 
 To use Waveform, it is essential to configure it to work with your audio
 interface. While Waveform does work with a computer's internal audio,
@@ -797,7 +794,7 @@ covered in this chapter.
 This chapter covers the essential steps to get your audio interface
 configured as an audio device in Waveform.
 
-### Audio Device Setup Setup on macOS
+## Audio Device Setup Setup on macOS
 
 1.  Click on the Settings tab, then select the Audio Devices page.
 2.  Select an output Device. Assuming you have the necessary drivers
@@ -833,7 +830,7 @@ Test Button
     output. If you hear the tone, you know your device has been
     configured correctly.
 
-### Audio Device Setup in Windows
+## Audio Device Setup in Windows
 
 If you haven't already, navigate to *Settings tab > Audio Devices page.*
 
@@ -893,7 +890,7 @@ DirectSound
 
 **Tip:** Stay away from the DirectSound device type.
 
-### Choosing the Audio Interface
+## Choosing the Audio Interface
 
 With the audio device type set, you can choose any audio interface
 connected to your computer or the internal sound. Select your device if
@@ -913,7 +910,7 @@ Control Panel
     the *Sample Rate* and *Audio buffer* size there. In some cases, you
     will need to restart Waveform for the change to take effect.
 
-### Setting the Sample Rate
+## Setting the Sample Rate
 
 The default for the sample rate is 44100 Hz, which matches the sample
 rate for CDs. We suggest choosing this sample rate or 48000 Hz unless
@@ -924,7 +921,7 @@ you have a specific reason to choose a different sample rate.
 *Setting the Sample Rate*
 
 
-### Testing for Audio Playback
+## Testing for Audio Playback
 
 It is a good idea to test playback to make sure you get sound as well as
 a complete stereo image. Here is one way to do that:
@@ -945,7 +942,7 @@ a complete stereo image. Here is one way to do that:
 *Successful Play Back*
 
 
-### About Latency
+## About Latency
 
 The process of mixing your tracks together, calculating digital effects,
 and triggering instrument samples takes time in any DAW. It is
@@ -971,7 +968,7 @@ Following recording, the audio tracks are essentially shifted to
 compensate for latency in the A/D process, mixing, and plugin DSP
 processing.
 
-### Managing Latency
+## Managing Latency
 
 *Audio buffer size* by default is 512 samples (11.6 ms) on macOS and 256
 samples (5.8 ms) on Windows. On modern Mac computers, you can usually
@@ -1009,7 +1006,7 @@ value. If the audio starts to break up, try higher settings.
 to increase the buffer size to at least 1024 samples, in order to
 prevent getting a warning message and to have clean playback.
 
-### Calibrating Input Latency Compensation
+## Calibrating Input Latency Compensation
 
 If you use Waveform for any overdubbing, **this is possibly the most
 important lesson in this book. Waveform requires you to run
@@ -1080,7 +1077,7 @@ your overdubbed tracks will not be in alignment with existing tracks.
 While this is not difficult, it is essential to do this manual step
 anytime you change the Audio Device Setup.
 
-### Resetting to the Defaults
+## Resetting to the Defaults
 
 If at any point you want to reset these settings to the defaults, click
 either of these two options:
@@ -1093,12 +1090,12 @@ Reset Output Devices
 - Resets *Treat as stereo pair*, *Dithering Enabled*, *Left/Right
     Reversed* and *Alias* parameters.
 
-### Advanced Audio Device Settings
+## Advanced Audio Device Settings
 
 There are additional options for Low Latency Mode and audio performance
 on the Advance page of the Settings tab. Refer to [Reference: Settings > Advanced](#reference-settings--advanced).
 
-### Moving On
+## Moving On
 
 Audio device setup is straightforward, apart from running the
 Auto-Detect loopback test. Follow the guidelines in this chapter and you
@@ -1109,13 +1106,13 @@ will be ready to move on.
 
 
 
-## Basic Navigation
+# Basic Navigation
 
 This chapter is an overview of how to operate Waveform. You will also
 learn how to set up Waveform for an efficient workflow, as well as how
 to change the tempo of your song.
 
-### Tabs and Menus
+## Tabs and Menus
 
 With Waveform open, you can see the Projects tab and the Settings tab.
 Click on the tab name or icon to switch to that tab.
@@ -1147,7 +1144,7 @@ Projects tab or an Edit tab.
 The only useful item you will find in the normal menu location is the
 command to close Waveform.
 
-### Controls Panel / Toolbar
+## Controls Panel / Toolbar
 
 When working on a song or recording the Controls panel at the bottom
 contains the menu, Properties and the Master section. The controls panel
@@ -1163,7 +1160,7 @@ You can access the menu panel from the compact toolbar by pressing the
 "hamburger" icon. The menu will open in a pop-up with all the normal
 features.
 
-### Pop-up Help
+## Pop-up Help
 
 
 ![](images/05----05.png)
@@ -1183,7 +1180,7 @@ by pointing at an item on screen and pressing F1.
 Disable pop-up help from the Menu section using *Help > Pop-up help*.
 De-select *Enable pop-up help*.
 
-### Roll-over Help
+## Roll-over Help
 
 In addition to pop-up help, Waveform also offers roll-over help.
 Rollover help messages appear in the upper right for controls and
@@ -1198,7 +1195,7 @@ screen.
 **Tip:** If you find any help messages wrong or unclear, please a
 message and screenshot to support@tracktion.com
 
-### Creating a Project
+## Creating a Project
 
 The very first step to produce a song in Waveform is to create a
 project. To do so:
@@ -1243,7 +1240,7 @@ Edit all use the name you provided in the New Project dialog box.
 
 *Project Folder on Disk*
 
-### Opening the Edit
+## Opening the Edit
 
 An Edit is the workspace in Waveform where you record, edit, and mix
 your songs. Double-click the Edit in the All Items list; and it opens to
@@ -1260,7 +1257,7 @@ Edit. Important note: all Edits within a project use the same underlying
 source files. Creating a copy of the Edit does not in anyway make new
 copies of the underlying files.
 
-### The Edit Tab
+## The Edit Tab
 
 The Edit tab is where most of the action occurs while working in
 Waveform. What other DAWs call a "project" or "song", Waveform calls an
@@ -1270,7 +1267,7 @@ an Edit. In concept, you can organize the same media into other Edits.
 In music production, having multiple edits gives you revision control
 and flexibility to have multiple mixes all contained within the project.
 
-### Basic Navigation
+## Basic Navigation
 
 What you need to know to navigate an Edit:
 
@@ -1291,7 +1288,7 @@ at the stop position, there is a setting for that in the menu *Options
 the point you hit stop. The same setting is also available when you
 right-click the Timeline.
 
-### Zooming In and Out
+## Zooming In and Out
 
 Here are some basic ways to control zooming:
 
@@ -1318,7 +1315,7 @@ You can also use the quick zoom tool:
 -   Waveform remembers the zoom levels, so you can zoom in repeatedly.
     Then, press Cmd + Opt / Ctrl + Alt click to zoom back out.
 
-### Positioning the Cursor
+## Positioning the Cursor
 
 The cursor position is used as the playback start time, and is also used
 to reference many of Waveform's editing functions. In other DAWs it is
@@ -1354,7 +1351,7 @@ as well.
 Since you can still zoom in and out with the mouse wheel or the up and
 down arrow keys, this mode is a great way to get around in Waveform.
 
-### Changing the Tempo
+## Changing the Tempo
 
 Tempo in Waveform is managed using the Tempo track at the top of the
 screen. You can hide or show the Tempo track using the *Eye* panel
@@ -1404,7 +1401,7 @@ segment of the tempo curve that is under the current cursor position.
 to an existing recording, Check out my video on [Creating a Tempo
 Map](https://youtu.be/leqRsEZRUJI)
 
-### Changing Tempo at a Specific Bar
+## Changing Tempo at a Specific Bar
 
 To change the tempo at a specific bar, use the action *Insert tempo
 change at cursor* (Opt + T / Alt + T). Here are the steps:
@@ -1435,7 +1432,7 @@ Removing all Tempo Changes
 - Click on the Tempo curve line. In Properties, click *Delete points
     from curve > Delete all points from the curve.*
 
-### Offsetting and Scaling the Tempo Curve
+## Offsetting and Scaling the Tempo Curve
 
 
 ![](images/05----19.png)
@@ -1451,7 +1448,7 @@ Scale Curve
     to reduce or emphasize the amount of tempo variation across the
     entire Edit.
 
-### Moving On
+## Moving On
 
 This chapter was a basic introduction to the operation of Waveform. You
 can now operate the transport; you can open the demo files; you can
@@ -1466,12 +1463,12 @@ more to come!
 
 
 
-## Getting Help
+# Getting Help
 
 This chapter is a summary of the various ways to get help when working
 with Waveform.
 
-### Pop-up Help
+## Pop-up Help
 
 The first source of help is pop-up help. While useful at times, you can
 also turn off pop-up help with *Options > Help > Turn off pop-up
@@ -1479,18 +1476,18 @@ help*. Press F1 to view pop-up help for the item under the pointer.
 Refer to [Pop-up Help](pop-up-help) for an illustrated guide to pop-up
 help.
 
-### Roll-over Help
+## Roll-over Help
 
 Roll-over messages appear in the upper right for items under the
 pointer. These messages give you a description of the object under the
 mouse pointer.
 
-### Quick Start Guide
+## Quick Start Guide
 
 Starting with T7, Waveform includes a Quick Start PDF file. Access this
 brief printable guide from the Help menu.
 
-### Keyboard Shortcut List
+## Keyboard Shortcut List
 
 Studying the keyboard shortcut list, is a great way to get more familiar
 with Waveform. Navigate to the Settings tab, Keyboard Shortcuts page.
@@ -1510,7 +1507,7 @@ print it out.
 
 *HTML View of Keyboard Shortcuts Assignments*
 
-### Tracktion Videos
+## Tracktion Videos
 
 The [Waveform videos page](http://www.tracktion.com/support/videos) has
 a nice selection of training videos. A series of Tracktion T7 Update
@@ -1526,7 +1523,7 @@ videos many of which are only available here. Check out \[Appendix
 A\]{appendix-a} for a complete list of videos lined from within this
 book.
 
-### Tracktion Forums
+## Tracktion Forums
 
 The long term official [forum for Waveform
 Software](http://goo.gl/YaygV6) is hosted at [KVR](kvraudio.com). This
@@ -1542,7 +1539,7 @@ Also check out the [Waveform Software official Facebook
 page](http://goo.gl/Hv3Xjr) for updates, news about Waveform, promo
 offers, and profiles of Waveform artists - "Tracktioneers."
 
-### Tracktion Support
+## Tracktion Support
 
 In large part, your success with getting issues resolved, requesting
 features, and reporting bugs, depends on following the recommended
@@ -1570,7 +1567,7 @@ Request Form Checklist:
 Follow these same guidelines when posting bugs and feature requests to
 the [KVR Waveform Software forum](http://goo.gl/YaygV6).
 
-### Moving On
+## Moving On
 
 Those are the key ways to get help when learning and using Waveform.
 Next let's get into more detail on using Waveform!
@@ -1580,7 +1577,7 @@ Next let's get into more detail on using Waveform!
 
 
 
-## The Edit Tab
+# The Edit Tab
 
 In this chapter you will learn the layout of the Edit tab. The Edit tab
 is where most of the action occurs during recording, editing, and
@@ -1595,7 +1592,7 @@ mentioned this several times and this might not be the last! If you want
 to follow along with the keyboard shortcuts used in this book, make sure
 to load the alternative key-mappings.
 
-### The Parts of a Waveform Edit
+## The Parts of a Waveform Edit
 
 The Edit tab is made up of four main parts: The Browser, the
 Arrangement, the Mixer, and the Controls panel.
@@ -1605,7 +1602,7 @@ Arrangement, the Mixer, and the Controls panel.
 
 *Parts of the Edit Tab: A, Browser. B, Arrangement. C, Controls panel*
 
-### The Browser
+## The Browser
 
 The Waveform Browser resides along the left side of the Edit. You can
 open or close it by clicking its icon or by pressing B. The Browser
@@ -1675,7 +1672,7 @@ For much more about the Browser check out [The Browser](the-browser).
 This is particularly helpful when working with the Search tab, which has
 numerous search columns that might be hidden.
 
-### The Arrangement
+## The Arrangement
 
 The Arrangement is made up of the Timeline, Track Headers & Inputs,
 Tracks, and the Mixer.
@@ -1686,7 +1683,7 @@ Tracks, and the Mixer.
 *Parts of the Arrangement: A, The Timeline. B, Track Headers & Inputs. C, Tracks. D, The Mixer*
 Timeline. B, Track Headers & Inputs. C, Tracks. D, The
 
-### Timeline
+## Timeline
 
 The Timeline acts as a ruler, measuring the time of the edit. While it
 is commonly set to show the bars and beats of your song, it can also
@@ -1767,7 +1764,7 @@ track. B, Show/Hide the Inputs. C, Show/Hide the Mixer, D, Show/Hide the
 -   Show/Hide Mixer Section (M)
 -   Show/Hide Controls Panel (F11)
 
-### The Track Section
+## The Track Section
 
 Tracks appears as parallel lanes that contain and organize clips of
 audio and MIDI. Signal flow follows from left to right from Inputs, to
@@ -1804,7 +1801,7 @@ Inputs
 **Tip:** Resize tracks using the zoom tools in the lower right corner of
 the arrangement.
 
-### Clips
+## Clips
 
 You can drag in audio files and loops to build your Edit, or record them
 directly. The same goes for MIDI clips. Step clips are a unique in-line
@@ -1878,7 +1875,7 @@ to manage the link to the underlying Edit.
 
 *Edit Clip Properties*
 
-### The Mixer
+## The Mixer
 
 Waveform's default Mixer view is one of it's unique, defining features.
 For each track, signal flows from left to right - Input to Track, Track
@@ -1937,7 +1934,7 @@ view instead, click on the *show/hide mixer panel* button in the upper
 right corner of the Waveform interface.Further details of the mixer
 panel will be included in a future review of the user's manual.
 
-### The Controls Panel
+## The Controls Panel
 
 Making up roughly the lower third of the Edit tab, the Controls panel is
 made up of three main parts: The Menu section, the Properties section,
@@ -1948,7 +1945,7 @@ and the Master section.
 
 *Sections of the Controls Panel: A, Menu section. B, Properties section, C, Master section*
 
-### The Menu Section
+## The Menu Section
 
 A full set of menus related to the Edit are available in the Menu
 Section. Of particular importance are the Export, Click Track, Snapping,
@@ -1962,7 +1959,7 @@ Pre-record count-in length > Use a 1 bar count-in.*
 
 *Menu Section of the Controls Panel*
 
-### Properties Section
+## Properties Section
 
 What is shown in Properties depends on what object you have selected.
 Each track, input, clip, plugin, rack, and automation point has its own
@@ -1976,7 +1973,7 @@ and is central to its design.
 
 *Properties Section of the Controls Panel*
 
-### Master Section
+## Master Section
 
 The Master section contains cursor position information, the Transport,
 Master plugins, Master volume control, and a set of global control
@@ -2029,7 +2026,7 @@ Master Meter
 - The Master meter shows the final output level. Right-click the meter
     to set the meter mode or reset any overload indicators.
 
-### Master Section Buttons
+## Master Section Buttons
 
 The Master section buttons include some of the most used functions in
 Waveform. This is a description of what these buttons are for along with
@@ -2072,7 +2069,7 @@ MTC
     Code. Unless you are still syncing to tape or hardware sequencers,
     leave *MTC* off.
 
-### Moving On
+## Moving On
 
 That was a broad overview of sections, controls, and buttons on the Edit
 tab. Next, we start to break all this down so you can have fun making
@@ -2083,7 +2080,7 @@ music with Waveform.
 
 
 
-## The Browser
+# The Browser
 
 The Waveform Browser provides quick access to files, loops, plugins, and
 presets. It allows previewing loops, filtering of your Tracks by tags,
@@ -2096,7 +2093,7 @@ this chapter you will learn about each of the tabs.
 Browser icon. You can also resize the Browser tab by dragging the right
 edge right or left.
 
-### Browser Files Tab
+## Browser Files Tab
 
 The Browser Files tab allows you to find audio files on your system to
 include in your project. You can also preview audio files and set
@@ -2170,7 +2167,7 @@ Auditioning Files
     You can also see a thumbnail of the waveform along with a moving
     playhead line during the audition.
 
-### Browser Presets Tab
+## Browser Presets Tab
 
 The Presets tab allows you to search for presets for plugins, tracks,
 Step clips, and Plugin racks. It also allows you to filter the results
@@ -2178,7 +2175,7 @@ using the tag field. The Presets have a preview feature, so you can
 audition presets before dragging them to your song. Tags allow you to
 categorize and organize presets to your liking.
 
-#### Saving Presets
+## Saving Presets
 
 For the Presets tab to be useful, you need to save presets. Here is a
 quick summary for the most common types.
@@ -2230,7 +2227,7 @@ Tracks
 
 *Track Header Right-click, Save Preset*
 
-### Using Presets
+## Using Presets
 
 Click the tags to filter presets and search for them by name using the
 Search field. Once you find a preset to work with, drag it to the
@@ -2268,7 +2265,7 @@ Importing a Preset
     preset by right-clicking an existing preset and selecting *Import
     Preset.*
 
-### Applying Presets
+## Applying Presets
 
 To use a preset, drag it to the appropriate object in the arrangement:
 Track, clip, or the mixer. There are other ways to work with presets, as
@@ -2312,7 +2309,7 @@ Auditioning Instrument Presets
 
 *Selecting Input for Instrument Preview*
 
-### Tracks Tab
+## Tracks Tab
 
 The Tracks tab works in conjunction with track tagging. Once tracks are
 tagged, you can filter which tracks to view from the Tracks tab by
@@ -2355,7 +2352,7 @@ Removing Tags
     and selecting *Remove Tag.* A dialog box will appear to confirm the
     deletion. Click *OK* and the tag will be removed from all tracks.
 
-### Search Tab
+## Search Tab
 
 The Search tab allows searching by keyword and filtering by tags for
 loops, presets, and plugins. This unified search also gives you all the
@@ -2450,7 +2447,7 @@ Indexing Your Loop Library
 then you don't need to have it scan and index your files. You can simply
 create bookmarks to your loop library folders on the Files tab.
 
-### Notifications Tab
+## Notifications Tab
 
 Waveform shows notifications when new plugins are added, certain
 background processes complete, and for confirmation of purchases through
@@ -2477,7 +2474,7 @@ Clearing All Notifications
 - Click *Clear All* at the bottom of the Notifications tab to clear
     all notifications
 
-### Markers Tab
+## Markers Tab
 
 Use the Markers tab to add Bars & Beats or Timecode markers to the
 Marker track. You can also use it navigate to any marker by
@@ -2491,7 +2488,7 @@ selected marker or change its name in Properties.
 
 We have complete coverage of Markers and the Markers tab in [Using Markers](using-markers).
 
-### Clipboard Tab
+## Clipboard Tab
 
 The Clipboard tab shows the most recent item copied or cut. Copies at
 typically done using Cmd + C / Ctrl + C while cuts are done using Cmd +
@@ -2531,7 +2528,7 @@ Clearing the Clipboard
 - To remove all items from the clipboard. Right-click any item and
     select *Clear clipboard.*
 
-### Moving On
+## Moving On
 
 Reading about all the features of the Browser should give you more
 insight into the capabilities of Waveform. It will make even more sense
@@ -2543,7 +2540,7 @@ and mixing.
 
 
 
-## Using Markers
+# Using Markers
 
 In this chapter, You will learn about using markers in Waveform. There
 are four different kinds of markers:
@@ -2605,7 +2602,7 @@ Wave File Markers
 
 *Wave File Markers*
 
-### In-marker & Out-marker
+## In-marker & Out-marker
 
 Position the In-marker and Out-marker by dragging the I and O flags
 along the Timeline. The In-marker and Out-marker together define the
@@ -2631,13 +2628,13 @@ mouse button.
 This also works for Marker clips making it a great way to set the
 In-marker and Out-marker over a song section.
 
-### Navigate Using the In-marker & Out-marker
+## Navigate Using the In-marker & Out-marker
 
 You can quickly navigate to the In-marker or Out-marker using the square
 bracket keys. Press `[` to locate the cursor to the In-marker; Press `]`
 to locate the cursor to the Out-marker.
 
-### Zooming to the In-marker/Out-marker
+## Zooming to the In-marker/Out-marker
 
 When you have a marked region set between the In-marker and Out-marker
 you can quickly zoom in to that region. To do that, right-click the
@@ -2649,7 +2646,7 @@ F7.
 
 *Right-click the Timeline, Zoom to In-marker/Out-marker*
 
-### Looping Playback Over the Marked Region
+## Looping Playback Over the Marked Region
 
 To continuously repeat playback over a section of your tune, set the
 In-marker and Out-marker to define the loop range. Turn on looped
@@ -2666,7 +2663,7 @@ marked region. If the cursor is located earlier than the In-marker or
 after the Out-marker when you press *Play*, it will jump to the
 In-marker and play from there.
 
-### Auto Punch and the Marked Region
+## Auto Punch and the Marked Region
 
 To use Auto Punch, first set the In-marker and Out-marker over the range
 where you want to punch in. Enable the *Punch* button (P) in the Master
@@ -2684,7 +2681,7 @@ recording will happen until the cursor gets to the In-marker.
 between the In-marker and Out-marker. Also, punch recording only works
 when *Loop* is off.
 
-### The Marker Track
+## The Marker Track
 
 
 ![](images/10----09.png)
@@ -2726,7 +2723,7 @@ states - hidden, normal, and split mode.
 **Tip:** You can click on any blank space in the Marker track to
 instantly position the cursor.
 
-### Adding Markers
+## Adding Markers
 
 Here are the various ways to add markers to the Marker track:
 
@@ -2779,7 +2776,7 @@ Browser Markers Tab *Add* Button
 
 *Add a Marker from the Browser, Markers Tab*
 
-### Marker Clip Properties
+## Marker Clip Properties
 
 
 ![](images/10----17.png)
@@ -2847,7 +2844,7 @@ using nudge. Press F10 until the Marker track split mode is showing.
 Select the marker clip to convert and press Shift-up or Shift-down to
 nudge the clip to the other lane.
 
-### Navigating by Markers
+## Navigating by Markers
 
 Once you have Markers set up, you can quickly navigate using the Marker
 number and the Return key. Just type in a Marker number like '5' or '11'
@@ -2873,7 +2870,7 @@ playback but also works when Waveform is idle. If it doesn't seem to be
 working when playback is idle, click the header of the Marker track or
 select any marker and try again.
 
-### The Browser Markers Tab
+## The Browser Markers Tab
 
 Use the Browser Markers tab to add Bars & Beats or Timecode markers to
 the Marker track. You can also use it navigate to any marker by
@@ -2919,7 +2916,7 @@ Change a Marker from one Type to the Other
 
 *Absolute Timecode Marker Track - *Marker - TC**
 
-### Renumbering Markers
+## Renumbering Markers
 
 It is sometimes too easy to get your marker numbers out of order, but
 there is an easy trick to renumber them: Open the Markers tab in the
@@ -2929,7 +2926,7 @@ The markers instantly renumber starting from "2." If you really want
 them numbered starting from one, simply do it again, changing the
 *Number* property back to one.
 
-### Adjust Markers (Wave File Markers)
+## Adjust Markers (Wave File Markers)
 
 There is another type of marker in Waveform, also called "markers." They
 appear to mark spots in a clip, but actually are stored in the
@@ -2948,7 +2945,7 @@ Info.*
 
 *Adjust Markers Options in Audio Clip Properties*
 
-### Moving On
+## Moving On
 
 Markers can be extremely useful in the context of recording and editing.
 Not only do they keep your project organized, they also provide easy
@@ -2959,7 +2956,7 @@ navigation into important locations within the Edit.
 
 
 
-## Selecting and Snapping
+# Selecting and Snapping
 
 In this chapter, we start working with clips. The examples focus on
 Audio Clips and MIDI Clips. Keep in mind that most of these techniques
@@ -2970,7 +2967,7 @@ will learn about the snap-to-grid functions. Snap-to-grid makes it easy
 to align clips to the bars and beats of your song. Let's get started
 with selecting clips.
 
-### Selecting a Clip
+## Selecting a Clip
 
 To select a clip, simply click on the clip. The clip is highlighted and
 its properties appear in Properties.
@@ -2980,7 +2977,7 @@ its properties appear in Properties.
 
 *A Selected Clip*
 
-### Auditioning a Clip
+## Auditioning a Clip
 
 To audition a clip, double-click and you will hear it play back,
 starting at the spot where you have double-clicked. Click within the
@@ -2996,7 +2993,7 @@ the clip indicate the playback position.
 Auditioning essentially solos the clip; everything else within the Edit
 is muted in this mode.
 
-### Selecting Multiple Clips
+## Selecting Multiple Clips
 
 To select more than one clip, hold down Cmd / Ctrl then click on each
 clip that you want to add to the selection.
@@ -3027,7 +3024,7 @@ Here's how that works:
 **Tip:** You can further customize a multiple selection by holding down
 Cmd / Ctrl then click any clip you want to de-select.
 
-### Shift Selecting Clips
+## Shift Selecting Clips
 
 Waveform also supports Shift-select. This is a quick way to select a
 contiguous range of clips. Here's how:
@@ -3042,20 +3039,20 @@ tracks.
 **Tip:** Shift-select also works for many other kinds of Waveform
 objects including Browser lists and tracks.
 
-### Deselecting Clips
+## Deselecting Clips
 
 You can always press Esc to deselect everything.
 
 **Tip:** Pressing Esc also works to clear selections of other objects in
 Waveform like plugins and tracks.
 
-### Using Snap-to-Grid
+## Using Snap-to-Grid
 
 Snap-to-grid makes aligning clips and notes to musical time accurate and
 efficient. Working with this powerful feature is crucial to using
 Waveform for editing audio and MIDI.
 
-### Enable/Disable Snap-to-Grid
+## Enable/Disable Snap-to-Grid
 
 To toggle snap-to-grid on or off, click on the *Snap* button (Q) in the
 Master section. When snap-to-grid is enabled the *Snap* button appears
@@ -3073,7 +3070,7 @@ snapping state from the menu section - *Snapping > Enable snapping.*
 Snap-to-grid is a form of quantizing. If you don't like that shortcut,
 you can always remap it to another key.
 
-### About Snap Resolution
+## About Snap Resolution
 
 The snap resolution is dependent on the zoom level. If you're zoomed way
 out, the snap resolution might be one bar. The more you zoom in, the
@@ -3089,7 +3086,7 @@ hovering the mouse pointer over the Timeline. A tooltip appears showing,
 *Snap resolution bar*, *Snap resolution beat*, or *Half beat* for
 example.
 
-### Snapping Clips to the Grid
+## Snapping Clips to the Grid
 
 As you drag a clip, it snaps to the grid increments. If you want to see
 exactly where it's snapping, look at the *Start* parameter in
@@ -3105,7 +3102,7 @@ of the music.
 grid line. Notice that snapping also applies to editing functions like
 trimming.
 
-### Snapping the Cursor to the Grid
+## Snapping the Cursor to the Grid
 
 Snapping may affect how the cursor is positioned depending on another
 setting. Turn on *Snapping > Snap cursor movement* and the cursor
@@ -3123,7 +3120,7 @@ the cursor around and it will obviously snap to the nearest beat.
 **Tip:** To get clear indication of exactly where the cursor is, look at
 the time display in the Master section.
 
-### Snapping Clips to Other Clips
+## Snapping Clips to Other Clips
 
 Another snap behavior is to *Snap clips to neighbors.* With *Snap clips
 to neighbors* off, clips snap to the grid normally. However, with
@@ -3142,13 +3139,13 @@ have snapping enabled for it work. To snap clips to other clips with
 with snap-to-grid disabled, just hold down Opt / Alt as you drag. This
 is really the best way to arrange clips end to end!
 
-### Overriding Snap-to-Grid
+## Overriding Snap-to-Grid
 
 Temporarily override snap-to-grid by holding down Cmd / Ctrl. Using this
 modifier, you can freely position clips without first turning off
 *Snap*.
 
-### Nudging Clips
+## Nudging Clips
 
 To move clips using the keyboard, select a clip then press *Shift +
 Right Arrow* or *Shift + Left Arrow.* The nudge action moves the clip by
@@ -3162,7 +3159,7 @@ song section or make room for an intro.
 **Note:** Nudging works the same whether snapping is on or off. The
 nudge move is by the grid increment.
 
-### Nudging Notes
+## Nudging Notes
 
 Snapping is useful when working with Audio clips, but even more so when
 working with MIDI notes. We cover MIDI editing in [MIDI editing](midi-editing) However, here is a preview while we are on the topic of
@@ -3182,7 +3179,7 @@ while pressing the Left Arrow or Right Arrow.
 
 **Tip:** Remember the keyboard shortcut Q to toggle *Snap* on and off.
 
-### Moving On
+## Moving On
 
 Now that you've learned how to get around in Waveform, it's time to
 start having fun manipulating audio. We'll jump into that in the next
@@ -3193,13 +3190,13 @@ chapter.
 
 
 
-## Audio Clips and Editing Audio
+# Audio Clips and Editing Audio
 
 In this chapter, you are going to learn how to work with Audio clips.
 and how to work with the integrated editing handles that are part of
 each Audio clip.
 
-### Parts of an Audio Clip
+## Parts of an Audio Clip
 
 Notice that an Audio clip has several parts. It has a header that
 includes trim and slip handles. It has a body that contains the waveform
@@ -3249,7 +3246,7 @@ Properties
 **Note:** If you accidentally move or edit an Audio clip, you can always
 press *Undo* (Cmd + Z / Ctrl + Z) at the top of the Menu section.
 
-### Moving Clips
+## Moving Clips
 
 As you move the mouse pointer over the Audio clip header, it changes to
 a grabbing hand. Use that to drag the clip forward or backward in time.
@@ -3273,7 +3270,7 @@ the timing of track to track drag moves.
 timing is to use nudge. Select the clip the hold down Shift and press Up
 Arrow or Down Arrow to nudge it to another track.
 
-### Deleting Clips
+## Deleting Clips
 
 The easiest way to delete a clip is to selected it and press Delete or
 Backspace. The cut (Cmd + X / Ctrl + X) keyboard action does the same
@@ -3288,7 +3285,7 @@ convenient *Delete* button in Properties.
 **Tip:** As you work with clips sometimes you just want clear the
 selection. The fastest way is to just hit Esc.
 
-### Audio Clip Handles
+## Audio Clip Handles
 
 Each Audio clip header includes six handles that you use for trimming,
 slipping, stretching. These are represented as four arrows and two
@@ -3338,7 +3335,7 @@ override snapping for most editing operations.
 **Video Clip:** [Basic Audio
 Editing](https://w-edstrom.wistia.com/medias/qr0fax85zn)
 
-### Splitting a Clip
+## Splitting a Clip
 
 Splitting Audio clips, is essential for audio editing. Here is the
 quickest way:
@@ -3367,7 +3364,7 @@ affect selected clips.
 
 *Audio Clip Properties, Split Clips Actions*
 
-### Duplicating Clips
+## Duplicating Clips
 
 To duplicate one or more clips, select the clip and press D. That will
 copy the clip and paste it right after the original clip. Duplicate
@@ -3377,7 +3374,7 @@ works like copy and paste, all in one action.
 you can change it in *Settings tab > Keyboard Shortcuts > Editing
 Functions: Duplicate*.
 
-### Fade-in/Fade-out
+## Fade-in/Fade-out
 
 In the upper corners of the Audio clip body, notice the fade handles.
 Each is shaped like a tiny box with a diagonally line through it. Grab a
@@ -3400,7 +3397,7 @@ the *Fade In* and *Fade Out* numerical values in Properties.
 
 *Audio Clip, Fade Properties*
 
-### Pitch Fade
+## Pitch Fade
 
 Right click on the fade handle, and you can select between a volume fade
 and pitch fade. Pitch fade gives you a very cool tape stop effect or
@@ -3417,7 +3414,7 @@ Here is a video tutorial demonstrating pitch fade:
 [Pitch Fade Video
 Tutorial](https://w-edstrom.wistia.com/medias/o2ff37pknl)
 
-### Crossfades
+## Crossfades
 
 A crossfade is fading out one Audio Clip while fading in another. Some
 controls in Waveform are labeled "X-Fade" when referring to crossfade.
@@ -3444,7 +3441,7 @@ Properties, just like any other fade.
 selected clip. You will need to select the clip on the appropriate side
 of the crossfade for the fade shape buttons to work.
 
-### Drag Crossfade
+## Drag Crossfade
 
 The Settings tab, General Behaviour page has a setting labeled *Default
 Drag X-Fade*. It has two possible settings: *On by default* or *Off by
@@ -3461,7 +3458,7 @@ call this "auto-crossfade."
 Audio clip. When you change *Default Drag X-Fade* it will only take
 effect for new clips you create or add to the Edit.
 
-### Edge Fades
+## Edge Fades
 
 When editing, sometimes you need to apply short fades to both edges of
 an Audio Clip to avoid popping. This is especially true if you split a
@@ -3477,7 +3474,7 @@ The good news is that you can instantly add edge fades by clicking
 *Apply Edge Fade* in Properties. This applies 7 ms fades to the start
 and end of all selected clips.
 
-### Copy and Paste
+## Copy and Paste
 
 Typical cut, copy, and paste commands also work with with Audio clips:
 
@@ -3485,7 +3482,7 @@ Typical cut, copy, and paste commands also work with with Audio clips:
 -   Copy (Cmd + C / Ctrl + C)
 -   Paste (Cmd + V / Ctrl + V)
 
-### Clip Gain, Mute, & Pan
+## Clip Gain, Mute, & Pan
 
 Adjusting the gain of an Audio clip is great tool for mixing. Simply
 split out one phrase, or even one note and tweak the gain level.
@@ -3529,7 +3526,7 @@ Active Channels (Stereo Clips)
     right side material. The great thing is that the waveform thumbnail
     updates to show this instantly.
 
-### Reversing Audio Clips
+## Reversing Audio Clips
 
 Another cool thing you can do is reverse a clip so the audio plays
 backwards. Simply click the *Reverse* button in Properties. The waveform
@@ -3540,7 +3537,7 @@ thumbnail reverses and the sound will be backwards on playback.
 
 *Reversing an Audio Clip*
 
-### Merging Clips to One Clip
+## Merging Clips to One Clip
 
 Following editing, you may want to combine several clips back into to a
 single clip. To do so, select all the clips using shift select or lasso
@@ -3566,7 +3563,7 @@ Here is video demo of merging clips:
 [Merge Selected Clips Video
 Demo](https://w-edstrom.wistia.com/medias/5h6bn8h3vg)
 
-### Deleting a Section of Audio Removing Space
+## Deleting a Section of Audio Removing Space
 
 You can easily delete a section of audio from one or more clips and
 remove the space between clips. While it's not entirely obvious how to
@@ -3583,7 +3580,7 @@ do this, it is easy if you follow these steps:
 
 *Delete a Section Removing the Space*
 
-### Edit with Melodyne
+## Edit with Melodyne
 
 Beginning with Tracktion version 6, Waveform has included the incredible
 Celemony Melodyne ARA technology, for pitch and time manipulation. A
@@ -3632,7 +3629,7 @@ Here is how to remove Melodyne from a clip:
 **Video Clip:** Here is a video clip that explains [how to invoke
 Melodyne in Waveform](https://youtu.be/N3T8G-qF4zQ).
 
-### Moving On
+## Moving On
 
 Those are the simple but powerful tools in for editing Audio clips in
 Waveform. We didn't even cover time stretching, Warp Time. But, these
@@ -3644,7 +3641,7 @@ chapter.
 
 
 
-## Working With Loops
+# Working With Loops
 
 In this chapter we introduce the looping capabilities of Waveform. You
 can drag in files from your loop library as Audio clips, repeat them
@@ -3654,7 +3651,7 @@ it easy, for example, to extend a short loop into a beat to play over
 the full length of a song. Loops have a special tab in Properties. which
 we will explore in this chapter as well.
 
-### Getting Loops Into Waveform
+## Getting Loops Into Waveform
 
 There are four ways to copy loops into an Edit.
 
@@ -3671,7 +3668,7 @@ There are four ways to copy loops into an Edit.
     a file to import* dialog box even includes a basic file audition
     function with *Auto-play*.
 
-### Setting the Edit Tempo
+## Setting the Edit Tempo
 
 If you know the tempo of the loop, you might want to set the tempo of
 your Edit to that tempo before dragging the loop in. That will give you
@@ -3688,7 +3685,7 @@ Here is how to change the tempo:
     the *BPM* value.
 2.  Click on the *BPM* value and type in the new tempo.
 
-### Dragging Loops to a Track
+## Dragging Loops to a Track
 
 As you drag a file to to a track, you'll see an outline of the Audio
 clip before you drop it. Position the beginning of the clip right where
@@ -3705,7 +3702,7 @@ cursor from jumping to the end.
 
 If *Snap* is on, loops you drag in will snap to the grid.
 
-### Dragging in Multiple Clips from the Browser
+## Dragging in Multiple Clips from the Browser
 
 To drag in several clips at once, make a multiple selection in the
 Browser and drag the selected loops to a track. They will be arranged on
@@ -3722,7 +3719,7 @@ available.
 
 *Dragging Loops to Separate Tracks*
 
-### Looping the Loop
+## Looping the Loop
 
 Audio clips have an L icon on the header. Click the L to toggle looping
 mode for that clip. Once the clip is in looping mode it will immediately
@@ -3760,7 +3757,7 @@ loop it. That can give you the starting point for a song. Roll it out
 across the entire song, and you've got something more inspiring than a
 simple click track to play against.
 
-### Duplicating Clips
+## Duplicating Clips
 
 Another way to repeat a clip is to duplicate it. To do so, select a clip
 and press D. Duplicate is the equivalent of copy followed by paste. The
@@ -3774,7 +3771,7 @@ duplicate clip is placed immediately after the selected clip.
 This is the best approach if you plan to edit the audio in a unique way
 for that section of the song.
 
-### Loop Properties
+## Loop Properties
 
 Notice that Properties has a second tab labeled *Loop Properties.* This
 tab appears whenever you select an Audio clip. These properties are
@@ -3862,7 +3859,7 @@ the Settings tab.
 Clips* you get much more control over its properties and where to put
 the resulting file.
 
-### Moving On
+## Moving On
 
 There's a lot more you can do with clip looping, loop files, and loop
 libraries in Waveform, but those are the fundamentals.
@@ -3872,7 +3869,7 @@ libraries in Waveform, but those are the fundamentals.
 
 
 
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 
 In this chapter you will learn how to customize the keyboard shortcuts
 in Waveform. In [Introduction](introduction) we covered how to change the
@@ -3883,7 +3880,7 @@ the Keyboard Shortcuts page. Then near the bottom of the page click
 **Note:** The alternative Waveform key-mapping is used for all examples
 in this book.
 
-### Keyboard Shortcuts Page
+## Keyboard Shortcuts Page
 
 The Keyboard Shortcuts page on the Settings tab shows all of the
 key-mappings. You can easily change those to your liking or match them
@@ -3898,7 +3895,7 @@ action. This is really helpful if you want to have a way to do something
 on your laptop, but then take advantage of the extended keypad when
 you're working on a desktop computer.
 
-### Setting a Keyboard Shortcut
+## Setting a Keyboard Shortcut
 
 
 ![](images/14----03.jpg)
@@ -3932,7 +3929,7 @@ either R or asterisk (\*).
 **Note:** Keyboard mappings are global. Any changes you make will be
 active for all your Edits.
 
-### Changing a Keyboard Shortcut
+## Changing a Keyboard Shortcut
 
 To change an existing shortcut, click directly on the key-mapping at the
 far right of the action. Choose between *Change this key-mapping* and
@@ -3945,7 +3942,7 @@ key-mapping* dialog appears and you can enter a new assignment.
 
 *Click to Change or Remove a Key-mapping*
 
-### Saving Keyboard Shortcuts to a File
+## Saving Keyboard Shortcuts to a File
 
 Once you have your keyboard shortcuts set up the way you want, you can
 save the entire key-mapping to a file, a very good idea. If you run
@@ -3973,7 +3970,7 @@ number at the end. This gives you the ability to easily roll back to a
 previous version if you ever change your mind about a new keyboard
 layout.
 
-### Loading Keyboard Shortcuts from a File
+## Loading Keyboard Shortcuts from a File
 
 If you're working on a new installation or move to a new computer you
 can load your custom key-mapping file. Go to the Keyboard Shortcuts page
@@ -3985,7 +3982,7 @@ key-mapping file then click *Open*. All your key-mappings are restored.
 
 **Load Key-Mappings* Button*
 
-### Printing a List of Keyboard Shortcuts
+## Printing a List of Keyboard Shortcuts
 
 If you want to print a list of all your current keyboard shortcuts,
 click *View as HTML* at the bottom of the Keyboard Shortcuts page. This
@@ -4003,7 +4000,7 @@ using normal web browser features.
 
 *HTML View of the Keyboard Shortcuts List*
 
-### Moving On
+## Moving On
 
 At this point you should have a good handle on how to customize the
 keyboard shortcuts in Waveform. Since T6, Waveform offers powerful macro
@@ -4015,7 +4012,7 @@ about that, see [Macros](macros).
 
 
 
-## Recording Audio
+# Recording Audio
 
 Now it's time to learn how to record your own instrument or vocal tracks
 into Waveform. First, you will learn how to configure track inputs for
@@ -4023,7 +4020,7 @@ recording. Next, you will learn how to use Waveform's built-in metronome
 to provide a reference click, in order to to keep your recordings in
 time.
 
-### Configure the Input
+## Configure the Input
 
 We covered audio device setup back in [Audio Device
 Setup](audio-device-setup). Refer back that chapter if you have any questions
@@ -4043,7 +4040,7 @@ your overdubbed tracks will not be in sync with existing tracks. While
 this is not difficult, it is essential to do this manual step anytime
 you change the Audio Device Setup.
 
-### The Input Object
+## The Input Object
 
 At the far left of every track, you will find the input section. Each
 track has an input object that looks like a rectangular arrow pointing
@@ -4081,7 +4078,7 @@ of input properties appears in Properties.
 
 *Input Controls & Properties*
 
-### Customizing Input Names Globally
+## Customizing Input Names Globally
 
 If you are happy with the default input names that's great, however, you
 can customize them with friendlier names using the *Alias* property.
@@ -4090,7 +4087,7 @@ To change your hardware input alias names globally, go the Settings tab,
 Audio Devices page. Select an input in the *Channels* list and edit the
 *Alias* name in Properties.
 
-### Customizing Input Names for an Edit
+## Customizing Input Names for an Edit
 
 There is another way to rename inputs, but only for the current Edit. In
 the Edit, select an input and notice the *Alias* name in the Properties
@@ -4103,7 +4100,7 @@ in the session.
 
 *Customized Input Names Using the Alias Property*
 
-### About MIDI Inputs
+## About MIDI Inputs
 
 Notice that on the input menu, you can choose MIDI interface inputs.
 There's really no difference between an audio and a MIDI track. A track
@@ -4119,7 +4116,7 @@ In essence a track behaves like an audio track if you set an audio
 input; it works like a MIDI track if you set a MIDI input and insert a
 virtual instrument plugin.
 
-### Setting Up Inputs for Multi-track Recording
+## Setting Up Inputs for Multi-track Recording
 
 It's very convenient to assign all inputs to consecutive tracks using
 *Assign all inputs to consecutive tracks* from the inputs menu. It does
@@ -4132,7 +4129,7 @@ live performance through a digital mixer with a lot of inputs.
 
 **Assign All Inputs* from the Input Menu*
 
-### Number of Inputs
+## Number of Inputs
 
 This feature is something uniquely Waveform. You can set up more than
 one input on a single track, up to four inputs assigned to a track.
@@ -4151,7 +4148,7 @@ Simply arm the input you want to try and away you go. It makes it super
 efficient to switch to a different mic/preamp combination by simply
 arming the desired input.
 
-### Enable a Track for Recording
+## Enable a Track for Recording
 
 To enable (arm) a track for recording, click the *R* symbol on the input
 object. The R illuminates to indicate that the track has been armed for
@@ -4172,7 +4169,7 @@ and disable recording on the fly. This allows you to do manual punch-in
 and punch-out style recording. Here is a video that explains [Punch
 In/Out on the Fly.](https://w-edstrom.wistia.com/medias/wgjyszl1i6)
 
-### Hit Record
+## Hit Record
 
 With the input setup done, recording is a matter of clicking *Record*
 (R) on the Transport. While recording, Waveform draws the waveform on
@@ -4181,7 +4178,7 @@ the track. To stop recording press Spacebar.
 Recording always starts at the cursor position. There are several ways
 and options to stop recording which will be explained in a bit.
 
-### Enable Recording for All Inputs at Once
+## Enable Recording for All Inputs at Once
 
 If you are doing multitrack recording with many inputs you can arm all
 the tracks at once from the input menu using the option *Enable/Disable
@@ -4189,7 +4186,7 @@ all devices for recording* (Cmd + R / Ctrl + R). You can even use this
 on the fly during recording to start and stop recording without stopping
 the transport.
 
-### Input Meters
+## Input Meters
 
 Click on an input to select it. Notice the large meter along the bottom
 edge of the Properties section. This gives you a good reference for
@@ -4216,7 +4213,7 @@ meters" mode. This superimposes a very large meter onto each track.
 **Note:** The big meters obscure your view of clips on the tracks, so
 you will want to toggle it off (F12) when not recording.
 
-### Dragging the Input Object Track to Track
+## Dragging the Input Object Track to Track
 
 Here's a unique aspect of the input objects. You can drag the input
 object from track to track. For example, say you recorded something on
@@ -4233,7 +4230,7 @@ from track one to track two. The set up is done instantly.
 in Waveform. Once you start using this feature you will miss it when you
 record with any other DAW!
 
-### Renaming a Track
+## Renaming a Track
 
 To rename a track, click directly on the track name, then edit the
 *Name* property in the Properties section. A really quick way to do this
@@ -4241,7 +4238,7 @@ is to click *Name*, press Tab, and start typing. As soon as you tab off
 the *Name* property or click elsewhere in Waveform, the new track name
 will be set.
 
-### Recording Steps in Review
+## Recording Steps in Review
 
 Here is a review of all the steps needed to test your recording setup:
 
@@ -4276,13 +4273,13 @@ appear during recording.
 
 **Abort* and *Abort & Restart* During Recording*
 
-### Working with the Click
+## Working with the Click
 
 While recording, it's often very helpful to have an audible timing
 reference. Waveform has a built-in metronome that offers a steady click
 for just this purpose.
 
-### Enabling the Click Track
+## Enabling the Click Track
 
 To enable the metronome click, turn on *Click* (C) in the Master
 section. That turns it on but the setup is in the *Click Track* Menu.
@@ -4365,7 +4362,7 @@ Click Output Device
 Using a click is an essential reference tool for studio recording, so it
 is great to have a synchronized click built-in and ready to go.
 
-### Listening on Headphones While Recording
+## Listening on Headphones While Recording
 
 Ideally, you will monitor what you're recording through headphones, and
 set up the level and mix on your audio interface outside of Waveform.
@@ -4391,7 +4388,7 @@ alongside Waveform that features a virtual mixer. These applications
 allow you to set up the monitor mix in your headphones separately from
 what's happening in the recording software.
 
-### Live Input Monitoring
+## Live Input Monitoring
 
 There are situations where you need to use live input monitoring through
 Waveform, rather than through your interface. The two main use cases for
@@ -4434,7 +4431,7 @@ guitar amp simulators and for virtual instruments. For normal vocal and
 instrument recording, it may be preferable to use your audio interface
 to provide zero latency monitoring.
 
-### If at First You Don't Succeed
+## If at First You Don't Succeed
 
 With a track armed, hit *Record* and record away. Press *Record* a
 second time (or Spacebar) to stop recording. If you don't like what
@@ -4447,7 +4444,7 @@ Ctrl + Z) to undo the last recording take.
 
 *Recording in Process*
 
-### Abort Record and Delete the Take
+## Abort Record and Delete the Take
 
 If you are impatient to delete a failed recording take, then you will
 love this feature: *Abort recording and delete the take.* With a single
@@ -4465,7 +4462,7 @@ restart*. That does the same thing, but then drops right back into
 recording. This action appears on the transport during recording as the
 button \* \*.
 
-### Recording a Stereo Signal
+## Recording a Stereo Signal
 
 If you are recording a pair of microphones or a stereo source like a
 keyboard, you can treat two adjacent inputs as a stereo pair. This is
@@ -4490,7 +4487,7 @@ showing both the left and the right waveforms.
 <pre><code>1 ![Stereo Waveform](images/15/23.png)</code></pre>
 
 
-### Retrospective Record
+## Retrospective Record
 
 You know how there are times where you wish you were recording because a
 practice take was so amazing? Or maybe a singer sings a pickup just
@@ -4523,7 +4520,7 @@ align the clip to the track.
 Retrospective record doesn't consume much CPU and is a great safeguard
 against losing important audio or a killer take.
 
-### Safe-Record Mode
+## Safe-Record Mode
 
 When recording shows, doing long recordings, or if you ever need to
 leave your computer unattended while it's recording, consider enabling
@@ -4551,7 +4548,7 @@ OS X: Shift + Opt + Cmd + R Windows: Shift + Alt + Ctrl + R
 Those are the defaults, but you can change those to any other crazy key
 combination you want.
 
-### Moving On
+## Moving On
 
 That was a lot of information about recording audio in Waveform. In the
 next chapter we will continue on with overdub recording.
@@ -4561,7 +4558,7 @@ next chapter we will continue on with overdub recording.
 
 
 
-## Recording Overdubs
+# Recording Overdubs
 
 In this chapter we walk through an example of recording a simple song.
 In the previous chapter, we explained how to use the *Click* feature to
@@ -4580,7 +4577,7 @@ Here are the tracks we will have by the end of the chapter:
 -   Track 3: Acoustic Guitar - Double
 -   Track 4: Bass
 
-### Set up the Drum Loop
+## Set up the Drum Loop
 
 1.  First, set the desired tempo. Click on the tempo (e.g. 77 bpm) in
     the Master section. Then click on the *BPM* value in Properties and
@@ -4612,7 +4609,7 @@ and drag the right trim arrow until it does.
 
 *Roll Out Repeats of the Drum Loop*
 
-### Get Ready to Record
+## Get Ready to Record
 
 1.  Set up the input. In this example, the drum loop is on the first
     track, and the second track is used for recording the acoustic
@@ -4631,7 +4628,7 @@ and drag the right trim arrow until it does.
 3.  Let's use a two bar count-in. To set that up, select *Click Track >
     Prerecord count-in length > Use 2-bar count-in*.
 
-### Record the Rhythm Guitar Part
+## Record the Rhythm Guitar Part
 
 1.  Use your audio interface mix knob or app to balance the level of the
     guitar mic with the level of the drum loop track. On the guitar mic
@@ -4660,7 +4657,7 @@ instrument, then it probably means you have *Live Input Monitoring*
 enabled while also monitoring through your audio interface. Disable
 *Live Input Monitoring*.
 
-### Doubling the Rhythm Guitar
+## Doubling the Rhythm Guitar
 
 1.  Following recording the initial rhythm guitar part, rewind and play
     it back. Use the Volume & Pan plugins in the mixer section to
@@ -4690,7 +4687,7 @@ mic.
 
 *Panning Guitar Parts Left and Right*
 
-### Overdub a Bassline
+## Overdub a Bassline
 
 You can record the bass by connecting it directly to the audio
 interface; no amp, no mic.
@@ -4730,7 +4727,7 @@ Just mute the original track or clip so that you don't hear it while
 recording the next take. The first take might wind up being the best
 take!
 
-### Rename Tracks
+## Rename Tracks
 
 As you record overdubs, it's good idea to stay organized. One key is to
 name the tracks appropriately. Click directly on the track name then
@@ -4746,7 +4743,7 @@ mousing between the track and the Properties section. To avoid all the
 extra mouse mileage, click the track name then press Tab. Tab puts the
 focus directly on the *Name* property ready for typing.
 
-### Adding Additional Tracks
+## Adding Additional Tracks
 
 If you get to this point and you do not have enough tracks in your
 project, you can easily add tracks. There are several ways to do that.
@@ -4768,7 +4765,7 @@ project, you can easily add tracks. There are several ways to do that.
 using the *Undo* button (Cmd + Z / Ctrl + Z). To remove a track from
 your project, select it and hit Delete or Backspace.
 
-### Rearranging Tracks
+## Rearranging Tracks
 
 To rearrange the tracks, drag the track from the track name area and
 drop it in the new position. As you drag the track, a glowing bar will
@@ -4776,7 +4773,7 @@ appear between tracks showing you the target for your drop. When that
 bar is in the right spot, let go of the drag and the track will be
 repositioned.
 
-### Adjust the Mix
+## Adjust the Mix
 
 At this point you can adjust the levels of all the recorded track or
 continue to record and overdub vocals, keyboards, or other instruments.
@@ -4791,7 +4788,7 @@ avoid overloading the master level.
 **Tip:** If you temporarily overload the master meter, you can reset the
 overload indicators using the backslash key ( \\ ).
 
-### Moving on
+## Moving on
 
 That was a walk-through of overdubbing. At this point, you should be
 getting familiar with basic recording in Waveform and have a handle on
@@ -4802,7 +4799,7 @@ how to work with tracks in Waveform.
 
 
 
-## Clean-up Editing
+# Clean-up Editing
 
 After you have some basic tracks recored, you can use the Waveform
 editing tools to clean up the clips and fix small problems with the
@@ -4815,7 +4812,7 @@ part you're working on near the drum part. That way you can see the
 timing of your notes compared to the timing of the essential rhythmic
 elements of the song.
 
-### Trimming
+## Trimming
 
 The trim handles are a great way to clean up the beginning and ending of
 recording takes. Trim the beginning to keep the track silent until the
@@ -4838,7 +4835,7 @@ You can also trim multiple Audio clips at the same time. Just select
 several clips using Opt-drag / Alt-drag and then adjust the lengths
 using the trim handles on any of the select clips.
 
-### Correcting Small Timing Problems
+## Correcting Small Timing Problems
 
 
 ![](images/17----02.png)
@@ -4898,7 +4895,7 @@ move a clip the action will apply to all selected clips. That might not
 be what you want. To select a single clip, just click one of the clips.
 At any time, you may hit Escape to de-select everything.
 
-### Correcting Timing by Slip Editing
+## Correcting Timing by Slip Editing
 
 Another way to correct timing is with slip editing. With this approach
 you "slip" the waveform within the Audio clip rather than moving the
@@ -4953,7 +4950,7 @@ you want to the note to start.
 clip to overlap another, a crossfade will be created automatically. See
 [Audio Clips and Editing Audio](audio-clips-and-editing-audio) for more about crossfades.
 
-### Fade-outs
+## Fade-outs
 
 You can also adjust the fade-outs at the end of takes simply by using
 the fade handle and dragging it to the left for each track
@@ -4972,7 +4969,7 @@ the four preset shapes in the Properties section.
 
 *Fade-out Shapes in Properties*
 
-### Stretch an Ending Note
+## Stretch an Ending Note
 
 If a note at the ending isn't held out long enough, you can apply a time
 stretch quite easily. Re-recording the take would be preferable, but if
@@ -5001,7 +4998,7 @@ adjusting the timing, removing notes, or shortening notes; It all
 depends on the nature of your music production. When writing a song, you
 can use these tools to try many different ideas.
 
-### Fixing Clicks at the Edit Points
+## Fixing Clicks at the Edit Points
 
 When you do this type of editing, you might occasionally hear a click at
 the beginning or ending of a clip. This occurs when you split across a
@@ -5023,7 +5020,7 @@ ending of all selected clips.
 
 **Apply Edge Fade* in Properties*
 
-### Rendering to a Single Audio Clip
+## Rendering to a Single Audio Clip
 
 
 ![](images/17----19.jpg)
@@ -5056,7 +5053,7 @@ can quickly render all the clips back to a singled clip. To do so:
 
 *Audio Clip After Rendering*
 
-### Moving On
+## Moving On
 
 Those are some of the basic techniques you can use to clean up your
 recorded tracks. Use these techniques to trim clips, apply fade-outs,
@@ -5068,7 +5065,7 @@ single clip.
 
 
 
-## Warp Time
+# Warp Time
 
 Warp Time is an audio editing option that was introduced in T6. Rather
 than needing to split out notes to move them, as discussed in the
@@ -5083,7 +5080,7 @@ with Warp Time very quickly.
 **Tip:** Since T7, Warp time is also available as one of the Clip Layer
 Layer effects, as described in [Clip Layer Effects](clip-layer-effects)
 
-### Warp Time Mode
+## Warp Time Mode
 
 Here is how to switch into the Warp Time mode:
 
@@ -5099,7 +5096,7 @@ Here is how to switch into the Warp Time mode:
 The waveform view on the Loop Properties tab switches to the zoomable
 Warp Time editor.
 
-### The Warp Time Editor
+## The Warp Time Editor
 
 
 ![](images/18----02.png)
@@ -5145,7 +5142,7 @@ Shift-click any existing Warp Point to remove it. Right-click any existing Warp 
 
 *Warp Point Right Click Menu*
 
-### Working with Warp Points
+## Working with Warp Points
 
 By default, the Warp Time editor will always have starting and ending
 Warp points. If you add a Warp point and move it, the audio will be
@@ -5177,7 +5174,7 @@ the note you want to alter to lock down the timing. Then add a Warp
 point right at the transient you want to change and drag it into to
 time.
 
-### Warp Points and Snapping
+## Warp Points and Snapping
 
 As you drag Warp points, you will notice they snap to the grid. The snap
 grid for Warp points is based on the zoom level of the Warp Time editor,
@@ -5186,7 +5183,7 @@ not the zoom level of the Edit.
 To override snapping when adjusting Warp points, hold down Cmd / Ctrl as
 you drag the points.
 
-### Limitations of Warp Time editing
+## Limitations of Warp Time editing
 
 Warp Time editing works best for single track parts. If you use it on
 multitrack drum parts, you will find it seriously affects the phase
@@ -5196,7 +5193,7 @@ instruments that are recorded with multiple mics.
 You can use Warp Time on stereo tracks. If you have two mono tracks,
 first render them to a stereo track before using Warp Time.
 
-### Time Stretch Algorithm
+## Time Stretch Algorithm
 
 By default Warp Time uses Elastique Pro but you can switch it use any of
 the other modes as well. There is little benefit in selecting other
@@ -5220,7 +5217,7 @@ options under the spanner icon.
 Time-Stretching," Waveform still uses the Elastique Pro algorithm for
 Warp Time.
 
-### Moving On
+## Moving On
 
 Here is a video demo of Warp Time that you might find interesting:
 
@@ -5234,7 +5231,7 @@ potential to manipulate the timing of your Audio clips.
 
 
 
-## Loop Recording
+# Loop Recording
 
 Loop recording is a really cool way to quickly record multiple takes of
 a part onto a single track. Following loop recording, you can easily
@@ -5246,7 +5243,7 @@ built into Waveform. Comping allows you to go phrase by phrase through
 the different takes and choose the best parts and create a composite
 best take. We cover comping in detail in [Comping](comping).
 
-### Getting into Loop Recording Mode
+## Getting into Loop Recording Mode
 
 Getting into loop recording in Waveform is simple - enable *Loop* (L) in
 the Transport. Now when you click *Record*, recording will only occur
@@ -5259,7 +5256,7 @@ after take, until you hit *Stop*.
 
 *Turn on __Loop__ for loop recording mode*
 
-### Loop Recording Step-by-Step
+## Loop Recording Step-by-Step
 
 1.  Set the In-marker and the Out-marker over the range that you would
     like to do the loop recording. To set the In-marker, position the
@@ -5289,7 +5286,7 @@ While recording when the cursor hits the Out-marker, Waveform will
 automatically loop back for the next take. You can do as many takes as
 you like.
 
-### Selecting the Best Take
+## Selecting the Best Take
 
 After loop recording, you will have a number of takes stacked within the
 Audio clip. The very last take you recorded is what you will hear during
@@ -5307,7 +5304,7 @@ make your favorite one the active take.
 **Tip:** With your takes recorded this way, it is perfectly set up for
 comping, which we will cover in the [next chapter].
 
-### Unpacking Takes to Tracks
+## Unpacking Takes to Tracks
 
 If you want to work with your loop recorded takes as separate audio
 tracks, it is easy to unpack the takes to tracks. To do so, click the
@@ -5322,7 +5319,7 @@ That instantly coverts an Audio clip full of takes to a series of tracks
 containing separate Audio clips. Now you can use normal audio editing to
 move them around, chop them up, or arrange them into a song.
 
-### Moving on
+## Moving on
 
 The secret to loop recording is to set the In-marker and Out-marker over
 the section you want to record, make sure *Loop* is turned on, and then
@@ -5334,7 +5331,7 @@ comping, which is covered in the next chapter.
 
 
 
-## Comping
+# Comping
 
 In this chapter, we're going to go over the cool comping features in
 Waveform. Comping is an editing technique where you select the best
@@ -5350,7 +5347,7 @@ with T6, Waveform also allows you to build composites from any
 collection of tracks, using the new *Comp Groups* feature. More on that
 later in the chapter.
 
-### Copy Your Edit
+## Copy Your Edit
 
 Before you start comping, it is a good to create a copy of the Edit.
 This is so you can return to the raw takes, in the event you later wish
@@ -5374,7 +5371,7 @@ Strategically creating copies of your Edits and naming them in a logical
 way, works like a revision control system. You can always roll back if
 something goes wrong, or if you just change your mind.
 
-### Comping Takes
+## Comping Takes
 
 Now that everything is setup, it's time to get to the creative, part of
 the process.
@@ -5444,7 +5441,7 @@ At that point, you're finished comping!
 Edit and add a note that this was saved after comping. This gives you
 the option to roll back if you ever want to make some changes.
 
-### Flatten Comp
+## Flatten Comp
 
 If you feel compelled to remove the underlying takes from the Edit,
 click the plus (+) icon on the clip and select *Flatten current comp*.
@@ -5460,7 +5457,7 @@ this operation is permanent.
 Also, we do not recommend selecting the option to delete the source
 files as this will remove them for your other saved Edits.
 
-### Setting up a Comp Group
+## Setting up a Comp Group
 
 T6 introduced *Comp Groups*, a feature that allows you to use swipe
 comping with any group of tracks. This works similarly to the techniques
@@ -5497,7 +5494,7 @@ In Properties, open the *Comp Group* menu and select *Add group.* This opens the
 **Removing a Track from a Comp Group**
 To take a track out of a comp group, first, select the track. In the *Comp Group* menu, select *None*.
 
-### Comping Tracks Using a Comp Group
+## Comping Tracks Using a Comp Group
 
 With some tracks added to a Comp Group, it is easy to start comping.
 
@@ -5525,7 +5522,7 @@ With some tracks added to a Comp Group, it is easy to start comping.
 comp, it helps to add a blank track to the Comp Group. For the parts you
 want to silence, simply swipe over that range on the blank track.
 
-### Comp Group Editor
+## Comp Group Editor
 
 Here are few more things to know about the Comp Group Editor.
 
@@ -5570,7 +5567,7 @@ comping, for example you could comp silence with tom tracks instead of
 gating. Comping is also a fast way to mash up two beats or two different
 songs.
 
-### Moving On
+## Moving On
 
 The comping features in Waveform are very easy to use. As you are
 learning Waveform, make sure to explore these powerful features.
@@ -5580,7 +5577,7 @@ learning Waveform, make sure to explore these powerful features.
 
 
 
-## Using an Amp Simulator Plugin
+# Using an Amp Simulator Plugin
 
 In this chapter, you will learn how to use an amp simulator plugin while
 recording direct with an electric guitar in Waveform. Out of the box,
@@ -5595,7 +5592,7 @@ Boogex, used as an example for this chapter. You can download it from
 
 *Free Boogex Amp Simulator from Voxengo*
 
-### Setting Up the Track
+## Setting Up the Track
 
 Here is the setup:
 
@@ -5657,7 +5654,7 @@ plugins.
 
 *Amp Sim Plugin Shown Disabled*
 
-### Recording with the Amp Sim
+## Recording with the Amp Sim
 
 At this point, recording works the same as before.
 
@@ -5683,7 +5680,7 @@ tracks. Edits that occur before the amp and distortion sounds more
 natural and are way less apparent when you edit a fully processed guitar
 part.
 
-#### Guitar & Impedance
+## Guitar & Impedance
 
 Guitars connect to your audio interface through a quarter-inch,
 unbalanced connection. This is a high impedance connection. It might not
@@ -5699,7 +5696,7 @@ a normal low impedance input, it is going to give you better picking
 dynamics and tone if you go through the high impedance input and have
 the high impedance mode engaged.
 
-### Managing Latency
+## Managing Latency
 
 When working with guitar amp simulators, latency can be a factor. If you
 have the *Audio buffer size* set too high, you get a big delay between
@@ -5719,7 +5716,7 @@ set that:
 
 ![Settings Tab, Audio Devices Page - Audio Buffer Size](images/21----10.png)
 
-### Speed of Sound Through Air
+## Speed of Sound Through Air
 
 Here is some background on the impact of the buffer size. In this
 example, a buffer setting of 256 samples offers 5.8 ms of latency.
@@ -5752,7 +5749,7 @@ low as possible to get the latency down while keeping it high enough to
 have clean, solid playback. When mixing, you can increase latency to
 approximately 1024, mostly because that is required for Melodyne ARA.
 
-### Dialing in the Guitar Tone
+## Dialing in the Guitar Tone
 
 You can dial in your ideal guitar tone using the controls on the amp
 simulator. Flip through the presets or start with a preset and tweak the
@@ -5762,7 +5759,7 @@ commit to the sound at this point. Just dial in something that's
 inspiring so that you can get a good performance. You can always come
 back and tweak the amp settings later.
 
-### Using a Tuner Plugin
+## Using a Tuner Plugin
 
 If you are recording direct with a guitar or bass, you might want to add
 a tuner plugin before the amp sim. Waveform does not include a native
@@ -5803,7 +5800,7 @@ corner of the tuner to hide its user interface.
 called "End to end monitoring." It has been renamed to reduce confusion
 about this feature.
 
-### Moving On
+## Moving On
 
 You can always record in the traditional way by miking your guitar
 amplifier. It's also interesting to split your guitar signal and record
@@ -5815,7 +5812,7 @@ blend the sound of the amp sim with the real amp when mixing.
 
 
 
-## MIDI Setup
+# MIDI Setup
 
 We're going to move on to MIDI recording and editing in this and the
 next few chapters. The first step is to set up a MIDI keyboard so that
@@ -5827,14 +5824,14 @@ The setup is quite simple. We are using a USB external keyboard
 controller, but the setup works much the same for other types of
 controllers.
 
-### MIDI Drivers
+## MIDI Drivers
 
 Before you dive in here, you might need drivers for your controller.
 Check the manufacturer's website for drivers for the controller model
 and your operating system. With Waveform closed, download and install
 the drivers. Once you've done that, the rest is easy.
 
-### Set Up the MIDI Inputs
+## Set Up the MIDI Inputs
 
 Go to the Settings tab, MIDI devices page. You will see a list of all
 available MIDI inputs and outputs that are connected to your system. In
@@ -5851,7 +5848,7 @@ is connected and has power. If that checks out, then make sure the
 latest drivers are installed. At any time you can click *Refresh*.
 *Refresh* initiates a scan for connected MIDI devices.
 
-### Naming MIDI Inputs/Outputs
+## Naming MIDI Inputs/Outputs
 
 From the Settings tab, MIDI Devices page, click on a MIDI input or
 output in the MIDI devices list. Notice that in Properties, there is an
@@ -5864,7 +5861,7 @@ input in the Edit tab and changing it in Properties. Changing *Alias* on
 the Edit tab takes precedence over the *Alias* property in the Settings
 tab.
 
-### Disabling Unused MIDI Inputs
+## Disabling Unused MIDI Inputs
 
 Your audio interface might also include MIDI in and out hardware
 connections. Those allow connecting legacy controllers that don't
@@ -5879,7 +5876,7 @@ disabled.
 
 This hides those from the selection list when setting up a track.
 
-### Configuring the Track
+## Configuring the Track
 
 Back in your Edit, choose a blank track or create a new one.
 
@@ -5911,7 +5908,7 @@ With this done, MIDI events come into the track from your keyboard and
 the pass through to the virtual instrument that we're going to setup
 next.
 
-### Insert a Synth Plugin
+## Insert a Synth Plugin
 
 To hear what you play, you will need to insert a virtual instrument. Use
 the *Browser Search* tab to locate a synth plugin. In this example we
@@ -5940,7 +5937,7 @@ a virtual instrument plugin as a sound generating source. Then, as you
 record your performance, you'll create a MIDI clip instead of an audio
 clip like we did in the previous examples.
 
-### Using a Virtual Keyboard
+## Using a Virtual Keyboard
 
 If you don't have a physical MIDI keyboard, you can use your computer
 qwerty keyboard to play notes. Here is how to set it up:
@@ -5990,7 +5987,7 @@ click a key on the virtual keyboard.
 Properties by clicking on the lock icon again. It will stay stuck on the
 virtual keyboard until you do that.
 
-### Moving On
+## Moving On
 
 In the next chapter, you'll learn how to record a MIDI performance onto
 the track!
@@ -6000,7 +5997,7 @@ the track!
 
 
 
-## MIDI Recording
+# MIDI Recording
 
 In this chapter you'll learn how to record a MIDI performance from your
 controller. Your controller could be a keyboard or any other sort of
@@ -6012,7 +6009,7 @@ your MIDI performance. You will also learn about the various MIDI
 recording modes. The MIDI implementation in Waveform is fairly
 comprehensive while also being quite easy to use. Let's get started.
 
-### Setting up a Track
+## Setting up a Track
 
 There isn't a special type of MIDI track in Waveform. Any track can be
 used for audio, MIDI, or Step Clips. To record MIDI, pick any unused
@@ -6036,7 +6033,7 @@ preset for the part.
 We covered all of this in the previous chapter. If when you play notes
 on your controller you don't hear anything, go back to [MIDI Setup](midi-setup) and make sure the MIDI input is set up correctly.
 
-### Recording a MIDI Performance
+## Recording a MIDI Performance
 
 Recording MIDI is very much like recording audio:
 
@@ -6069,7 +6066,7 @@ Recording MIDI is very much like recording audio:
 configure and enable *Click* using the procedure outlined in [MIDI
 Editing](midi-editing).
 
-### Playing Back a MIDI Performance
+## Playing Back a MIDI Performance
 
 If everything went according to plan, you'll have created a MIDI clip.
 Notice, the MIDI notes on the clip. If you zoom the track vertically,
@@ -6089,7 +6086,7 @@ performance.
 **Tip:** If you don't like what you recorded, simply select the MIDI
 clip and press backspace to delete it.
 
-### Piano Roll View
+## Piano Roll View
 
 As I mentioned above, as you expand the track vertically, you'll notice
 that at a certain point MIDI clips will switch to edit mode. The
@@ -6112,7 +6109,7 @@ can add notes, delete notes, copy notes, and duplicate them. You can
 also work with velocity and other controller values. We'll get into the
 details later when we go deeper into [MIDI editing].
 
-### MIDI Record Modes - The *Action* Property
+## MIDI Record Modes - The *Action* Property
 
 Select a MIDI input and look in Properties at the item labeled *Action*.
 The drop down menu for *Action* gives you a variety of record modes.
@@ -6122,7 +6119,7 @@ The drop down menu for *Action* gives you a variety of record modes.
 
 *MIDI Record Modes*
 
-#### Merge Mode
+## Merge Mode
 
 By default, *Action* is set to *Merge newly recorded MIDI into any
 existing clips*. If you rewind and record in some more notes, you will
@@ -6137,7 +6134,7 @@ notes by pressing Cmd + Z / Ctrl + Z.
 pass by pass, particularly when layering a drum part and adding
 additional drum hits in each pass.
 
-#### Replace Mode
+## Replace Mode
 
 If you wanted to replace what you played previously, change *Action* in
 Properties for the input to *Replace existing clips with newly recorded
@@ -6152,7 +6149,7 @@ from if things don't go well.
 recording. As you record something new onto tape, you are erasing the
 section you are recording over.
 
-#### Overlay Mode
+## Overlay Mode
 
 In overlay mode, as you record you'll get a new MIDI clip stacked on top
 of the original clip. After you have recorded this way, you'll hear the
@@ -6161,7 +6158,7 @@ output from both clips mixed together.
 During playback, you will hear the overlapping MIDI clips merged
 together.
 
-### MIDI Input Quantize
+## MIDI Input Quantize
 
 To find MIDI Input Quantize, click on the input and locate the
 *Quantize* property. The drop down menu for *Quantize* offers a wide
@@ -6194,7 +6191,7 @@ result during playback.
 There are other ways (Apply Groove) to quantize after the fact. We'll be
 getting into that in [Quantizing MIDI Notes](quantizing-midi-notes).
 
-### Moving On
+## Moving On
 
 That's an introduction to MIDI recording. You learned the essential
 options to set up a MIDI input. You learned about the MIDI record modes.
@@ -6206,7 +6203,7 @@ with MIDI!
 
 
 
-## MIDI Loop Recording
+# MIDI Loop Recording
 
 In this chapter you'll learn about loop recording and MIDI. Loop
 recording in merge mode can be useful for layering up a drum part, or
@@ -6216,7 +6213,7 @@ Waveform also supports MIDI loop recording to layers, which gives you
 the capability to build a composite MIDI performance in the same way you
 can do with audio.
 
-### Loop Recording in Merge Mode
+## Loop Recording in Merge Mode
 
 In the last chapter you learned about MIDI merge mode. Here are the
 steps again:
@@ -6263,7 +6260,7 @@ especially if drumming is not your main skill. For example, on the first
 pass play in the high hat. Then, on the second pass add the kick and
 snare. Finally, strategically add a crash on the downbeat.
 
-### Recording to Prepare for MIDI Comping
+## Recording to Prepare for MIDI Comping
 
 Comping is usually associated with audio recording and editing. With
 comping, you record multiple takes of a part then use simple editing
@@ -6284,7 +6281,7 @@ record a performance during each cycle through the loop.
 When you hit *Stop* you'll have separate takes in the MIDI clip for each
 loop pass, just like in audio loop recording.
 
-### Comping MIDI Takes
+## Comping MIDI Takes
 
 To see the takes, click the plus icon in the lower right corner of the
 MIDI clip; You'll see a list of all your takes. From here, you can
@@ -6312,7 +6309,7 @@ best parts of each take.
 
 *Comping the Takes*
 
-### Flattening the Composite to a Single Clip
+## Flattening the Composite to a Single Clip
 
 Once you have the composite assembled, you can convert it to a single
 MIDI clip. Click the plus icon and select *Flatten current comp*. You
@@ -6334,7 +6331,7 @@ following this action.
 
 *Delete Clips Warning Message*
 
-### Moving On
+## Moving On
 
 Loop recording and comping are really powerful tools for MIDI
 composition, just as they are when working with audio. Next up, learn
@@ -6345,7 +6342,7 @@ how to edit MIDI clips and MIDI notes.
 
 
 
-## MIDI Editing
+# MIDI Editing
 
 In this chapter you will learn MIDI editing. There are two aspects to
 MIDI editing. You can, of course, edit individual MIDI notes, but you
@@ -6357,7 +6354,7 @@ Many of the tools for working with clips work much like they do with
 Audio clips. Each MIDI clip header has several drag handles. Let's take
 a look at how they work.
 
-### Trimming MIDI Clips
+## Trimming MIDI Clips
 
 To trim a MIDI clip, drag one of the trim handles left or right. The
 trim handles are the hollow arrows at the left and right of the MIDI
@@ -6371,7 +6368,7 @@ clip header.
 **Note:** One difference between Audio clips and MIDI clips is that the
 MIDI clips don't have fade handles.
 
-### Moving MIDI Clips
+## Moving MIDI Clips
 
 To move a MIDI clip forward or backward in time, drag from the header
 area. Don't drag starting from any of the icons, but instead drag from
@@ -6382,13 +6379,13 @@ the blank space in the header area.
 
 *Moving a MIDI Clip*
 
-### Moving a MIDI Clip Track-to-Track
+## Moving a MIDI Clip Track-to-Track
 
 To move a MIDI clip track-to-track, grab the header area and drag it up
 or down. To move track-to-track without affecting the timing, hold down
 Shift as you drag.
 
-### Slip Editing MIDI Clips
+## Slip Editing MIDI Clips
 
 The three solid color handles are used for slip editing: left arrow,
 right arrow, and the box. The essential tool for slip editing is the
@@ -6405,13 +6402,13 @@ the ending of the clip anchored. The right solid arrow works the
 opposite way. You can slip the end of the clip, while leaving the
 beginning of the clip anchored.
 
-### Reframing a MIDI Clip
+## Reframing a MIDI Clip
 
 The hollow box tool in the center of a MIDI clip allows you to reframe
 the entire window of the clip, leaving the notes in their original
 place. This is done by dragging the hollow box left or right.
 
-### Splitting a MIDI Clip
+## Splitting a MIDI Clip
 
 To split a MIDI clip, select it then position the cursor at the time you
 want to make the split. Press the slash key (/). This is the exact same
@@ -6436,7 +6433,7 @@ the split area are separated into two notes.
 You can even split a mixture of Audio clips and MIDI clips across
 multiple tracks, by selecting a combination of them at once.
 
-### The MIDI Note Editor
+## The MIDI Note Editor
 
 As you increase the vertical size of a track holding MIDI clips, you'll
 see that there's a point at where it switches to the inline MIDI note
@@ -6458,7 +6455,7 @@ setting. Go to the Settings tab, General behavior page and find the
 how you would like that resizing to occur when you double-click. This
 setting also holds for audio tracks.
 
-### Setting the Number of Octaves & Note Height
+## Setting the Number of Octaves & Note Height
 
 You can adjust how many octaves you see on the MIDI editor in the
 *Options* menu. By default *Options > Default MIDI editor vertical
@@ -6478,7 +6475,7 @@ below the piano graphic.
 
 *Use Arrows to Adjust Vertical Size*
 
-### Mouse Wheel Options for MIDI Editing
+## Mouse Wheel Options for MIDI Editing
 
 You can use your mouse wheel to scroll vertically within the MIDI
 editor. During mixing you may prefer to disable this function, in order
@@ -6493,7 +6490,7 @@ You may find it's generally helpful to have MIDI scrolling on during
 MIDI editing. You'll find this setting in the menu under *Options >
 Mouse wheel action > Mouse wheel scrolls MIDI grid.*
 
-### Basic MIDI Editing - Pitch
+## Basic MIDI Editing - Pitch
 
 Next, let's look at the tools for editing the actual MIDI notes. In
 general, editing works by selecting notes and then doing an action.
@@ -6506,7 +6503,7 @@ general, editing works by selecting notes and then doing an action.
 The most basic edit? Click a note to select it. Drag it up or down to
 change the pitch.
 
-### Per Note Automation
+## Per Note Automation
 
 As you start to drag MIDI notes around, you will immediately see the
 per-note controller editing area appear above or below selected notes.
@@ -6547,7 +6544,7 @@ over performance details and articulations.
 
 **Note:** Not all virtual instruments respond to this type of data.
 
-### Nudging Notes
+## Nudging Notes
 
 Nudging works much like it does for Audio clips and MIDI clips. You hold
 down Shift and use the arrow keys. Shift-up and Shift-down change the
@@ -6558,7 +6555,7 @@ there's no chance of altering the timing of the note.
 
 **Tip:** Cmd + Z / Ctrl + Z works as undo for most editing operations.
 
-### Note Length
+## Note Length
 
 You can trim the length of a note by grabbing the right edge and
 dragging it left or right.
@@ -6568,7 +6565,7 @@ dragging it left or right.
 
 *Trimming a MIDI Note*
 
-### Snapping During Note Editing
+## Snapping During Note Editing
 
 Many of these editing operations will snap to the grid as long as you
 have *Snap* enabled. To edit freely, disable *Snap*. The keyboard
@@ -6579,7 +6576,7 @@ shortcut Q enables or disables snapping.
 
 *Note Editing Will Snap if *Snap* is On*
 
-### Copying and Duplicating Notes
+## Copying and Duplicating Notes
 
 To copy a note, hold down Cmd / Ctrl and drag the note to create a copy.
 Another way to do this is with the *Duplicate* keyboard shortcut. First
@@ -6591,7 +6588,7 @@ where you'd like the copy placed and then hit the keyboard shortcut D.
 
 *Copying a Note*
 
-### Adjusting Pitch and Velocity in Properties
+## Adjusting Pitch and Velocity in Properties
 
 Another way to adjust pitch and velocity is to select the note and then
 edit the values directly in Properties. Both *Pitch* and *Velocity* can
@@ -6602,7 +6599,7 @@ easily be edited this way.
 
 *Adjust Pitch and Velocity in Properties*
 
-### Note Start, Length, & End
+## Note Start, Length, & End
 
 You can also make very precise adjustments to the *Length*, *Start
 Time*, and *End Time* by editing the values directly in Properties for
@@ -6613,7 +6610,7 @@ the selected note.
 
 *Start, Length, & End Settings in Properties*
 
-### The Pencil Tool
+## The Pencil Tool
 
 The pencil tool is used to draw in notes. Simply select the pencil tool
 and then start painting in notes where you'd like them to appear on the
@@ -6624,7 +6621,7 @@ piano roll.
 
 *Draw in New Notes with the Pencil Tool*
 
-### The Eraser Tool
+## The Eraser Tool
 
 Use the eraser tool to swipe over any series of notes that you would
 like to erase.
@@ -6634,7 +6631,7 @@ like to erase.
 
 *The Eraser Tool*
 
-### The Line Tool
+## The Line Tool
 
 There's also a line tool. We usually recommend using this for drawing in
 controllers, but it is also possible to use it for notes as well. Draw a
@@ -6645,7 +6642,7 @@ line to create a stepped series of notes.
 
 *Draw a Series of Notes with the Line Tool*
 
-### Note Colors
+## Note Colors
 
 The color selection along the top edge of the MIDI editor allows you to
 select set a note color. Select a group of notes, click on a color and
@@ -6659,7 +6656,7 @@ drum all different colors.
 
 *Note Colors*
 
-### Selecting Multiple Notes
+## Selecting Multiple Notes
 
 Selecting multiple notes is easy. Use the arrow tool and drag a
 selection around any group of notes that you'd like to select together.
@@ -6688,7 +6685,7 @@ values in Properties that will apply to all notes in the selection.
 Nudge also works on well on a multiple selection of notes (Shift plus
 the arrow keys).
 
-### Editing the Note Velocity
+## Editing the Note Velocity
 
 To quickly change the velocity of a note, select the note and then
 select a value from the *Velocity* drop down menu. This gives you a
@@ -6711,7 +6708,7 @@ whatever value you want from 0 to 127.
 hold Shift as you drag up and down over the note. Notice the *Velocity*
 value changing in Properties as you drag.
 
-### Step Entry Mode
+## Step Entry Mode
 
 When the *Step* button is toggled on, the MIDI clip goes into step entry
 mode. In this mode, any notes you play to the track will be entered at
@@ -6724,7 +6721,7 @@ level of zoom.
 
 *Step Entry Mode*
 
-### Hearing Notes While Editing
+## Hearing Notes While Editing
 
 You have the option to trigger notes that are being moved so you can
 hear the pitch. You can enable or disable this using the speaker icon at
@@ -6735,7 +6732,7 @@ the far right at the top of the MIDI editor tool bar.
 
 *Enable Speaker Button to Trigger Notes During Editing*
 
-### The Velocity Editor
+## The Velocity Editor
 
 You can edit MIDI note velocity from the velocity area below the PRV.
 Click the *Velocity* button at the left of the MIDI editor toolbar to
@@ -6753,7 +6750,7 @@ several velocities. Say we want to edit the velocity of all the C4s.
 Hold down Cmd / Ctrl and select all the C4s, then, just grab one of them
 and they will all adjust together.
 
-### Editing other Controller Data
+## Editing other Controller Data
 
 You can use a view similar to the velocity editor with any kind of
 controller. Click the *Control* button and then click *Type* to choose
@@ -6768,7 +6765,7 @@ Example editing aftertouch: In the MIDI editor click *Control > Type >
 Channel Pressure*. Now the channel pressure data will appear in the same
 way velocity appears.
 
-### Moving On
+## Moving On
 
 Those are the fundamentals of MIDI editing. We're going to get into
 quantizing MIDI notes in the next chapter.
@@ -6778,7 +6775,7 @@ quantizing MIDI notes in the next chapter.
 
 
 
-## Quantizing MIDI Notes
+# Quantizing MIDI Notes
 
 The idea of quantizing is to correct the timing your MIDI performances.
 At a basic level, quantizing snaps each note to the nearest correct note
@@ -6792,7 +6789,7 @@ straight timing. An important use of this is to introduce musical swing
 to the timing. You have all the tools needed to impart the desired feel
 into your performance.
 
-### How to Quantize
+## How to Quantize
 
 Within a MIDI clip, select all the notes you want to quantize. If you
 want to quantize all of them, you can use select all (Cmd + A / Ctrl +
@@ -6839,7 +6836,7 @@ timing errors, you can always edit timing note-by-note manually with
 *Snap* turned off. Groove quantizing also gives you other options for
 "quantizing with feel". More on that later.
 
-### Quantizing Note Lengths
+## Quantizing Note Lengths
 
 If you choose the option to quantize the note lengths you'll see that
 the notes become the full length of that particular note value.
@@ -6858,7 +6855,7 @@ It can be useful for things like quantizing the note lengths on drum
 parts, because it helps play out the full attack and decay of a drum
 hit.
 
-### Quantizing with Groove
+## Quantizing with Groove
 
 Next let's look at how to quantize with groove. This feature can be as
 simple a choosing a preset, or as complex as finely programming a groove
@@ -6912,7 +6909,7 @@ After you apply swing, you'll see it lays back all of the "and" notes to
 be a little late; groovy! Waveform will also adjust the note lengths
 appropriately as shown above.
 
-### Defining Groove Templates
+## Defining Groove Templates
 
 To take groove to the next level, you can build grooves to your own
 definition using the Groove Template Editor. At the bottom of the *Apply
@@ -6947,7 +6944,7 @@ The example in the figure shown above is the setup for a basic swing
 beat, with each 'and' eighth-note delayed. You can adjust the intensity
 of the swing feel by how much delay you put on the eighth notes.
 
-### Complex Groove Templates
+## Complex Groove Templates
 
 Since you can create groove templates with as many steps as you want,
 you can dial in exactly the feel you want. For example if you want to
@@ -6977,7 +6974,7 @@ chapter!
 
 *Creating a &#39;No Groove&#39; Template*
 
-### Managing Groove Templates
+## Managing Groove Templates
 
 Waveform gives you all the tools you need to create new groove
 templates, rename them, and import and export them. Exported templates
@@ -7006,7 +7003,7 @@ Template*.
 
 *Deleting a Groove Template*
 
-### Moving On
+## Moving On
 
 You should now have a pretty good understanding of MIDI, MIDI recording,
 MIDI editing, and even quantizing with MIDI. But there is one more
@@ -7017,7 +7014,7 @@ thing: Step clips. And that is up next!
 
 
 
-## Step Clips
+# Step Clips
 
 On the surface, a Step clip is a simple MIDI step sequencer, allowing
 you to turn notes on and off with a simple click. That is correct but
@@ -7030,7 +7027,7 @@ This tutorial is an excellent introduction to working with Step clips:
 
 [Video: Explaining Step Clips](https://youtu.be/pB1GfjwHAgQ)
 
-### Step Clips Overview
+## Step Clips Overview
 
 Step clips act like a special type of MIDI clip. However, the notes are
 represented on a grid where each column is a 'step' indicating a musical
@@ -7110,7 +7107,7 @@ section if you so desire.
 **Note:** Variations can exist in a Step clip that are not assigned to
 any pattern section.
 
-### Inserting a Step Clip Into the Edit
+## Inserting a Step Clip Into the Edit
 
 There are several ways to insert a Step clip onto a track:
 
@@ -7160,7 +7157,7 @@ Inserting a Step Clip Preset
 Waveform includes a wide variety of Step clip presets to get you
 started.
 
-### Programming a Drum Beat with a Step Clip
+## Programming a Drum Beat with a Step Clip
 
 Once you insert a new Step clip, notice that the rows are pre-assigned
 to General MIDI drum notes. This makes it really fast to get started
@@ -7199,7 +7196,7 @@ version 8.
 
 [Step Clips Overview](https://w-edstrom.wistia.com/medias/pjf2cdmm4t)
 
-### Step Clip Actions & Properties
+## Step Clip Actions & Properties
 
 A Step clip has a header that is similar to that of MIDI clips and Audio
 clips. Click the header to reveal all the actions and settings in
@@ -7276,7 +7273,7 @@ Step Clip Header Context Menu
 
 *Step-click Context Menu (Right-click)*
 
-### The Step Clip Footer
+## The Step Clip Footer
 
 When you click on the Step clip footer, you select the pattern section
 and its variation. The active variation number is indicated on the
@@ -7302,7 +7299,7 @@ All of the actions also appear in Actions and Properties.
 title line of Properties when a footer is selected. For example,
 "Section 1 (Pattern 8)."
 
-### Variation Options
+## Variation Options
 
 
 ![](images/27----12.png)
@@ -7338,7 +7335,7 @@ Select a Common Setup
 
 **Select a Common Setup* in Actions*
 
-### Step Clip Variation Actions
+## Step Clip Variation Actions
 
 
 ![](images/27----13.png)
@@ -7380,7 +7377,7 @@ Apply Common Groove Amount
     the previous option has no effect. Increase it for more and more
     impact.
 
-### Step Clip Pattern Section Actions
+## Step Clip Pattern Section Actions
 
 These options are available from the Actions for Step clip footers. Some
 are available directly from the footer context menu as well.
@@ -7412,7 +7409,7 @@ Remove this Pattern Section
     variations; they're still there and can be assigned to other pattern
     sections.
 
-### Step Clip Row Properties
+## Step Clip Row Properties
 
 Each row of a Step clip has a name, and a variety of actions you can use
 to manipulate the notes on that row across all the pattern sections.
@@ -7470,7 +7467,7 @@ Name
     like "Kick" or "Snare". You can also right-click any row now and
     choose "Rename row".
 
-### Step Clip Row Actions
+## Step Clip Row Actions
 
 These actions are available from Actions or Properties when a Step clip
 row is selected. Key actions are also available from the row header
@@ -7516,7 +7513,7 @@ handles the details automatically when you apply *Set Destination*.
 **Video Clip:** [Route Step Clips to Different Synths
 Video](https://w-edstrom.wistia.com/medias/vncjr2ilh9)
 
-### Deleting a Row
+## Deleting a Row
 
 Select any row in your Step clip, click *Delete Row* to remove that
 entire row. All the following row numbers are then re-sequenced to keep
@@ -7532,7 +7529,7 @@ all eight default rows taking up space on your screen if you are not
 using that many. Use *Delete Row* to simplify your Step clips. It's easy
 to add another row at any time using *Insert Row*.
 
-### Velocity Gate Editor
+## Velocity Gate Editor
 
 Take your Step clip programming to the next level using the Velocity
 Gate editor. When you click *V/G* in the upper left corner of any Step
@@ -7585,7 +7582,7 @@ adjust the V/G percentage to taste.
 **Video Clip:** [Step Clip
 Velocity/Gate](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
 
-### Looping Step Clips
+## Looping Step Clips
 
 Step clips are always in loop mode. Grab right trim handle at any time
 to loop it over part or all over you song. By contrast, MIDI Clips and
@@ -7605,7 +7602,7 @@ Whole Sequence* in Actions or Properties.
 
 *Enable *Repeat Whole Sequence**
 
-### Render a Step Clip to MIDI
+## Render a Step Clip to MIDI
 
 When you get to a point where you want to do more detailed ending on
 your Step clip sequence, convert it to a MIDI clip and use the MIDI
@@ -7617,7 +7614,7 @@ to MIDI clip*. A MIDI clip is created, replacing the Step clip.
 
 *Convert a Step Clip to a MIDI Clip*
 
-### Step Clip Presets
+## Step Clip Presets
 
 Waveform includes the ability to save presets of your Step clips. This
 is very useful for creating a library of sequences for use in future
@@ -7648,7 +7645,7 @@ disappointed to see that presets don't appear to save correctly. If you
 want a blank preset, clear all the notes, then save it using *Create
 Preset > Include patterns*.
 
-### Moving On
+## Moving On
 
 Step clips are incredibly powerful and a fun way to work with MIDI data
 and virtual instruments. They are also unique to Waveform. Use this tool
@@ -7675,7 +7672,7 @@ Synths](https://w-edstrom.wistia.com/medias/vncjr2ilh9)
 
 
 
-## Using Plugins
+# Using Plugins
 
 In this chapter, we will show you how to apply effects plugins using the
 In-line mixer or the separate mixer window.
@@ -7684,7 +7681,7 @@ In-line mixer or the separate mixer window.
 done on the Settings tab, Plugins page. Check the reference section
 [Reference: Settings > Plugins](reference-settings--plugins) to learn more about that.
 
-### The In-line Mixer
+## The In-line Mixer
 
 The In-line mixer section resides along the right side of the Edit, and
 completes the left-to-right signal flow on each track. You can open and
@@ -7719,7 +7716,7 @@ the Mixer section.
 you will still typically want to choose stereo versions of plugins for
 the Mixer, as mono plugins will only effect the left side of the signal.
 
-### Adjusting the Size of the In-line Mixer Section
+## Adjusting the Size of the In-line Mixer Section
 
 Try moving the mouse pointer from the arrangement slowly to the Mixer
 section. As your pointer crosses over from the arrangement to the Mixer,
@@ -7738,7 +7735,7 @@ plugins on the Mixer are dynamically resized.
 change your mind, click *Undo* on the Menu (Ctrl + Z / Cmd + Z) to
 restore it.
 
-### Working with Plugins
+## Working with Plugins
 
 You can fully customize the mixer for each track by inserting a chain of
 plugins. This is one of the most compelling features of Waveform, as
@@ -7823,7 +7820,7 @@ Bypassing a Plugin
 **Tip:** You can bypass several plugins at once, by first selecting them
 and then pressing F.
 
-### Assigning a Quick Control Parameter
+## Assigning a Quick Control Parameter
 
 You can assign a quick control parameter to any instance of a plugin.
 This allows you immediate access to tweak one parameter without mousing
@@ -7846,7 +7843,7 @@ To set up a quick control parameter, right-click the plugin and choose
 Waveform Delay has only two parameters, but many third-party have many
 more to to choose from.
 
-### Third-Party Plugins
+## Third-Party Plugins
 
 Third-party plugins are inserted in the same way as built-in plugins.
 One difference is that the UI (user interface) does not appear in
@@ -7868,7 +7865,7 @@ Settings Tab, Plugins page. The parameter is *Opening Plugin Windows.*
 
 *Setting to Open Plugins with a Single-click*
 
-### Searching for Plugins
+## Searching for Plugins
 
 The Waveform Browser includes a Search tab. This allows you to search
 for plugins. When you find one you want to use, drag it to your Edit.
@@ -7896,7 +7893,7 @@ results.
 
 *Limiting Search Filters to Plugins*
 
-### Using Master Plugins
+## Using Master Plugins
 
 To apply processing to the full stereo mix, add plugins to the Master
 section. The drop target says *Drop Master Plugins Here.*
@@ -7930,14 +7927,14 @@ this a bit faster than dragging the plugin object down there!
 
 
 
-## Built-in Effects Plugins
+# Built-in Effects Plugins
 
 The Waveform built-in effects are really quite simple. They act as
 plugins that you can combine to build up more complex effects chains in
 the mixer, or within plugin racks. While we won't touch on every single
 effect here, we will go over the essential ones. Let's get started.
 
-### Waveform Effects
+## Waveform Effects
 
 Drag the plugin object to the mixer and select *Waveform Plugins.*
 You'll see the list of built-in effects.
@@ -7952,7 +7949,7 @@ hightailed in the image above. The other effects provide specialized
 functions, or are not typical audio effects. We'll get into some of
 those in later chapters.
 
-### Volume & Pan Plugin
+## Volume & Pan Plugin
 
 Whenever you create a track, you will see a *Volume & Pan* plugin at the
 right in the mixer section. This gives you basic level and pan controls
@@ -8013,7 +8010,7 @@ drums hit harder - much easier than going back to editing the MIDI data.
 This only works if you insert *Volume & Pan* ahead (to the left) of the
 virtual instrument.
 
-### Level Meter
+## Level Meter
 
 The *Level Meter* plugin is also at the right end of the mixer for every
 track by default. *Level Meter* is stereo and shows what the left and
@@ -8081,7 +8078,7 @@ if you ever wonder why a virtual instrument is not triggering.
 
 *Level Meter, *Show MIDI activity**
 
-### The 4-Band Equalizer
+## The 4-Band Equalizer
 
 The *4-band Equalizer* has a graphical interface that shows up in
 Properties. You'll immediately notice that there are four bands, which
@@ -8115,7 +8112,7 @@ projects. The *4-band Equalizer* is very simple and the graphic
 adjustment makes it very quick to sweep through the frequencies to
 quickly locate your cuts and boosts.
 
-### Reverb
+## Reverb
 
 Waveform's *Reverb* plugin doesn't have a fancy user interface; You get
 just a few simple sliders. It is however a very effective, low-CPU tool
@@ -8139,7 +8136,7 @@ placement from panning for more spacious mixes.
 
 *Reverb, Wet Level as the Quick Control Parameter*
 
-### Delay
+## Delay
 
 The Waveform *Delay* is an extremely simplified mono delay effect, with
 delay times up to one second. You control *Length* with a slider,
@@ -8164,7 +8161,7 @@ select *Set delay length to 1/2 beat* and it calculates that delay time
 and sets the value int *Length*. It is a one time calculation; If you
 change the Edit tempo, then you need to set it again.
 
-### Chorus
+## Chorus
 
 The *Chorus* plugin gives you the classic chorusing effect. It works as
 a type of doubling effect but it provides a shimmery, smooth quality. It
@@ -8185,7 +8182,7 @@ the wet signal are panned to give you a wide stereo effect or a narrow
 doubling. Finally, *Amount* controls the overall mix of the original
 signal with the chorus effect.
 
-### The Phaser
+## The Phaser
 
 Phase shifter pedals became popular in the late '60's and during the
 '70's. It gives you an intense swirling impression you will instantly
@@ -8209,7 +8206,7 @@ effects on any track by grabbing the plugin and dragging it left or
 right. As you drag, a red drop target will glow in the spot where the
 effect will be inserted when you drop it.
 
-### The Compressor/Limiter
+## The Compressor/Limiter
 
 Waveform's *Compressor/Limiter* is a very basic compressor, that
 includes most of the common parameters you expect to find in a
@@ -8243,7 +8240,7 @@ fast attack time. In this mode it really clamps down on transients.
 insert a *Level Meter* before and after the compressor and look at the
 difference between the two meters get an idea of gain reduction.
 
-### Pitch Shifter
+## Pitch Shifter
 
 The *Pitch Shifter* plugin uses DSP processing to change the pitch of
 the signal in real time. For audio tracks, this uses the *Elastique Pro*
@@ -8270,7 +8267,7 @@ value by typing in the digits than it is to use the slider.
 works on the MIDI data stream to transpose notes up or down by the value
 you set in the *Pitch* parameter.
 
-### The Low/High-Pass Filter
+## The Low/High-Pass Filter
 
 You may use this plugin frequently because of its simplicity. Drag the
 *Low/High-Pass Filter* to any track; in Properties choose if you want it
@@ -8292,7 +8289,7 @@ For example, set the high-pass frequency to about 300 and set the
 low-pass frequency to about 3,000. That will give you a nice starting
 point for a low-fi sound.
 
-### Text Plugin
+## Text Plugin
 
 The text plugin is a convenient tool to keep your Edit organized as you
 record, edit, and mix. Drag *Text* it to a track, give it a *Name* and
@@ -8313,7 +8310,7 @@ come back to a project later on.
 **Tip:** You can enable or disable several plugins at once by simply
 selecting all of them and using the keyboard shortcut F.
 
-### Saving Presets
+## Saving Presets
 
 Most of the built-in plugins allow you to load, save, and delete
 presets. Once you have your favorite presets saved, you can search for
@@ -8328,7 +8325,7 @@ As you create presets you can also add tags to make it quick to filter
 to exactly what you are looking for; Vocal EQ, Guitar Focus, Bass Boost
 for example.
 
-### Moving On
+## Moving On
 
 Now we've touched on most of the built-in plugins in Waveform. The
 built-in effects, along with third-party plugins give you tremendous
@@ -8339,7 +8336,7 @@ creative potential when composing or mixing.
 
 
 
-## Effects Bus Tracks
+# Effects Bus Tracks
 
 In this chapter, you'll learn how to set up an effects bus track in
 Waveform. A *bus track* is configured to be shared by multiple tracks
@@ -8355,7 +8352,7 @@ It works the same way in Waveform. You dedicate a track to the effect
 and then use a special *Aux Send* plugin to send part of the signal from
 your instrument, vocal, or drum tracks to over to the effects bus track.
 
-### Create the Bus Track
+## Create the Bus Track
 
 To get started create a new track. The fastest way is select any track
 and hit T. That creates a new blank track right after the one that you
@@ -8370,7 +8367,7 @@ Properties. In this example you can use a reverb effect and name it
 
 *New, Blank Track*
 
-### Adding the Effect Plugin
+## Adding the Effect Plugin
 
 The next step is to insert an effect plugin on the bus track. In this
 example we're using Waveform *Reverb*.
@@ -8394,7 +8391,7 @@ turned to the 100 % wet position. The critical thing here is you don't
 want any dry signal being mixed back in through a different, parallel
 path.
 
-### Aux Return Plugin
+## Aux Return Plugin
 
 So this seems like a pretty ordinary track. How do you make this track
 behave like a bus? You do so by inserting the *Aux Return* plugin, one
@@ -8434,7 +8431,7 @@ several effects buses configured.
 
 *How the *Bus Name* Appears in the Mixer*
 
-### Adding Aux Sends to the Channels
+## Adding Aux Sends to the Channels
 
 Now that your effects bus track is set up, all you need to do is insert
 an *Aux Send* plugin on each track where you would like to apply this
@@ -8457,7 +8454,7 @@ a special knob that allows you to send post fader. In Waveform you do
 this in a very direct way: rearrange the order of the fader so that it
 comes before the *Aux Send* plugin.
 
-### Adjusting the Send Level
+## Adjusting the Send Level
 
 Now that it's all set up, as you play back, adjust the send level by
 clicking on the *Aux Send* plugin, and adjusting the *Send level* slider
@@ -8473,7 +8470,7 @@ Alternatively, you can just click on the *Aux Send* plugin and adjust
 effect you'll get. As you turn it down, you get less and less of the
 effect.
 
-### Assigning the Aux Bus
+## Assigning the Aux Bus
 
 You can create as many effects bus tracks as you need for your mix. You
 might want a reverb for drums, a different reverb for vocals, a delay
@@ -8509,7 +8506,7 @@ Your effects tracks aren't limited to a single plugin. You can create an
 entire effects chain, for exampling combining compression, EQ, reverb,
 or delay on a single bus track.
 
-### Solo Isolate
+## Solo Isolate
 
 There's a special solo mode that you will likely to want to use on bus
 tracks, called *Solo isolate*. To do so, right-click the *Solo* button
@@ -8533,7 +8530,7 @@ of all of your effects bus tracks using the Tracks tab in the Browser.
 Take organization one step further by giving your bus tracks a specific
 color.
 
-### Effects Bus Track Presets
+## Effects Bus Track Presets
 
 If you commonly use a similar set of send effects, you can create some
 presets for your bus tracks, and then recall them for your next project.
@@ -8560,7 +8557,7 @@ you want to create a very similar effects bus track, go to the Presets
 tab in the Browser and filter by *Effects Bus*. Drag the preset onto any
 track to instantly configure your favorite master effects set up.
 
-### Moving On
+## Moving On
 
 In a full mix, you may have four or more effects buses configured at
 once, such as two reverbs and two delays: drum reverb, vocal reverb,
@@ -8578,13 +8575,13 @@ is very straight forward.
 
 
 
-## Clip Effects
+# Clip Effects
 
 In Chapters 29 through 31 we covered using effects plugins in a variety
 of ways. Now, we want to show you how to apply plugins to individual
 Audio clips. Let's get started.
 
-### Inserting Plugins on Clips
+## Inserting Plugins on Clips
 
 To insert a plugin on an Audio clip, drag the plugin from the Browser or
 the plugin object, and drop it onto the Audio clip. You'll notice that
@@ -8613,13 +8610,13 @@ Plugins page: *Opening Plugin Windows.* It can be set to either
 *Single-click on a plugin to open its GUI window* or *Double-click on a
 plugin to open its GUI window.*
 
-### Removing Clip Plugins
+## Removing Clip Plugins
 
 To remove a plugin, simply click on the plugin and press Delete or
 Backspace. You can also select multiple plugins by holding down Cmd /
 Ctrl to select multiples, and then press Delete to remove them.
 
-### Creative Uses
+## Creative Uses
 
 One of the reasons to use clip effects is if you want to put an effect
 on just part of a track, even a single word or a single phrase. Without
@@ -8630,7 +8627,7 @@ single word, or if you want to process one phrase of a vocal line with a
 lo-fi effect. Just separate the phrase or word to its own cli, then
 apply the effect only to that short clip.
 
-### Echo Throw Example
+## Echo Throw Example
 
 An echo throw is taking one word, usually the last word of a phrase and
 then applying an echo to it. Here are the steps:
@@ -8646,7 +8643,7 @@ then applying an echo to it. Here are the steps:
 4.  Playback and tweak the *Delay* parameters until you get the echo
     throw effect that you like.
 
-### Moving On
+## Moving On
 
 The same technique is great for lo-fi effects as well. Apply a high pass
 and a low pass filter in order to cut the highs and the lows, or even
@@ -8658,7 +8655,7 @@ easy to use in Waveform, and they unlock all kinds of creative options!
 
 
 
-## Folder Tracks
+# Folder Tracks
 
 With the Folder Tracks feature, you collect a group of tracks into a
 folder, allowing to you work with them together as unit. The obvious
@@ -8671,7 +8668,7 @@ Folder Tracks allow you to solo every track that is contained within it
 with a single click. You can also do basic editing across the included.
 Let's take a closer look.
 
-### Creating a Folder Track
+## Creating a Folder Track
 
 To create a Folder Track, right-click the track name for any existing
 track and select *Create a new Folder Track*. The Folder Track appears
@@ -8689,7 +8686,7 @@ Either of these methods will create a new empty Folder Track. There are
 easy ways to create a Folder Track containing existing tracks, which we
 will cover that shortly.
 
-### Working with Folder Tracks
+## Working with Folder Tracks
 
 Putting Tracks into a Folder Track
 - To put a track into a Folder Track, simply grab the track by the
@@ -8767,7 +8764,7 @@ The *Solo* and *Mute* functions are really good reasons to set up Folder
 Tracks for the different instrument types. You can set up Folder Tracks
 for drums, for guitars, for keyboards, and another for vocals.
 
-### The Folder Track VCA
+## The Folder Track VCA
 
 VCA stands for "voltage controlled amplifier." For those of you with
 experience with analog gear, that name relates to a similar feature on
@@ -8789,7 +8786,7 @@ complexity of adding numerous additional bus.
 
 **Note:** You can't insert plugins on Folder Tracks, since no audio
 actually passes through the track. To do so you would need to create a
-Submix Track, which we'll cover in the next chapter. \## Creating a
+Submix Track, which we'll cover in the next chapter. \# Creating a
 Folder Track with Existing Tracks
 
 With multi-track drums, you often have 10 tracks or more that you need
@@ -8814,7 +8811,7 @@ there is a quick way to pack all of them into a Folder Track at once:
 containing* is a great way to create Folder Tracks for any related
 selection of instruments or vocals.
 
-### Editing With Folder Tracks
+## Editing With Folder Tracks
 
 Folder Tracks get even cooler when you discover the editing
 possibilities. Here is a rundown of what's possible:
@@ -8855,7 +8852,7 @@ Deleting
     sections of the contained tracks by separating out a section,
     selecting it, and pressing Delete or Backspace.
 
-### Automating a Fade within a Folder Track
+## Automating a Fade within a Folder Track
 
 You can automate the VCA fader to create fade-outs or fade-ins on Folder
 Tracks. We'll get into more detail about automation in a later chapter,
@@ -8896,7 +8893,7 @@ the current snap increment. Turn *Snap* off for finer adjustment.
 This technique is really a time-saver because you don't have to go in
 and edit each individual clip in order to do a fade-out.
 
-### Moving On
+## Moving On
 
 Folder Tracks are a powerful feature in Waveform. You may have seen this
 concept in other digital audio workstations. Once you get the hang of
@@ -8908,7 +8905,7 @@ can do with Folder Tracks.
 
 
 
-## Submix Tracks
+# Submix Tracks
 
 In professional mixing, it is common to submix drums to a stereo bus to
 add compression, EQ, and limiting before mixing it with other other
@@ -8921,7 +8918,7 @@ Like earlier versions, you still have the option to use any track as a
 submix. This still works and has certain advantages. We will show you
 how to configure that later in the chapter.
 
-### Creating a Submix Track
+## Creating a Submix Track
 
 Creating a Submix Track in Waveform is super easy:
 
@@ -8945,7 +8942,7 @@ The result looks very similar to a Folder Track. It differs in that the
 audio actually passes through the Submix Track. You can use the *Volume
 & Pan* plug and add any additional plugins you want.
 
-### Working with Submix Tracks
+## Working with Submix Tracks
 
 Adding Tracks
 - To add a track to a Submix, just drag and drop it on the Submix
@@ -8976,7 +8973,7 @@ Soloing
     click Solo on the Submix, it mutes all other tracks, including the
     ones contained within the Submix Track.
 
-### Creating an Old School Submix Track
+## Creating an Old School Submix Track
 
 In older versions of Waveform, The way to setup a submix was to use a
 track. We will review how this is done, since you may encounter older
@@ -9020,7 +9017,7 @@ largely on which kind of tracks and the style of music.
 
 
 
-## Automation
+# Automation
 
 This chapter is an introduction to the automation features in Waveform.
 Automation allows you to program changes to many of the parameters that
@@ -9040,7 +9037,7 @@ In this chapter, we're going to focus on *Volume & Pan* automation and
 then offer an example of how to extend automation to parameters within
 other plugins.
 
-### Activating Automation on a Track
+## Activating Automation on a Track
 
 The keys to automation are the A icon and the 'plus' icon that reside at
 the far right of each track.
@@ -9063,7 +9060,7 @@ The minus icon will remove the Automation Track, the A icon allows you
 to set up the track, and the plus icon will add yet another Automation
 Track below this one.
 
-### Choosing What to Automate
+## Choosing What to Automate
 
 For this example, we're going to automate volume on the track. To do
 that, click the A icon. Then select the menu item, *Automatable
@@ -9100,7 +9097,7 @@ automate. Then choose the parameter from the list. So, to automate
 panning, drag the A and drop it on the *Volume & Pan* plugin and then
 choose *Pan* from the list. This also works for third party plugins.
 
-### Adding Points to the Automation Curve
+## Adding Points to the Automation Curve
 
 To give your Automation Curve some shape, you need to add some points on
 it. Add points with either double-click or Opt-click / Alt-click. Here
@@ -9149,7 +9146,7 @@ Drawing an Automation Step
 
 *Hold Cmd / Ctrl to Draw a Step*
 
-### Automating Fade-ins and Fade-outs
+## Automating Fade-ins and Fade-outs
 
 To program a fade shape with automation, add a point where you'd like
 the fade to start, then add another point where you'd like the fade to
@@ -9162,7 +9159,7 @@ always have the option to adjust that parameters directly in Properties.
 As we discussed in a Chapter 33, if you program an automation curve for
 a track folder, you can apply a fade across all the tracks together.
 
-### Converting a Clip Fade-in or Fade-out to Automation
+## Converting a Clip Fade-in or Fade-out to Automation
 
 As you've already learned you can easily apply fade-ins or fade-outs to
 Audio Clips with the fade handles on the upper left and right corners of
@@ -9192,7 +9189,7 @@ and shaping using the automation tools.
 
 *Result of Copy Fade to Automation*
 
-### Reading Automation
+## Reading Automation
 
 Once you've drawn automation like this, Waveform performs the automation
 dynamically during playback, as long as you have *Automation Read*
@@ -9207,7 +9204,7 @@ As you playback, watch the controls changing in real time as the cursor
 moves through the Edit. If you go back about three decades that feature
 would cost you about a million bucks!
 
-### Automation Curve Properties
+## Automation Curve Properties
 
 The automation curve has several of its own properties. Click on the
 curve to selected it and look at Properties. Here is a rundown of the
@@ -9296,7 +9293,7 @@ Normally you paste at the cursor position.
 duplicating clips on a track. Enable *Auto Lock* in the Master section
 and the automation follows along as you move or duplicate clips.
 
-### How to Find Out What Automation is Active for a Track
+## How to Find Out What Automation is Active for a Track
 
 It's pretty easy to program a lot of automation, but sometimes you don't
 have all of the automation curves visible. To see which ones are
@@ -9312,7 +9309,7 @@ choose which one to make visible.
 This is particularly helpful if you don't have each parameter on a
 separate Automation track.
 
-### Remap on Tempo Change
+## Remap on Tempo Change
 
 Each plugin has a *Remap on Tempo Change* setting in Properties. With
 that enabled, as you change the tempo of the song, the automation will
@@ -9339,7 +9336,7 @@ remapping options > Remap plugin automation* from the Menu section.
 by default, to maintain compatibility with older projects. This setting
 and the new default option were new for T6.
 
-### Writing Automation on the Fly
+## Writing Automation on the Fly
 
 During playback, you can adjust a parameter in real time and have
 Waveform record it as automation. You can do this with a MIDI
@@ -9374,7 +9371,7 @@ get good results with the *Medium* option.
 
 *Automation with Medium Simplification*
 
-### Automation Lock
+## Automation Lock
 
 Notice in the Master section, there is an *Auto Lock* button. By default
 that button is not engaged. If you move a clip around on a track, the
@@ -9389,7 +9386,7 @@ With *Auto Lock* engaged, automation will follow as you drag the clip to
 a different place in time. It's a great feature, assuming that's what
 you want to do.
 
-### Moving On
+## Moving On
 
 There is a lot more you can do with automation, because you can automate
 almost any parameter. You can automate sends to effects. You can even
@@ -9402,12 +9399,12 @@ automate them.
 
 
 
-## Mixing Down
+# Mixing Down
 
 In this chapter we're going to go over the steps required to mix down
 your Edit to a WAV file or MP3 file.
 
-### Master Section Processing
+## Master Section Processing
 
 Before you mix down, you might want to add some Master effects, so that
 the entire stereo mix is processed. Master plugins often include a
@@ -9436,7 +9433,7 @@ want to put any plugins on there. However, if you are immediately going
 to upload to your website or SoundCloud, you will want to put some
 mastering effects on to make your mix into a finished product.
 
-### Exporting to a WAV File
+## Exporting to a WAV File
 
 Here are the steps to export your song as a WAV file:
 
@@ -9475,7 +9472,7 @@ and Out-markers are used to define the export region.
     in the background as you adjust the settings. Much of the time
     export is already done as soon as you click *Render*!
 
-### Locating the Exported File
+## Locating the Exported File
 
 Unless you change the file path, the file saves to the project folder.
 You can find the file either on the Projects tab or from the Browser.
@@ -9514,7 +9511,7 @@ folder containing this file*.
 
 **Exported* Folder in the Browser*
 
-### Exporting to an MP3 File
+## Exporting to an MP3 File
 
 The steps to create an MP3 file are almost identical. Follow the same
 steps above except when you get to the *Render* dialog box select MP3
@@ -9557,7 +9554,7 @@ With today's fast internet speeds, including for mobile users, we
 recommend choosing the maximum 320 KB/s CBR. Those will give you good
 sounding MP3 files to upload to various sites or use in your own player.
 
-### Additional Render Properties
+## Additional Render Properties
 
 The *Render* dialog box has numerous settings. Often you can skip
 looking at all of this stuff and just hit *Render* and you will get an
@@ -9660,7 +9657,7 @@ Add to Library
     project. It's a useful feature if you are mixing a lot of things to
     add to your library to build it up.
 
-### Moving On
+## Moving On
 
 We have gone all the way from installing the program, to recording,
 editing, adding virtual instruments, to using guitar amp sims, mixing,
@@ -9672,7 +9669,7 @@ about Waveform and your own music. Have fun, and make a lot of music.
 
 
 
-## Macros
+# Macros
 
 Waveform includes not only programmable shortcuts, but also a full macro
 programming environment. You can develop keyboard shortcuts that combine
@@ -9686,7 +9683,7 @@ assign them to keyboard shortcuts. You can always launch them from the
 because you don't have to remember the shortcut to macros you only use
 occasionally.
 
-### Script Editor
+## Script Editor
 
 To open the Script Editor, go to the Settings tab, and select the
 Keyboard Shortcuts page. Enable *Show Script Editor* at the bottom right
@@ -9706,7 +9703,7 @@ existing keyboard shortcuts. The Script Editor will show you the
 underlying code, you can use this to get familiar with the syntax of the
 actions triggered by each shortcut.
 
-### Creating a Macro
+## Creating a Macro
 
 To create a new macro, click *Add a new macro* on the Script Editor.
 This adds a new macro named "Untitled Macro" to the bottom of the
@@ -9725,14 +9722,14 @@ the script. The easiest way is to build your macros using the
 right-click menu; more on that in a bit! Actions are separated by
 semicolons.
 
-### Deleting a Macro
+## Deleting a Macro
 
 While you can't delete the built-in keyboard shortcuts, you can delete
 any custom macros you create. To do so, select the macro to delete in
 the keyboard shortcuts list, and click *Delete macro* in the Script
 Editor.
 
-### Programming a Macro
+## Programming a Macro
 
 The simplest macro is made up of a single action. You can pick any
 available action by right-clicking the Script Editor and navigating
@@ -9754,7 +9751,7 @@ the script.
     Advanced actions are provided as tools for more advanced script
     programming.
 
-### Running a Macro
+## Running a Macro
 
 There are several ways to run a macro:
 
@@ -9782,7 +9779,7 @@ There are several ways to run a macro:
 
 *The Script Tree Editor*
 
-### Javascript Programming
+## Javascript Programming
 
 Beyond creating simple step-by-step lists of actions, you can take macro
 programming to the next level using the power of Javascript. The Script
@@ -9804,7 +9801,7 @@ parameter in parenthesis.
 
 *Macro Actions &#39;dot&#39; Notation Syntax*
 
-### Hover Tooltip
+## Hover Tooltip
 
 If you hover over an action in the script editor for a second or two,
 you will see a tooltip bubble explaining what parameters the action
@@ -9823,7 +9820,7 @@ two double precision numeric parameters. The first is the x-proportion
 (the amount of vertical zoom), and the second is the y-proportion (the
 amount of horizontal zoom).
 
-### RTZ Macro Example
+## RTZ Macro Example
 
 By default Waveform doesn't have a true return-to-zero (RTZ) keyboard
 shortcut. The built-in command stops first if it encounters the In-mark
@@ -9838,7 +9835,7 @@ the cursor to the start of the Edit.
 
 For example, you couldassign the RTZ macro to the Home key.
 
-### Merge Clips Macro Example
+## Merge Clips Macro Example
 
 Another feature that you may use often is *Merge Clips*. Normally you
 use this by selecting a few clips on a track that you want to combine to
@@ -9852,7 +9849,7 @@ G.
 
 *Merge Clips Macro Assigned*
 
-### Importing and Exporting Macros
+## Importing and Exporting Macros
 
 Macros are actually just simple text. You can easily copy and paste the
 text directly in and out of the script editor. In addition, Waveform has
@@ -9864,7 +9861,7 @@ dedicated buttons to import and export macro scripts as XML files with a
 
 *Script Input and Export Buttons*
 
-### TSC Code Samples
+## TSC Code Samples
 
 Waveform's engineers have supplied code samples of several macro scripts
 to get you started:
@@ -9938,7 +9935,7 @@ to get you started:
 3 Waveform.saveObjectsAsPreset (plugins);</code></pre>
 
 
-### My Code Samples
+## My Code Samples
 
 
 <div class="highlight">
@@ -9985,7 +9982,7 @@ to get you started:
 4     Waveform.setName (tracks[i], &#39;Drums&#39;);</code></pre>
 
 
-### Moving On
+## Moving On
 
 These are fairly simple examples. Waveform users are only just starting
 to explore the powerful capabilities of macro programming in Waveform.
@@ -9995,7 +9992,7 @@ to explore the powerful capabilities of macro programming in Waveform.
 
 
 
-## New in Waveform Version 8
+# New in Waveform Version 8
 
 Waveform version 8 has many new and exciting features, that both enhance
 the workflow and open up new creative potential. New features include:
@@ -10028,12 +10025,12 @@ the workflow and open up new creative potential. New features include:
 The above new features will each be explained further, in greater
 detail, in an upcoming revision of this beta user's manual.
 
-### Tracktion 7 New Features
+## Tracktion 7 New Features
 
 In addition, the previous version of Waveform, called Tracktion 7 or T7
 for short, also included several
 
-### New Interface Look
+## New Interface Look
 
 Tracktion T7 used a new look with bolder clip colors and a choice of a
 light or dark background. Its UI featured a modern design, new text
@@ -10063,7 +10060,7 @@ changed. The color editor feature has been retired. The good news is
 that you won't waste time tweaking the colors so you can spend more time
 recording!
 
-### Compact Toolbar
+## Compact Toolbar
 
 To save space while recording, T7 offered an alternative to the
 traditional Controls Panel. The compact Toolbar does most everything the
@@ -10106,7 +10103,7 @@ Toolbar.
 at the rollover help in the upper right corner of the Waveform window to
 see what it does.
 
-### Working with Properties in Compact Mode
+## Working with Properties in Compact Mode
 
 In Tracktion, you often need access to Properties. With the compact
 Toolbar, the pop-out Properties panel closes every time you select a
@@ -10132,7 +10129,7 @@ properties panel*.
 2 Tracktion.lockPropertiesPanel();</code></pre>
 
 
-### Keyboard Shortcut to Toggle the Toolbar
+## Keyboard Shortcut to Toggle the Toolbar
 
 If you want to easily switch back and forth between the Toolbar and the
 standard Controls Panel, T7 offered a new macro action to do so. Here is
@@ -10163,7 +10160,7 @@ assigned to *Show/Hide Controls Panel*. You may find that toggling
 between the Toolbar and the Controls Panel is a much better use of *F11*
 and wish to change this on all your Tracktion installations.
 
-### Browser Position
+## Browser Position
 
 If you ever wished the Browser were over on the right instead of being
 stuck on the left, you are in luck. You can move it! Not only that, you
@@ -10190,7 +10187,7 @@ From the Settings Tab
 
 *Settings Tab, General Behaviour - Side Panel Position Setting*
 
-### Multiple Browser Panes
+## Multiple Browser Panes
 
 With T7 it became possible to have multiple views into the Browser at
 the same time. To add a Browser pane, click the tiny *+* icon at the top
@@ -10227,7 +10224,7 @@ To close a Browser pane, click the small *X* in the upper right.
 
 *Click *X* to Close a Browser Pane*
 
-### Synchronized Previews
+## Synchronized Previews
 
 If you have multiple Browser views open and focused on loop files, you
 can audition the loops against your song synced to the Edit tempo.
@@ -10287,7 +10284,7 @@ Select how you would like the clips to be added to the Edit.
 demonstrates this feature but was created before the Options menu was
 implemented.
 
-### Zoom Tool
+## Zoom Tool
 
 Tracktion T7 offered a new fast and efficient new way to zoom in and
 out. Hold down Shift-Opt / Shift-Alt and drag a selection over the
@@ -10326,7 +10323,7 @@ from the Script Editor.
 2 Tracktion.redoSelectZoom();</code></pre>
 
 
-### Project Tab - Three Column View
+## Project Tab - Three Column View
 
 Starting with T7, the Projects tab added a three column view. These
 columns represent the Edit list, assets pool, and exported files. You
@@ -10351,7 +10348,7 @@ choose *View as single list* from the *View Options* selector.
 
 *Project Tab Two Column View*
 
-### Project Tab - Edit Previews
+## Project Tab - Edit Previews
 
 Starting with T7. the Project tab Edit list now includes a playable
 thumbnail preview of the mix of each Edit. Waveform renders this preview
@@ -10397,13 +10394,13 @@ format.
 it in this location for the preview to work on the Project page. If you
 want to use it somewhere else, copy it first.
 
-### Project Tab - Get Demo Songs
+## Project Tab - Get Demo Songs
 
 The Menu at the lower left of the Project tab includes a new button:
 *Get Demo Songs*. Click that for a quick way to download some Waveform
 demo Projects. For a full description of this feature refer to [Installing the Demo Projects](installing-the-demo-projects).
 
-### Drag to Set In-marker & Out-marker
+## Drag to Set In-marker & Out-marker
 
 Users of other DAWs are used to dragging along the timeline to draw in
 the loop range. With Waveform, the loop range is defined by the
@@ -10423,7 +10420,7 @@ Out-marker drags along and is set when you lift the mouse button.
 **Video Clip:** Here is a [video tutorial](https://youtu.be/zaPg04Iype4)
 demonstrating how to drag to set the In-marker and Out-marker.
 
-### Auto Show Panels
+## Auto Show Panels
 
 With the Browser, Mixer, or Controls Panel hidden, move the mouse
 pointer to the appropriate edge of the window, and the panel will slide
@@ -10445,14 +10442,14 @@ Behaviour page.
 
 *Turning off Auto Show Panels*
 
-### Visual Plugin Selector
+## Visual Plugin Selector
 
 With T7, The Plugin object shows a new right-click option to open the
 Visual Plugin Selector. Once open, you can drag a plugin thumbnail to
 the mixer in the normal way. See [Visual Plugin
 Selector](visual-plugin-selector) for a complete explanation of this feature.
 
-### Group Clips
+## Group Clips
 
 With Group Clips, you can combine clips on a track into a single grouped
 clip without rendering. The advantage of this is that you can ungroup at
@@ -10512,7 +10509,7 @@ audio. You can treat the Group Clip as a single single clip making move
 and duplicate operations straightforward. At any point you can ungroup
 it to modify the various parts.
 
-### Linked Clips
+## Linked Clips
 
 You can also easily create linked copies of clips that reference the
 same underlying audio file or MIDI data. Changes to the original clip
@@ -10586,7 +10583,7 @@ linked Step Clips because the *Linked Clip* handle in the header turns
 green whenever there are linked copies present. This holds true for
 linked Audio clips and MIDI clips as well.
 
-### Automation Patterns
+## Automation Patterns
 
 T7 lets you quickly create repeated automation patterns between the
 In-marker and the Out-marker using a new feature located in Properties.
@@ -10664,7 +10661,7 @@ Here are examples of the other automation pattern shapes:
 
 *Ramp Down*
 
-### Automation Ramps
+## Automation Ramps
 
 As a companion to automation patterns, Waveform allows you to ramp
 patterns up or down in a very simple and effective way. This works in
@@ -10717,7 +10714,7 @@ the *Volume & Pan* Clip Layer effect which is explained in [Clip Layer Effects](
 **Video Clip:** Here is a [video clip](https://youtu.be/koDUoO3XD-0)
 that demonstrates the automation ramp modifiers.
 
-### Plugin Sidechains
+## Plugin Sidechains
 
 In previous version of Tracktion, you needed to configure a Plugin Rack
 to use a sidechain input on plugins that support a sidechain. Since T7
@@ -10739,7 +10736,7 @@ to the kick.
 **Video Clip:** Here is a [video tutorial](https://youtu.be/PEan2nhPCOA)
 demonstrating how to use the new plugin sidechain feature.
 
-### First Run Setup Progress
+## First Run Setup Progress
 
 When you run Waveform for the first time, you will see the *First Run
 Setup Progress* panel over on the left. As you click each item, it takes
@@ -10760,7 +10757,7 @@ If you close the panel and wonder how to get it back. Navigate to *Help
 
 *Turning First Run Setup On*
 
-### Scroll Behaviour
+## Scroll Behaviour
 
 Starting with T7 scroll behaviour options are consolidated on the
 Options menu into a new submenu: *Scroll Behaviour.*
@@ -10794,7 +10791,7 @@ No options selected
 **Tip:** For most users we suggest leaving *Scroll with playback*
 enabled and the other two options off.
 
-### Track LFOs
+## Track LFOs
 
 Starting with T7, Waveform offers a way to modulate plugin parameters
 without drawing in automation curves. This is done using *Track LFOs.*
@@ -10802,7 +10799,7 @@ Track LFOs can be assigned to one or more plugin parameters. Track LFOs
 can also be beat synced to the Edit. [Track LFOs](track-lfos) has a
 full explanation of Track LFOs.
 
-### Clip Layer Effects
+## Clip Layer Effects
 
 Clip Layer effects are an interesting way to apply common audio
 manipulations using layers. Clip Layer effects are accessed from the
@@ -10810,7 +10807,7 @@ manipulations using layers. Clip Layer effects are accessed from the
 this powerful new feature in [Clip Layer
 Effects](clip-layer-effects).
 
-### Updated Plugin Racks
+## Updated Plugin Racks
 
 Plugin racks will be covered in more detail in a future revision of this
 user's manual. In the meantime, check out this video series at Groove 3
@@ -10830,7 +10827,7 @@ Those two resources should get you well on your way to understanding how
 to use racks in your projects.
 
 
-### Moving on
+## Moving on
 
 This chapter was a summary of new feature that were incorporated in the
 T7 release of Waveform. There were hundreds of other changes and tweaks,
@@ -10843,13 +10840,13 @@ new additions.
 
 
 
-## Visual Plugin Selector
+# Visual Plugin Selector
 
 Waveform's Plugin object has useful option when working with plugins:
 Right-click it to open the Visual Plugin selector. This chapter walks
 through a full explanation on how to use the Visual Plugin selector.
 
-### Using the Visual Plugin Selector
+## Using the Visual Plugin Selector
 
 To open the window into the Visual Plugin selector, right-click on the
 Plugin object. You will see all your plugins represented by thumbnail
@@ -10895,7 +10892,7 @@ finding the right plugin more simple.
 
 *Dragging a Plugin*
 
-### Determining Plugin Technology
+## Determining Plugin Technology
 
 As you over the mouse pointer over a thumbnail, an icon will appear in
 the upper left corner. This indicates which interface technology is used
@@ -10920,7 +10917,7 @@ thumbnails that otherwise look the same.
 These are the same icons are used in the Browser Search tab to
 differentiate the plugin technology.
 
-### Customizing the Thumbnail Image
+## Customizing the Thumbnail Image
 
 Open any plugin in Waveform and notice the new camera icon in the upper
 right corner. Click that camera to take a snapshot of the plugin window
@@ -10933,7 +10930,7 @@ an interesting EQ curve.
 
 *Customize a Plugin Thumbnail*
 
-### Scanning to Capture Thumbnails
+## Scanning to Capture Thumbnails
 
 When you first start using Waveform, the Visual Plugin selector
 thumbnails appear as blank question marks. When you open a plugin for
@@ -10959,7 +10956,7 @@ installation you probably want to use *Scan for all plugins*.
 
 *Thumbnail Scan Progress*
 
-### Opening Visual Plugin Selector with a Shortcut
+## Opening Visual Plugin Selector with a Shortcut
 
 There is a new macro action to open the Visual Plugin selector. To use
 it create a new macro then right-click on the script editor on the
@@ -10986,13 +10983,13 @@ used Option + F11 / Alt + F11.
 
 
 
-## Track LFOs
+# Track LFOs
 
 Track LFOs allow you to quickly provide movement to any automatable
 plugin parameter. In this chapter, we will show you how to use the Track
 LFO feature.
 
-### Inserting a Track LFO
+## Inserting a Track LFO
 
 Assign a track LFO to a track by dragging the LFO Creator object to the
 mixer section of any track. You either drag it to the top of the track
@@ -11014,7 +11011,7 @@ Properties.
 
 *Track LFOs on a Track*
 
-### Track LFO Properties
+## Track LFO Properties
 
 To control how a track LFO behaves and looks, select the LFO then adjust
 the parameters in Properties. Properties also lists what parameters are
@@ -11062,7 +11059,7 @@ find *Intensity* to be the most essential.
 
 *Time Sync Properties*
 
-### Other Properties
+## Other Properties
 
 Properties for track LFOs contain several other useful controls. Here is
 an explanation of what these do:
@@ -11100,7 +11097,7 @@ Learn
 
 *Confirm Learn Assignments*
 
-### Removing LFO Assignments
+## Removing LFO Assignments
 
 When you select a track LFO, all assigned parameters are shown in the
 list at the right side of Properties. To remove any assignment, click
@@ -11114,13 +11111,13 @@ the "X" at the right of the assignment in the list.
 **Tip:** To remove a track LFO entirely, simply select it then click
 *Delete LFO* in Properties.
 
-### Video Tutorial
+## Video Tutorial
 
 We have published this [video tutorial](https://youtu.be/9UVEAJAvFZ0)
 explaining Track LFOs. It shows a few examples of using them with a
 virtual instrument.
 
-### Moving On
+## Moving On
 
 Track LFOs are a great way to add movement to effects or virtual
 instruments. They can also be used to add subtle dynamic panning or
@@ -11131,7 +11128,7 @@ aggressive tremolo. The best part is that the are super simple to use.
 
 
 
-## Clip Layer Effects
+# Clip Layer Effects
 
 Clip Layer effects were introduced with T7. They offer quick offline
 rendering of many common audio processes but arranged as layers. You can
@@ -11174,7 +11171,7 @@ available options.
 
 *Clip Layer Controls Diagram*
 
-### Volume - Volume
+## Volume - Volume
 
 Adding a volume layer is the Waveform way to do clip based volume
 automation. You may find yourself using this instead of track automation
@@ -11202,7 +11199,7 @@ Properties for the that.
 automation curve. Everything about editing automation curves for tracks
 applies to volume Clip Layers as well.
 
-### Volume - Fade
+## Volume - Fade
 
 Fade-ins and fade-outs are also available as layers. After creating the
 fade layer, drag the left or right fade handles to create the fade in or
@@ -11215,7 +11212,7 @@ fade out.
 
 **Tip:** Right click a fade handle to set the fade shape.
 
-### Volume - Step
+## Volume - Step
 
 Add a step volume layer to rhythmically gate the clip.
 
@@ -11234,7 +11231,7 @@ unlimited synced gating options.
 
 *Step Volume Properties*
 
-### Time/Pitch - Pitch Shift
+## Time/Pitch - Pitch Shift
 
 Add a pitch shift Clip Layer to get access to an automation curve for
 pitch. Add points and automate like any other effect to apply anything
@@ -11253,7 +11250,7 @@ to the normal range of controls for automation curves.
 
 *Pitch Curve Properties*
 
-### Time/Pitch - Tape Stop/Start (Pitch Fade)
+## Time/Pitch - Tape Stop/Start (Pitch Fade)
 
 You probably already know that you can right-click the fade handles on
 any Audio clip to apply pitch fades. Now you can do the same thing as a
@@ -11271,7 +11268,7 @@ Right-click the fade handle to choose the shape for the curve.
 
 *Tape Stop/Start Fade Options*
 
-### Time/Pitch - Warp Time
+## Time/Pitch - Warp Time
 
 Before Clip Layers, you had to go to Properties and then to the click
 the Loop Properties tab... then click *Warp Time* to get going. While
@@ -11306,7 +11303,7 @@ especially if you want to align transients to things happening on other
 tracks in the Edit. With the old way, you couldn't really see timing in
 relation to the rest of the Edit.
 
-### Effects - Plugin Layer
+## Effects - Plugin Layer
 
 A plugin Clip Layer allows you to add any plugin including 3rd-party
 effects to a layer.
@@ -11337,7 +11334,7 @@ or normal track plugin.
     Use all your standard automation editing tools to draw in
     appropriate automation.
 
-### Effects - Reverse Clip Layer
+## Effects - Reverse Clip Layer
 
 Using the reverse Clip Layer is really easy. Add the layer and the audio
 within the clip will now play backwards.
@@ -11347,7 +11344,7 @@ within the clip will now play backwards.
 
 *Reverse Layer*
 
-### Mastering - Normalise Layer
+## Mastering - Normalise Layer
 
 Normalise adjusts the gain of audio so that it use all of the available
 the bit depth. The concept is analogous to "zoom-to-fit" in image
@@ -11369,7 +11366,7 @@ voiceover work, many customers request the audio to be normalized to
 
 *Normalise Property*
 
-### Mastering - Mono Layer
+## Mastering - Mono Layer
 
 To convert to mono, the mono Clip Layer is a greta feature. It is much
 more convenient to use this than other approaches in Waveform.
@@ -11393,7 +11390,7 @@ stereo:
 Channels*. This mixes the left and right channels to to create a mono
 version.
 
-### Mastering - Phase Invert Layer
+## Mastering - Phase Invert Layer
 
 The phase invert Clip layer is pretty straightforward. It flips the
 polarity of the wave.
@@ -11403,7 +11400,7 @@ polarity of the wave.
 
 *Phase Invert Layer*
 
-### Moving On
+## Moving On
 
 We think you will enjoy exploring and working with Clip Layers. It is
 really only from experimenting with this approach that you will
@@ -11415,14 +11412,14 @@ that have yet to be discovered, that leverage the power of Clip Layers.
 
 
 
-## MIDI Effects
+# MIDI Effects
 
 Waveform offers several MIDI effects. These effects don't have any sound
 of their own. They modify the MIDI data coming from the MIDI clips on a
 track or from your MIDI controller hardware. As such you need to insert
 these before a virtual instrument to have any effect.
 
-### Waveform Effects
+## Waveform Effects
 
 **MIDI Arpeggiator** (Pro edition)
 - The MIDI Arpeggiator allows you arpeggiate MIDI notes from chord on
@@ -11456,7 +11453,7 @@ these before a virtual instrument to have any effect.
     notes. It shares much of its function and design with the MIDI
     Arpeggiator.
 
-### Waveform Utilities
+## Waveform Utilities
 
 **MIDI Filter** (Pro edition)
 - MIDI Filter allows notes to pass through only within the range
@@ -11484,9 +11481,9 @@ these before a virtual instrument to have any effect.
 - Use this to use any Rewire compatible DAW as a plugin within
     Waveform.
 
-## Clip Launcher
+# Clip Launcher
 
-### Playback
+## Playback
 
 [Video explaining clip launcher playback](https://youtu.be/19Wd7HAWzlA)
 
@@ -11515,7 +11512,7 @@ Appearance page.
 
 *Clip Launcher Playback*
 
-#### Playing and stopping clips
+## Playing and stopping clips
 
 Once you have a clip in a slot, you can trigger it by pressing its play
 button. This will also start play back in the arranger.
@@ -11534,7 +11531,7 @@ The clip launcher supports all types of clips so you can play back MIDI,
 step and Edit clips as well as audio. Just make sure you add instruments
 to the relevant tracks for MIDI and Step Clips.
 
-#### Scenes
+## Scenes
 
 A row of slots across multiple tracks is called a scene. You can trigger
 all clips in a scene with the scene buttons on the master track. They'll
@@ -11561,7 +11558,7 @@ If you have clips on the arranger tracks, you can play these by using
 the "back to arranger" buttons. Launching a clip will disable the
 arranger track's clips again.
 
-#### Clip/Slot Properties
+## Clip/Slot Properties
 
 Clips in the launcher have most of the same properties as arranger
 clips. You can't however adjust their start, or lengths if they're
@@ -11590,7 +11587,7 @@ have a stop button, the already playing clip in that track will
 continue. This can be useful if you have a longer clip or a loop that
 repeats through a whole song.
 
-### Recording
+## Recording
 
 [Video explaining recording to the clip launcher](https://youtu.be/sQ3Epfh1zFY)
 
@@ -11618,7 +11615,7 @@ Recording to a new scene in a track will stop the previous one so you
 can use this to create multiple takes or versions across different
 scenes.
 
-### Performance Recording
+## Performance Recording
 
 [Video explaining capturing a clip launcher performance to the arranger](https://youtu.be/IVMlTjLriuY)
 
@@ -11649,7 +11646,7 @@ clips or scenes will also be reflected.
 These arrange clips can then be fine tuned or the session can be
 rendered out.
 
-### Sequencing (Follow Actions)
+## Sequencing (Follow Actions)
 
 [Video explaining clip launcher sequencing and follow actions](https://youtu.be/JYDDkxRHXtM)
 
@@ -11671,7 +11668,7 @@ The first property determines if the action should be performed after a
 duration of beats or a number of loops have been played. If the clip
 isn't looping, this second option will just trigger at the clip's end.
 
-#### Global Actions
+## Global Actions
 
 The row below shows the action to be performed and clicking on the
 button shows the actions menu. At the top there is ***Stop***, ***Return
@@ -11681,7 +11678,7 @@ beginning.
 
 Next there is a list of clip navigation in various scopes.
 
-#### Track Scope
+## Track Scope
 
 The "track" scope means all launcher clips on the track are considered
 for the action.
@@ -11700,7 +11697,7 @@ currently playing clip will just stop. In the image above, after the
 last clip is played, playback on that track will stop. To loop back
 round to the first clip, select round-robin.
 
-#### Other Scopes
+## Other Scopes
 
 The other scopes reduce the number of possible clips to choose from. A
 group is any number of consecutive clips in the track. For example,
@@ -11718,7 +11715,7 @@ randomly selects from a different group to the currently playing one.
 By grouping together related clips, for example, variations of a chorus
 bar, you can use the scene triggers to move through sections of a song.
 
-#### Action Probabilities
+## Action Probabilities
 
 
 ![](images/clip_launcher_sequencing_follow_actions_multiple.jpeg)
@@ -11746,14 +11743,14 @@ These clip changes can be recorded to the arranger using the global
 record button as explained above. This enables you to replay the clips
 without worrying about the randomness.
 
-### External Controllers
+## External Controllers
 
 [Video explaining using the clip launcher with external controllers](https://youtu.be/hW3aw1sACdc)
 
 External controllers can be used to control the launching of clips in
 much the same way the arranger section.
 
-#### Configuration
+## Configuration
 
 
 ![](images/clip_launcher_controllers_midi_settings.jpeg)
@@ -11778,7 +11775,7 @@ Here you can also select the highlight colour to indicate the controlled
 clips in the launcher panel. Select a colour and enable the ***\"Colour
 Clip Slot Selection\"*** option to enable this.
 
-#### Playback and Recording
+## Playback and Recording
 
 
 ![](images/clip_launcher_controllers_control_surface_edit.jpeg)
@@ -11800,24 +11797,15 @@ mode. The cells can then be used to record MIDI notes in to the
 recording slot. Pressing the ***\"Custom\"*** button can change the
 layout to a drum grid.
 
-#### Mixer Control
+## Mixer Control
 
 Some devices have a ***\"Mixer Mode\"*** which, when enabled lets you
 adjust track and plugin parameters in your session. Please refer to your
 hardware device user manual for specific capabilities.
 
 
-
-
-
-# Reference Section
-
-
-
-
-
-
-## Reference: Settings > Appearance
+---
+# Reference: Settings > Appearance
 
 Appearance: Set the language and overall look of Waveform. Tweak the
 look of tracks, clips and notes to your preferences.
@@ -11831,9 +11819,9 @@ This video is a walkthrough of all the features in this chapter.
 
 [Video: Explaining Appearance Settings](https://youtu.be/n9nwCpbyOI4)
 
-### Controls and Parameters by Section
+## Controls and Parameters by Section
 
-#### Language
+## Language
 
 **Language: >English** Waveform UI text is in English by default.
 Several other languages are available which have been translated by
@@ -11848,7 +11836,7 @@ through a user supported wiki which is linked from this section.
 Chose when to check for updates to language translation. If changes
 become available then you have the option to download and install.
 
-#### Look and Feel
+## Look and Feel
 
 **Colour scheme:>** Choices: Default, Grayscale (Dark), Grayscale
 (Medium), Grayscale (Light), Light, Deep Ocean, T7 Low Contrast, T7
@@ -11868,7 +11856,7 @@ to try other fonts you can do that here.
 **Use low detail interface** \*Simplifies interface graphics which might
 make it feel more responsive. (Default: disabled)
 
-#### Browser
+## Browser
 
 **Browser position:>** Choices: Left, Right, Top
 
@@ -11892,7 +11880,7 @@ automatically. (Default: disabled)
 shortcuts to open and close the panels. F11 for the Controls panel and B
 for the Browser.
 
-#### Clips
+## Clips
 
 **Show waveforms** Audio clips show a graphic thumbnail representation
 of the waveform. This is typical of most any DAW. You will probably want
@@ -11927,7 +11915,7 @@ this setting. (Default: enabled)
 will inherit the track color. When disabled clip colors are independent
 of the track color. (Default: enabled)
 
-#### Tracks
+## Tracks
 
 **Automatically assign colours to new tracks** With this enabled, as you
 add tracks they will assigned colors in this order: red, orange, yellow,
@@ -11955,7 +11943,7 @@ is expanded. The point of the option is to allow access to the track
 output assignment even then tracks are set to narrow heights. I usually
 leave this turned off.
 
-#### MIDI Note Colour
+## MIDI Note Colour
 
 **Highlight current key in MIDI background** Normally the background for
 the piano roll in the MIDI editor is shaded like a piano. This makes the
@@ -11995,7 +11983,7 @@ multicolor option the MIDI editor
 
 
 
-## Reference: Settings > General
+# Reference: Settings > General
 
 The Settings > General is the key settings page for customising
 Waveform to match the way you like to work.
@@ -12005,9 +11993,9 @@ Waveform to match the way you like to work.
 
 *Settings > General*
 
-### Controls and Parameters on the Page by Section
+## Controls and Parameters on the Page by Section
 
-#### Profile
+## Profile
 
 **Username**
 - The name you want to use when working in Waveform
@@ -12020,7 +12008,7 @@ Waveform to match the way you like to work.
 **Import User Settings**
 - Use this to load a .settings file created by Export User Settings.
 
-#### Startup
+## Startup
 
 **Upon launch reload edits**
 - When enabled, Waveform will reload the same Edit tabs that were open
@@ -12029,7 +12017,7 @@ Waveform to match the way you like to work.
 **Upon launch:>** (Choices: Go to the Projects tab, Go to the Settings tab, Go to the last viewed tab, Go to the Welcome tab:
 - Choose which tab to see right after starting Waveform.
 
-#### Browser
+## Browser
 
 **Search tab order** (Plugins, loops, Presets)
 - The search tab in the browser allows you search for plugins, loops
@@ -12037,7 +12025,7 @@ Waveform to match the way you like to work.
     results. For example, if you like to see Plugins first, set Plugins
     to number 1 on this list.
 
-#### Editing
+## Editing
 
 **Default auto crossfade mode**
 - When you drag an Audio clip to overlap another clip Waveform will
@@ -12077,7 +12065,7 @@ them to move in order to stay in-sync with the timebase. These options
 give you control over what aspects of clips and automation are allowed
 to remap.
 
-#### Features
+## Features
 
 **Video playback:>** (Choices: Standard player, Xjadeo player)
 - Xjadeo player is a Pro edition feature and gives more control over
@@ -12088,7 +12076,7 @@ Typically the Standard player is preferred for macOS users while Xjadeo
 is preferred for Windows. If you need support for a codec that does is
 not working with the standard player, then try switching to Xjadeo.
 
-#### Meters
+## Meters
 
 **Meter response:>** (Choices: Slow decay, Quick decay, Instant decay)
 - Set how quickly level meters release after responding to transients.
@@ -12104,7 +12092,7 @@ not working with the standard player, then try switching to Xjadeo.
 indefinitely. In that case, use the keyboard shortcut "Clear all meter
 peaks" to reset the meters.
 
-#### MIDI
+## MIDI
 
 **Automatically show MIDI editor toolbar**
 - When enabled, the toolbar is automatically shown in the inline MIDI
@@ -12142,7 +12130,7 @@ using the in-line MIDI editor.
     With this option enabled, it will use the velocity played on your
     controller instead of the fixed value.
 
-#### Mixing Defaults
+## Mixing Defaults
 
 **Default pan law:>** (Choices: Linear, -2.5 dB Center, -3.0 dB Center, -4.5 dB Center, -6.0 dB Center)
 - Many famous hardware consoles attenuate when centered. The point is
@@ -12159,7 +12147,7 @@ using the in-line MIDI editor.
 - When using a macro to freeze tracks this determines where the freeze
     point should be inserted.
 
-#### Mouse
+## Mouse
 
 There are numerous options to customize mouse drag, click, and wheel
 behavior. A good number of these options are here to retain
@@ -12217,7 +12205,7 @@ Dragging within the tracks area simply relocates the cursor.
     piano roll. Sometimes this is annoying when you want to just scroll
     the tracks vertically. This allows you to disable MIDI scrolling.
 
-#### Plugin Windows
+## Plugin Windows
 
 **Open plugin windows by:>** (Choices: Single-clicking, Double-clicking)
 - If you want to prevent accidentally opening the UI for plugins you
@@ -12232,7 +12220,7 @@ Dragging within the tracks area simply relocates the cursor.
 - If you have multiple displays you can choose a certain display where
     plugin UIs will open. (Default = Active Display)
 
-#### Saving
+## Saving
 
 **Automatically backup entire project**
 - Saves a back up all edits and the automatically.(Default = enabled)
@@ -12268,7 +12256,7 @@ you.
 - Most modern program always save but if you want to confirm saving
     when you close, set this to "Ask to save." (Default = Always save)
 
-#### Track Inputs
+## Track Inputs
 
 **Allow inputs to appear on multiple tracks**
 - In some case you might want to use the same MIDI device or Audio
@@ -12292,7 +12280,7 @@ you.
 
 
 
-## Reference: Settings > Plugins
+# Reference: Settings > Plugins
 
 Use the Settings tab, Plugins page to scan for third-party plugins.
 Manage which plugins are available to your edits. Create a list of
@@ -12306,7 +12294,7 @@ selector. Also, you can validate plugins files from this page.
 
 *Settings > Plugins*
 
-### Controls and Parameters
+## Controls and Parameters
 
 **Search**
 - Type in search terms to filter the list of registered plugins. Click
@@ -12322,7 +12310,7 @@ selector. Also, you can validate plugins files from this page.
     and type in friendly names for any plugin. You can also drag plug
     files directly to this list from your system to register them.
 
-#### Scanning for Plugins
+## Scanning for Plugins
 
 **Scanning for Plugins...**
 - Click this button for a complete set of options to scanning plugins
@@ -12471,7 +12459,7 @@ to access plugins.
 
 
 
-## Reference: Settings > Advanced
+# Reference: Settings > Advanced
 
 Advanced: This page includes technical options that can usually be left
 at the default settings. Advanced users can tweak these settings to
@@ -12483,9 +12471,9 @@ specific workflows.
 
 *Settings > Advanced*
 
-### Controls and Parameters on the Advanced Page by Section:
+## Controls and Parameters on the Advanced Page by Section:
 
-#### Application
+## Application
 
 Feature set:> - Best available in Tracktion account - Pro - OEM - Free
 
@@ -12493,7 +12481,7 @@ Typically, leave this at "Best available in Tracktion account." This
 feature is mostly to simplify testing. Testers can select the edition
 without needing to reinstall the software and use multiple accounts.
 
-#### Audio Engine
+## Audio Engine
 
 These features allow you to control various aspects when audio is
 processed.
@@ -12514,7 +12502,7 @@ Stop other edits when changing tabs
 - Typically leave this enabled. This avoids the confusion of having
     other Edits playing back while working on a different tab.
 
-#### Automation
+## Automation
 
 Glide
 - Waveform can optionally fade recorded automation curves into
@@ -12530,7 +12518,7 @@ Simplify newly-recorded automation
     contains numerous points that are redundant or the result of an
     unsteady hand. When disabled recorded automation is not altered.
 
-#### Experimental
+## Experimental
 
 Enable experimental Engine processing
 - The experimental engine (EE) changes the way mixing works to achieve
@@ -12552,7 +12540,7 @@ Remove bypassed plugins from playback (reduced latency)
     in the UI at times. Enable this to optimize low latency performance.
     For most systems you can leave this enabled.
 
-#### Low Latency Mode
+## Low Latency Mode
 
 Max Monitoring Latency
 - This is the maximum allowed latency, when in low latency monitoring
@@ -12584,7 +12572,7 @@ Reset Low Latency Settings
 - If you change low latency setting and want to get back to the
     defaults, click to reset.
 
-#### MIDI
+## MIDI
 
 Use MIDI Driver for MIDI Timing
 - This is enabled by default. It is typically best to use the MIDI
@@ -12604,7 +12592,7 @@ Warn about lost MIDI notes on MIDI inputs
     MIDI notes are received by a MIDI device that is not connected to a
     track.
 
-#### Performance
+## Performance
 
 CPU Cores to Use :This can be set from one to the number available.
 Usually you leave this at the maximum cores available. The maximum is
@@ -12642,7 +12630,7 @@ interface response. This option will not appear for macOS users. Default
 is "Software renderer" however users with modern PCs will probably want
 to try the Open GL option.
 
-#### Plugin Processing
+## Plugin Processing
 
 Plugin scanning: Choices "Separate process" or "Main process" (Default = Separate process)
 - Leave this set to "Separate process". This allow plugin scanning to
@@ -12660,7 +12648,7 @@ don't worry about this option. (Default = 1)
 Reset plugin scanning options to defaults
 - A quick way to set Plugin scanning options back to the defaults.
 
-#### Source Files
+## Source Files
 
 Audio clip import:> \* Ask if files should be copied into project \*
 Always copy file into project \* Only copy files from external drives
@@ -12729,7 +12717,7 @@ and leave it alone.
 
 
 
-## Appendix A - Video Links
+# Appendix A - Video Links
 
 Listed below are links to helpful Waveform videos. Many are now featured
 on the Waveform website and YouTube. For a complete commercial video
@@ -12737,48 +12725,48 @@ series on T7 new features, check out [Tracktion T7 Update
 Explained](https://www.groove3.com/Tracktion-Software-training-video-tutorials/Tracktion-T7-Update-Explained)
 from Groove3.com.
 
-### [Creating a Tempo Map](https://w-edstrom.wistia.com/medias/687engp5ar)
+## [Creating a Tempo Map](https://w-edstrom.wistia.com/medias/687engp5ar)
 
-### [Punch In/Out on the fly](https://w-edstrom.wistia.com/medias/wgjyszl1i6)
+## [Punch In/Out on the fly](https://w-edstrom.wistia.com/medias/wgjyszl1i6)
 
-### [Tracktion Compressor Sidechain](https://w-edstrom.wistia.com/medias/hizfqs1xv2)
+## [Tracktion Compressor Sidechain](https://w-edstrom.wistia.com/medias/hizfqs1xv2)
 
-### [Track Tags](https://w-edstrom.wistia.com/medias/4r8idb779a)
+## [Track Tags](https://w-edstrom.wistia.com/medias/4r8idb779a)
 
-### [Automation Improvements](https://w-edstrom.wistia.com/medias/9x42ii30ot)
+## [Automation Improvements](https://w-edstrom.wistia.com/medias/9x42ii30ot)
 
-### [Insert Plugin](https://w-edstrom.wistia.com/medias/qmo2umn781)
+## [Insert Plugin](https://w-edstrom.wistia.com/medias/qmo2umn781)
 
-### [Creating a Submix](https://w-edstrom.wistia.com/medias/3zfyagojz4)
+## [Creating a Submix](https://w-edstrom.wistia.com/medias/3zfyagojz4)
 
-### [Basic Audio Editing](https://w-edstrom.wistia.com/medias/qr0fax85zn)
+## [Basic Audio Editing](https://w-edstrom.wistia.com/medias/qr0fax85zn)
 
-### [Warp Time](https://w-edstrom.wistia.com/medias/8klw4ees4u)
+## [Warp Time](https://w-edstrom.wistia.com/medias/8klw4ees4u)
 
-### [Pitch Fade](https://w-edstrom.wistia.com/medias/o2ff37pknl)
+## [Pitch Fade](https://w-edstrom.wistia.com/medias/o2ff37pknl)
 
-### [Comp Groups](https://w-edstrom.wistia.com/medias/tvzn6gdwci)
+## [Comp Groups](https://w-edstrom.wistia.com/medias/tvzn6gdwci)
 
-### [Merge Selected Clips](https://w-edstrom.wistia.com/medias/5h6bn8h3vg)
+## [Merge Selected Clips](https://w-edstrom.wistia.com/medias/5h6bn8h3vg)
 
-### [Step Clips Overview](https://w-edstrom.wistia.com/medias/pjf2cdmm4t)
+## [Step Clips Overview](https://w-edstrom.wistia.com/medias/pjf2cdmm4t)
 
-### [Step Clips Velocity/Gate](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
+## [Step Clips Velocity/Gate](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
 
-### [Step Clips Randomize Each Step](https://w-edstrom.wistia.com/medias/ztgsqpw2y5)
+## [Step Clips Randomize Each Step](https://w-edstrom.wistia.com/medias/ztgsqpw2y5)
 
-### [Step Clips Groove](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
+## [Step Clips Groove](https://w-edstrom.wistia.com/medias/mz2dg3v98s)
 
-### [Step Clips Route Channels to Different Synths](https://w-edstrom.wistia.com/medias/vncjr2ilh9)
+## [Step Clips Route Channels to Different Synths](https://w-edstrom.wistia.com/medias/vncjr2ilh9)
 
-### [Drag to Set the In-marker and Out-marker](https://youtu.be/zaPg04Iype4)
+## [Drag to Set the In-marker and Out-marker](https://youtu.be/zaPg04Iype4)
 
-### [Track LFOs Demonstration](https://youtu.be/9UVEAJAvFZ0)
+## [Track LFOs Demonstration](https://youtu.be/9UVEAJAvFZ0)
 
-### [Sync Preview with Multiple Browsers](https://youtu.be/KEVGBgm9U28)
+## [Sync Preview with Multiple Browsers](https://youtu.be/KEVGBgm9U28)
 
-### [How to Invoke Melodyne](https://youtu.be/N3T8G-qF4zQ)
+## [How to Invoke Melodyne](https://youtu.be/N3T8G-qF4zQ)
 
-### [Automation Patterns and Ramps](https://youtu.be/koDUoO3XD-0)
+## [Automation Patterns and Ramps](https://youtu.be/koDUoO3XD-0)
 
 
