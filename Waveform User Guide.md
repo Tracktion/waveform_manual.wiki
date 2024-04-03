@@ -6021,7 +6021,7 @@ your MIDI controller. Play a few notes on your MIDI controller to see if
 you have MIDI activity.
 
 
-![](images/missing.png)
+![](images/23----01.png)
 
 *A Track Set Up for MIDI Recording*
 
@@ -6059,7 +6059,7 @@ Recording MIDI is very much like recording audio:
 1.  Record your MIDI performance
 
 
-![](images/missing.png)
+![](images/23----04.png)
 
 *MIDI Recording in Process*
 
@@ -6078,7 +6078,7 @@ mode, you can edit MIDI notes, which we cover in [MIDI
 Editing](midi-editing).
 
 
-![](images/missing.png)
+![](images/23----05.png)
 
 *MIDI Clip Following Recording*
 
@@ -6098,7 +6098,7 @@ In this view, you can clearly see the notes along with a vertical piano
 graphic located along the left.
 
 
-![](images/missing.png)
+![](images/23----06.png)
 
 *Track Expanded to the MIDI Editor*
 
@@ -6118,7 +6118,7 @@ Select a MIDI input and look in Properties at the item labeled *Action*.
 The drop down menu for *Action* gives you a variety of record modes.
 
 
-![](images/missing.png)
+![](images/23----07.png)
 
 *MIDI Record Modes*
 
@@ -9418,7 +9418,7 @@ although the included Waveform *Master Mix* plugin is a nice choice.
 It's a multi-band compressor, EQ, and limiter all in one.
 
 
-![](images/missing.png)
+![](images/36----01.png)
 
 *Waveform Master Mix*
 
@@ -9427,7 +9427,7 @@ red before you export the mix. Exactly how you process the mix depends
 on what you plan to do with the file after it's mixed down.
 
 
-![](images/missing.png)
+![](images/36----02.png)
 
 *Waveform Master Section*
 
@@ -9445,24 +9445,24 @@ Here are the steps to export your song as a WAV file:
     skip any extra bars or count-in at the beginning of the Edit.
 
 
-![](images/missing.png)
+![](images/36----03.png)
 
 *Set the In-marker Just Before the Song Start*
 
-1.  Set the Out-marker right after the end of the song. This allows you
+2.  Set the Out-marker right after the end of the song. This allows you
     to control the exact length of the exported file. We recommend
     leaving a couple of extra milliseconds after the final fade.
 
 
-![](images/missing.png)
+![](images/36----04.png)
 
 *Set the Out-marker Just After the Song Ending*
 
-1.  Select *Export > Render to a file* from the Menu section. The
+3.  Select *Export > Render to a file* from the Menu section. The
     *Render* dialog box appears.
 
 
-![](images/missing.png)
+![](images/36----05.png)
 
 *Export Render Dialog Box*
 
@@ -9471,7 +9471,7 @@ file. You can customize the file location and name if you want. Also,
 make sure to select *Only Render Marked Region* so that the In-marker
 and Out-markers are used to define the export region.
 
-1.  Click *Render* and the export will begin. Waveform starts processing
+4.  Click *Render* and the export will begin. Waveform starts processing
     in the background as you adjust the settings. Much of the time
     export is already done as soon as you click *Render*!
 
@@ -9486,7 +9486,7 @@ Locating the Export on the Projects Tab
     will be there with the word "Export", and an export number appended.
 
 
-![](images/missing.png)
+![](images/36----06.png)
 
 *The Exported File on the Project Page Files List*
 
@@ -9510,7 +9510,7 @@ located it in Finder or File Explorer, right-click and choose *Open the
 folder containing this file*.
 
 
-![](images/missing.png)
+![](images/36----08.png)
 
 **Exported* Folder in the Browser*
 
@@ -9526,7 +9526,7 @@ Add ID3/Vorbis Info
     file.
 
 
-![](images/missing.png)
+![](images/36----09.png)
 
 *Add ID3/Vorbis Info*
 
@@ -9586,7 +9586,7 @@ Stereo
     exports for voiceover files, fore example.
 
 
-![](images/missing.png)
+![](images/36----12.png)
 
 *Export Stereo/Mono Selection*
 
@@ -9693,7 +9693,7 @@ Keyboard Shortcuts page. Enable *Show Script Editor* at the bottom right
 of the Keyboard Shortcuts page. The Script Editor will open.
 
 
-![](images/missing.png)
+![](images/37----01.png)
 
 *The Script Editor*
 
@@ -9713,7 +9713,7 @@ This adds a new macro named "Untitled Macro" to the bottom of the
 keyboard shortcuts list under the Macros section.
 
 
-![](images/missing.png)
+![](images/37----02.png)
 
 *Adding a New Macro*
 
@@ -9778,7 +9778,7 @@ There are several ways to run a macro:
     Custom Menu from the menu in the Edit: *Run Script > Custom Menu*.
 
 
-![](images/missing.png)
+![](images/37----10.png)
 
 *The Script Tree Editor*
 
@@ -9832,7 +9832,7 @@ can create a macro that performs does the action twice, always returning
 the cursor to the start of the Edit.
 
 
-![](images/missing.png)
+![](images/37----06.png)
 
 *True Return-to-Zero Macro Example*
 
@@ -9860,7 +9860,7 @@ dedicated buttons to import and export macro scripts as XML files with a
 `.Waveformscript` extension.
 
 
-![](images/missing.png)
+![](images/37----11.png)
 
 *Script Input and Export Buttons*
 
@@ -10285,7 +10285,7 @@ drop the all the loops and you are presented with a list of options.
 Select how you would like the clips to be added to the Edit.
 
 
-![](images/missing.png)
+![](images/38----23.png)
 
 *Multiple Clip Shift-drag Options*
 
@@ -10375,7 +10375,7 @@ The *Share* button to the right of the preview thumbnail gives you two
 ways to share the Edit.
 
 
-![](images/missing.png)
+![](images/38----20.png)
 
 *Preview Share Button Options*
 
@@ -10539,7 +10539,7 @@ file. Notice that the lower left of each clip shows a "link" icon
 indicating that this is a linked clip.
 
 
-![](images/missing.png)
+![](images/38----36.png)
 
 *Linked Audio Clips*
 
