@@ -8366,7 +8366,7 @@ Properties. In this example you can use a reverb effect and name it
 "Master Reverb."
 
 
-![](images/missing.png)
+![](images/31----01.png)
 
 *New, Blank Track*
 
@@ -8404,7 +8404,7 @@ plugin for just this purpose.
 Insert the Waveform *Aux Return* plugin to the left of *Reverb.*
 
 
-![](images/missing.png)
+![](images/31----04.png)
 
 *Insert the *Aux Return* Plugin*
 
@@ -8541,7 +8541,7 @@ To do so, right-click the track name and select *Save preset > whole
 track*.
 
 
-![](images/missing.png)
+![](images/31----14.png)
 
 *Saving an Effects Track Preset*
 
@@ -9008,7 +9008,7 @@ example, we have inserted a tape simulator and a third party bus
 compressor.
 
 
-![](images/missing.png)
+![](images/34----05.png)
 
 *Submix Using Third Party Plugins*
 
@@ -9081,7 +9081,7 @@ it yet, because it's just a line. As you will see shortly, it's easy to
 draw curves, steps, and ramps.
 
 
-![](images/missing.png)
+![](images/35----04.png)
 
 *The Automation Curve Line*
 
@@ -9112,7 +9112,7 @@ Creating a Ramp
     to adjust the start and ending of the ramp.
 
 
-![](images/missing.png)
+![](images/35----06.png)
 
 *Drawing an Automation Ramp*
 
@@ -9132,9 +9132,9 @@ the *Value* parameter slider. You will also find a slider for
 *Curvature* in Properties.
 
 
-![](images/missing.png)
+![](images/35----08.png)
 
-**Value* and *Curvature* Properties*
+*Value* and *Curvature* Properties*
 
 Drawing an Automation Step
 - Insert two points that define the position of the step. Hold down
@@ -9199,7 +9199,7 @@ dynamically during playback, as long as you have *Automation Read*
 enabled on the Transport.
 
 
-![](images/missing.png)
+![](images/35----13.png)
 
 *Automation Read Enabled*
 
@@ -9305,7 +9305,7 @@ Track*. This shows all automation curves for the track and you can
 choose which one to make visible.
 
 
-![](images/missing.png)
+![](images/35----16.png)
 
 *Active Parameters for a Track*
 
@@ -9322,7 +9322,7 @@ Edit. This is a great feature but is not enabled by default; You need to
 turn it on for each plugin.
 
 
-![](images/missing.png)
+![](images/35----17.png)
 
 *Remap on Tempo Change*
 
@@ -9331,7 +9331,7 @@ option for all new Edits. To do so, enable *Timecode > Default
 remapping options > Remap plugin automation* from the Menu section.
 
 
-![](images/missing.png)
+![](images/35----18.png)
 
 *Make Remap the Default*
 
@@ -9348,7 +9348,7 @@ playback. All you need to do is setup your automation track and enable
 *Automation Write* mode.
 
 
-![](images/missing.png)
+![](images/35----19.png)
 
 **Automation Write* Enabled*
 
@@ -9357,7 +9357,7 @@ Transport. Now, during playback, Waveform will record any dynamic
 changes you make to the parameter.
 
 
-![](images/missing.png)
+![](images/35----20.png)
 
 *Automation from Write Mode*
 
@@ -9370,7 +9370,7 @@ to use *Simplify* to thin out the automation points. You may find you
 get good results with the *Medium* option.
 
 
-![](images/missing.png)
+![](images/35----21.png)
 
 *Automation with Medium Simplification*
 
@@ -9381,7 +9381,7 @@ that button is not engaged. If you move a clip around on a track, the
 automation will not follow it to the new position.
 
 
-![](images/missing.png)
+![](images/35----22.png)
 
 *Automation Lock Engaged*
 
