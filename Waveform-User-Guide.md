@@ -903,7 +903,7 @@ routing options recommend to configure Waveform for JACK usage, though.
 
 **Settings tab > Audio Devices page > Audio Device Type = JACK**
 
-While the configuration of Waveform itself is obviously quite easy, the
+While the configuration of Waveform is obviously quite easy, the
 preparation of the Linux system itself and finding an audio device
 being compatible with Linux requires some attention.
 
@@ -965,7 +965,7 @@ In principal, after the reboot, you are ready to go, and the following signal pa
 
 They can be used in parallel, and each of them with its particular feature set.
 For instance, JACK interfacing applications can have signal routing in-between JACK capable apps, allowing to build up sophisticated audio app networks. As a graphical patch bay for a JACK based audio network, i.e. *qpwgraph* could help with the audio network administration.
-Or, to give another example, several applications interfacing to PulseAudio, and several interfacing to Jack, can be in use in parallel, also all of them streaming in parallel to the same audio interface. PipeWire will mix the streams with almost zero latency.
+Or, to give another example, several applications interfacing to PulseAudio, and several interfacing to JACK, can be in use in parallel, also all of them streaming in parallel to the same audio interface. PipeWire will mix the streams with almost zero latency.
 Using the ALSA pathway for Waveform is the same possible as in the past. However, after setting up JACK for PipeWire is nowadays so easy and straight forward, contrary to the configuration hassles in the past, and as JACK allows for a lower latency signal pathway, configuring Waveform to use the JACK pathway is highly recommended.
 
 For convenience, the apps **Ubuntu Studio Audio Configuration** and **Ubuntu Studio Installer** could be installed from package:
